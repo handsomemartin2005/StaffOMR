@@ -1,0 +1,11 @@
+{
+ "trials": 108,
+ "page_records": 3240,
+ "empty": 0,
+ "failures": 0,
+ "controls": 24,
+ "max_control_drift": 0.0,
+ "audit": "aa05c77591c4d7077fd79da39b3ea5fa78bc5079498cf2b504c05ab9412e4cd8",
+ "protocol": "ce815f98a2424aba0fdf11459002dd4b07e5c1b6fb085183fa8d9479d72950c4",
+ "followup": "1998dbd9a7afb4f7c2b8f2f774e79c034cbd6f5da08a8e4b4f5d526acda49556"
+}

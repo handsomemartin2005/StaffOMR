@@ -1,0 +1,12 @@
+{
+ "rows": 30,
+ "works": {
+  "main": 10,
+  "extra": 50,
+  "dev30": 30
+ },
+ "bootstrap": 10000,
+ "seed": 203152,
+ "source": "seed-specific cached page counts",
+ "script": "91be1930067da27504e56517e2f7ff4c6ab36b8dde9cf2ceaf574194c101a026"
+}

@@ -1,0 +1,41 @@
+{
+ "offsets": [
+  0,
+  49,
+  98,
+  147
+ ],
+ "arms": [
+  "mean",
+  "sum"
+ ],
+ "primary": "mean",
+ "seeds": [
+  77141,
+  77142,
+  77143
+ ],
+ "script": "f00997a9cad3c1b665cf1d781ae288e95a2500bae8c8b98f29dabad53e954d06",
+ "source": "8db53f54c349f002368dce8d89f019aa04ba1de670f0d791e327f565bf5e0a54",
+ "current": {
+  "tools\\acl_transfer.py": "7187dddc63b39bdeecd144b6f0bfae408f7a3f938fb08ccce524e366051d144d",
+  "tools\\acl_cohorts.py": "88bae488587454502bf0538aaa2600c44f933256d96a55fb75f50dee08d13675",
+  "tools\\staff_query_model.py": "7205564824db8c3947e33c1f6ccd22daec47dabed7d0d723763d6b33ccb45514",
+  "tools\\staff_query_data.py": "b8d9763b70c7e3cba34d8a7de456287a7a82b4e3fec9335d3ad97b34229406dc",
+  "tools\\staff_query_hand.py": "42b500439005c3ff9bb44242cde00561b96953421c34c511618692b6d2940ac7",
+  "outputs\\five_domain_transfer\\score_folds.py": "f8ffaf74fd188f192feba5e421bd2d5f80b62ab89d1ee5402b89ffa00356c20b",
+  "outputs\\external_comparison_v1\\score.py": "50d46086f5cdcbf6d116ca2faed1078aa1cae1a4a6b2504156f6b6ae0dd956e2"
+ },
+ "historical": {
+  "tools\\acl_transfer.py": "a8e233845130f76137fbfb8b40ce71ed25978fecccce965cd6de8fb07b99b52f",
+  "tools\\acl_cohorts.py": "88bae488587454502bf0538aaa2600c44f933256d96a55fb75f50dee08d13675",
+  "tools\\staff_query_model.py": "7205564824db8c3947e33c1f6ccd22daec47dabed7d0d723763d6b33ccb45514",
+  "tools\\staff_query_data.py": "b8d9763b70c7e3cba34d8a7de456287a7a82b4e3fec9335d3ad97b34229406dc",
+  "tools\\staff_query_hand.py": "42b500439005c3ff9bb44242cde00561b96953421c34c511618692b6d2940ac7",
+  "outputs\\five_domain_transfer\\score_folds.py": "f8ffaf74fd188f192feba5e421bd2d5f80b62ab89d1ee5402b89ffa00356c20b",
+  "outputs\\external_comparison_v1\\score.py": "50d46086f5cdcbf6d116ca2faed1078aa1cae1a4a6b2504156f6b6ae0dd956e2"
+ },
+ "driver_diff": {
+  "tools\\acl_transfer.py": "7187dddc63b39bdeecd144b6f0bfae408f7a3f938fb08ccce524e366051d144d"
+ }
+}

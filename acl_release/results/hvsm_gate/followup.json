@@ -1,0 +1,10 @@
+{
+ "arms": [
+  "split_system",
+  "split_page"
+ ],
+ "exploratory": true,
+ "parent": "ce815f98a2424aba0fdf11459002dd4b07e5c1b6fb085183fa8d9479d72950c4",
+ "runner": "208fa06c36284402f8b9d7d7c501321555ad1ab9e86b199955528d60070f2fbf",
+ "rationale": "After first-seed results for initial seven arms"
+}

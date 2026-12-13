@@ -1,0 +1,18 @@
+{
+ "steps": 0,
+ "source": 480,
+ "source_only": true,
+ "offsets": [
+  0,
+  49,
+  98,
+  147
+ ],
+ "seeds": [
+  77141,
+  77142,
+  77143
+ ],
+ "script": "3b4bd604bfb32ed1870e292774b4dccee7b3ade786704faaa4ad805b2905635b",
+ "parent": "e8a78a97c35b047b5a80f98b4e3538a397c068c5e6c33b03bc004478e2b970f9"
+}

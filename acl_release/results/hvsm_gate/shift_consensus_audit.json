@@ -1,0 +1,8 @@
+{
+ "trials": 24,
+ "pages": 720,
+ "empty": 0,
+ "failures": 0,
+ "max_abs_drift": 0.02099883051441509,
+ "audit": "a1582cb1c34eb820efcee74b2b38fbc793338a2c3555611159c2563f32cfef92"
+}

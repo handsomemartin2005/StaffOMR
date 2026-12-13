@@ -1,0 +1,12 @@
+{
+ "trials": 30,
+ "page_records": 900,
+ "works": 30,
+ "systems": 116,
+ "empty": 0,
+ "failed": 0,
+ "conversion_failed": 0,
+ "audit": "aa0f8f28dd6be3651d890daab2382e5af67feed74e017206ba396241e6831b3e",
+ "manifest": "a500767c6c542e85dee21c345e239d1d1a468e150834d123f048e224a43da375",
+ "post_hoc": true
+}

@@ -1,0 +1,35 @@
+{
+ "arms": [
+  "mean",
+  "sum",
+  "split",
+  "gate",
+  "sum_system",
+  "gate_system",
+  "gate_page"
+ ],
+ "primary": "gate",
+ "controls": [
+  "mean",
+  "sum"
+ ],
+ "seeds": [
+  77141,
+  77142,
+  77143
+ ],
+ "views": [
+  0,
+  49,
+  98,
+  147
+ ],
+ "support_pages": 50,
+ "training_updates": 0,
+ "main": "0fbb2e02f5683f6d71a13e5f61d62088c8cc664035ba12be25eb9825379cfae7",
+ "extra": "a6320103d9a4e597b41d4c88bc470dc52a83cb0fc83bf3f8e40930fd6e2ffb1d",
+ "prior": "e8a78a97c35b047b5a80f98b4e3538a397c068c5e6c33b03bc004478e2b970f9",
+ "gate": "3ae9398832c615175155b255c56c40c13c982b7e490974dbbba53afb84381780",
+ "runner": "641aa3311cd65639803b8e2593afa0aafaba7940eba97a9d0df5ffce5580981e",
+ "prepare": "f172eb822afdeb01ec2ff90a254f762ef87b413fa09d6026c4c11b98a23028df"
+}
