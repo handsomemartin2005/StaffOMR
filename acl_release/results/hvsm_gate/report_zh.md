@@ -69,4 +69,5 @@ python tools/acl_ol_hvsm_dev_audit.py
 python tools/acl_ol_hvsm_page_audit.py
 ```
 
-输出目录：`outputs/acl_transfer/ol_adapt_v2/hvsm_gate/`。主要文件为 `summary.csv`、`paired.csv`、`dev30/manifest.json`、`dev30/paired.csv` 与 `paired_hvsm_summary.csv`。新模型代码、协议、汇总和审计工具尚未推送到 GitHub。
+输出目录：`outputs/acl_transfer/ol_adapt_v2/hvsm_gate/`。主要文件为 `summary.csv`、`paired.csv`、`dev30/manifest.json`、`dev30/paired.csv` 与 `paired_hvsm_summary.csv`。代码、协议、汇总和审计工具已推送至 GitHub 的 ACL 分支（提交 `2b8cd291`）；原始谱面、数据集和逐样本预测未上传。
+
