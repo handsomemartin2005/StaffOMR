@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -182,6 +183,13 @@ def draw_ocr_overlay(image: Image.Image, symbols: list[dict[str, Any]], out_path
 
 
 def main() -> None:
+    # Windows consoles may default to GBK; OCR output can contain symbols such as
+    # registered/trademark signs.  Keep the JSON/overlay generation deterministic
+    # while making diagnostic printing robust across locales.
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except AttributeError:
+        pass
     parser = argparse.ArgumentParser(description="Run OCR on score text regions and attach results to V2 symbols.")
     parser.add_argument("--symbols-json", type=Path, default=Path("outputs/v2_neural_symbols/symbols_v2_with_sam2.json"))
     parser.add_argument("--out-json", type=Path, default=Path("outputs/v2_ocr/symbols_v2_ocr.json"))

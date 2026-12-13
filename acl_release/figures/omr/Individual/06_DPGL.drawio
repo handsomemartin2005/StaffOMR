@@ -1,0 +1,259 @@
+<mxfile host="Electron">
+  <diagram id="extract_06" name="06 DPGL">
+    <mxGraphModel page="1" pageScale="1" pageWidth="707" pageHeight="774" grid="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pitch_module" parent="1" style="group;" value="" vertex="1">
+          <mxGeometry height="744.5" width="676.7619047619048" x="15.0" y="15.0" as="geometry" />
+        </mxCell>
+        <mxCell id="pitch" parent="pitch_module" style="fillColor=#fff1cc;strokeColor=#c3a467;strokeWidth=2.27;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=25.62;fontStyle=0;fontColor=#101010;rounded=1;absoluteArcSize=1;arcSize=38.86;" value="" vertex="1">
+          <mxGeometry height="744.5" width="676.7619047619048" as="geometry" />
+        </mxCell>
+        <mxCell id="pitch_title" parent="pitch_module" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=28.45;fontStyle=1;fontColor=#101010;" value="Differentiable Pitch-Grammar Layer (DPGL)" vertex="1">
+          <mxGeometry height="44" width="666.761905" x="5" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="staffstep" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#B69246;strokeWidth=2.15;" value="" vertex="1">
+          <mxGeometry height="141" width="255" x="26" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_staffstep" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=25;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;" value="Clef &amp;amp; Staff Step" vertex="1">
+          <mxGeometry height="38" width="253" x="27" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="pitch_natural" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#B69246;strokeWidth=2.15;" value="" vertex="1">
+          <mxGeometry height="141" width="321" x="326" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_pitch_natural" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=25;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;" value="Note Letter" vertex="1">
+          <mxGeometry height="38" width="319" x="327" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="stave_0" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#637684;strokeColor=none;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="1.45" width="160" x="71" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="stave_1" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#637684;strokeColor=none;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="1.45" width="160" x="71" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="stave_2" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#637684;strokeColor=none;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="1.45" width="160" x="71" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="stave_3" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#637684;strokeColor=none;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="1.45" width="160" x="71" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="stave_4" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#637684;strokeColor=none;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="1.45" width="160" x="71" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="clef_img" parent="pitch_module" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;html=1;fontFamily=Segoe UI Symbol;fontSize=40;" value="𝄞" vertex="1">
+          <mxGeometry height="53" width="26" x="83" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="mark" parent="pitch_module" style="ellipse;rotation=-20;fillColor=#274D71;strokeColor=#274D71;" value="" vertex="1">
+          <mxGeometry height="10" width="17" x="175" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="stem" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#274D71;strokeColor=none;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="15" width="2" x="190" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="letterC" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=5;fillColor=#EEF3F7;strokeColor=#8496A7;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="34" width="30" x="364" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="glyphC" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=21;fontFamily=Comic Sans MS;fontStyle=0;fontColor=#192F40;strokeColor=none;fillColor=none;" value="C" vertex="1">
+          <mxGeometry height="34" width="30" x="364" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="letterD" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=5;fillColor=#EEF3F7;strokeColor=#8496A7;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="34" width="30" x="400" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="glyphD" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=21;fontFamily=Comic Sans MS;fontStyle=0;fontColor=#192F40;strokeColor=none;fillColor=none;" value="D" vertex="1">
+          <mxGeometry height="34" width="30" x="400" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="letterE" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=5;fillColor=#B9D6EF;strokeColor=#8496A7;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="34" width="30" x="436" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="glyphE" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=21;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;" value="E" vertex="1">
+          <mxGeometry height="34" width="30" x="436" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="letterF" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=5;fillColor=#EEF3F7;strokeColor=#8496A7;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="34" width="30" x="472" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="glyphF" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=21;fontFamily=Comic Sans MS;fontStyle=0;fontColor=#192F40;strokeColor=none;fillColor=none;" value="F" vertex="1">
+          <mxGeometry height="34" width="30" x="472" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="letterG" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=5;fillColor=#EEF3F7;strokeColor=#8496A7;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="34" width="30" x="508" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="glyphG" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=21;fontFamily=Comic Sans MS;fontStyle=0;fontColor=#192F40;strokeColor=none;fillColor=none;" value="G" vertex="1">
+          <mxGeometry height="34" width="30" x="508" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="letterA" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=5;fillColor=#EEF3F7;strokeColor=#8496A7;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="34" width="30" x="544" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="glyphA" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=21;fontFamily=Comic Sans MS;fontStyle=0;fontColor=#192F40;strokeColor=none;fillColor=none;" value="A" vertex="1">
+          <mxGeometry height="34" width="30" x="544" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="letterB" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=5;fillColor=#EEF3F7;strokeColor=#8496A7;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="34" width="30" x="580" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="glyphB" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=21;fontFamily=Comic Sans MS;fontStyle=0;fontColor=#192F40;strokeColor=none;fillColor=none;" value="B" vertex="1">
+          <mxGeometry height="34" width="30" x="580" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="lookup" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#B69246;strokeWidth=2.15;" value="" vertex="1">
+          <mxGeometry height="110" width="255" x="26" y="317.25" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_lookup" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;fontSize=21.8;" value="Key Signature Lookup" vertex="1">
+          <mxGeometry height="38" width="253" x="27" y="324.25" as="geometry" />
+        </mxCell>
+        <mxCell id="sig0" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#ADCFE9;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="84.5" y="381.75" as="geometry" />
+        </mxCell>
+        <mxCell id="sig1" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#EAAEAA;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="107.5" y="381.75" as="geometry" />
+        </mxCell>
+        <mxCell id="sig2" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#88CABB;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="130.5" y="381.75" as="geometry" />
+        </mxCell>
+        <mxCell id="sig3" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#F0C978;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="153.5" y="381.75" as="geometry" />
+        </mxCell>
+        <mxCell id="sig4" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#B7AED9;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="176.5" y="381.75" as="geometry" />
+        </mxCell>
+        <mxCell id="sig5" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#DBE3EB;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="199.5" y="381.75" as="geometry" />
+        </mxCell>
+        <mxCell id="prior" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#B69246;strokeWidth=2.15;" value="" vertex="1">
+          <mxGeometry height="110" width="321" x="326" y="317.25" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_prior" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=25;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;" value="Key Prior" vertex="1">
+          <mxGeometry height="38" width="319" x="327" y="324.25" as="geometry" />
+        </mxCell>
+        <mxCell id="prob0" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#D3E2EE;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="426.5" y="381.25" as="geometry" />
+        </mxCell>
+        <mxCell id="prob1" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#EFAFA9;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="450.5" y="381.25" as="geometry" />
+        </mxCell>
+        <mxCell id="prob2" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#75BCB2;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="474.5" y="381.25" as="geometry" />
+        </mxCell>
+        <mxCell id="prob3" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#F1C369;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="498.5" y="381.25" as="geometry" />
+        </mxCell>
+        <mxCell id="prob4" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#B8A9D6;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="522.5" y="381.25" as="geometry" />
+        </mxCell>
+        <mxCell id="acc_0" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#B69246;strokeWidth=2.15;" value="" vertex="1">
+          <mxGeometry height="105" width="255" x="26" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_acc_0" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=25;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;" value="Gate" vertex="1">
+          <mxGeometry height="38" width="253" x="27" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="slider" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=10;fillColor=#E8E1EF;strokeColor=#A590BD;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="10" width="143" x="82" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="slider_active" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=10;fillColor=#9671BD;strokeColor=none;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="10" width="80" x="82" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="slider_knob" parent="pitch_module" style="ellipse;strokeColor=#705197;fillColor=#FCFBFF;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="150.5" y="521.5" as="geometry" />
+        </mxCell>
+        <mxCell id="localhead" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=20;fillColor=#FFFFFF;strokeColor=#B69246;strokeWidth=2.15;" value="" vertex="1">
+          <mxGeometry height="105" width="255" x="26" y="604" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_localhead" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=25;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;" value="Local Accidental" vertex="1">
+          <mxGeometry height="38" width="253" x="27" y="611" as="geometry" />
+        </mxCell>
+        <mxCell id="local0" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#C4D9EE;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="93.5" y="661" as="geometry" />
+        </mxCell>
+        <mxCell id="local1" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#DFACA0;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="117.5" y="661" as="geometry" />
+        </mxCell>
+        <mxCell id="local2" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#91C6B8;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="141.5" y="661" as="geometry" />
+        </mxCell>
+        <mxCell id="local3" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#F6D793;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="165.5" y="661" as="geometry" />
+        </mxCell>
+        <mxCell id="local4" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#B7A9D4;strokeColor=#64717A;strokeWidth=1.35;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="189.5" y="661" as="geometry" />
+        </mxCell>
+        <mxCell id="pitch_mix" parent="pitch_module" style="ellipse;strokeColor=#A37632;fillColor=#FFFFFF;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="126" width="126" x="348" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="fuse_link0" edge="1" parent="pitch_module" style="edgeStyle=none;endArrow=none;strokeColor=#638FBD;strokeWidth=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="388" y="550" as="sourcePoint" />
+            <mxPoint x="412" y="577" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuse_input0" parent="pitch_module" style="ellipse;strokeColor=#638FBD;fillColor=#638FBD;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="19" width="19" x="378.5" y="540.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fuse_link1" edge="1" parent="pitch_module" style="edgeStyle=none;endArrow=none;strokeColor=#30957E;strokeWidth=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="388" y="604" as="sourcePoint" />
+            <mxPoint x="412" y="577" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuse_input1" parent="pitch_module" style="ellipse;strokeColor=#30957E;fillColor=#30957E;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="19" width="19" x="378.5" y="594.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fuse_exit" edge="1" parent="pitch_module" style="edgeStyle=none;endArrow=none;strokeColor=#9671BD;strokeWidth=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="412" y="577" as="sourcePoint" />
+            <mxPoint x="442" y="577" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fuse_blend" parent="pitch_module" style="ellipse;strokeColor=#9671BD;fillColor=#9671BD;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="403.5" y="568.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fuse_output" parent="pitch_module" style="ellipse;strokeColor=#9671BD;fillColor=#9671BD;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="19" width="19" x="432.5" y="567.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mix_label" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=25;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;" value="Gated&lt;br&gt;Mixture" vertex="1">
+          <mxGeometry height="67" width="205" x="311" y="647" as="geometry" />
+        </mxCell>
+        <mxCell id="pitch_output" parent="pitch_module" style="rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#B69246;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="120" width="129" x="521" y="517" as="geometry" />
+        </mxCell>
+        <mxCell id="pitchbar0" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#638FBD;strokeColor=#677B81;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="19" width="13" x="539" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="pitchbar1" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#E1988F;strokeColor=#677B81;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="39" width="13" x="559" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="pitchbar2" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#30957E;strokeColor=#677B81;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="77" width="13" x="579" y="536" as="geometry" />
+        </mxCell>
+        <mxCell id="pitchbar3" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#E5B44F;strokeColor=#677B81;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="22" width="13" x="599" y="591" as="geometry" />
+        </mxCell>
+        <mxCell id="pitchbar4" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#9671BD;strokeColor=#677B81;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="47" width="13" x="619" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="pitchaxis" parent="pitch_module" style="rounded=0;absoluteArcSize=1;arcSize=0;fillColor=#192F40;strokeColor=none;strokeWidth=1.6;" value="" vertex="1">
+          <mxGeometry height="2" width="105" x="533" y="613" as="geometry" />
+        </mxCell>
+        <mxCell id="output_lbl" parent="pitch_module" style="text;html=1;whiteSpace=nowrap;align=center;spacing=0;verticalAlign=middle;fontSize=25;fontFamily=Comic Sans MS;fontStyle=1;fontColor=#192F40;strokeColor=none;fillColor=none;" value="Joint&lt;br&gt;Pitch" vertex="1">
+          <mxGeometry height="67" width="149" x="511" y="647" as="geometry" />
+        </mxCell>
+        <mxCell id="connector_1" edge="1" parent="pitch_module" source="staffstep" style="endArrow=block;endSize=9;endFill=1;strokeColor=#435565;strokeWidth=2.8;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="pitch_natural">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connector_2" edge="1" parent="pitch_module" source="pitch_natural" style="endArrow=block;endSize=9;endFill=1;strokeColor=#435565;strokeWidth=2.8;edgeStyle=none;rounded=0;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="prior">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connector_3" edge="1" parent="pitch_module" source="lookup" style="endArrow=block;endSize=9;endFill=1;strokeColor=#435565;strokeWidth=2.8;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="prior">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connector_4" edge="1" parent="pitch_module" source="prior" style="endArrow=block;endSize=9;endFill=1;strokeColor=#435565;strokeWidth=2.8;edgeStyle=none;rounded=0;exitX=0.26479750778816197;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="pitch_mix">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connector_5" edge="1" parent="pitch_module" source="acc_0" style="endArrow=block;endSize=9;endFill=1;strokeColor=#435565;strokeWidth=2.8;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0.078;entryY=0.232;entryPerimeter=0;" target="pitch_mix">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connector_6" edge="1" parent="pitch_module" source="localhead" style="endArrow=block;endSize=9;endFill=1;strokeColor=#435565;strokeWidth=2.8;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0.095;entryY=0.793;entryPerimeter=0;" target="pitch_mix">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="connector_7" edge="1" parent="pitch_module" source="pitch_mix" style="endArrow=block;endSize=9;endFill=1;strokeColor=#435565;strokeWidth=2.8;edgeStyle=none;rounded=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="pitch_output">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

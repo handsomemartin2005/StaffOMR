@@ -1,0 +1,48 @@
+{
+  "train_list": "data\\shared_training_sources\\samples.train.txt",
+  "train_sha256": "26217186486ec787dd839ab4c1e9df25b4d00741596c10553f1207c22338e688",
+  "options": ".local-tools\\external-comparison-models\\zeus-grandstaff-lmx-1.0-2024-02-12.model\\options.json",
+  "options_sha256": "94b29f93a0f827d40ec0f4c1a4fea35ba171e16ad891a4c90260c60466ff0057",
+  "grandstaff_images": 41598,
+  "grandstaff_work_interval_pairs": 20000,
+  "source": {
+    "GrandStaff-LMX": 160,
+    "DoReMi": 160,
+    "Kozeluh": 160
+  },
+  "validation": 19,
+  "support": {
+    "77141": {
+      "systems": 185,
+      "same_ids": true,
+      "works": 50,
+      "test_overlap": 0
+    },
+    "77142": {
+      "systems": 184,
+      "same_ids": true,
+      "works": 50,
+      "test_overlap": 0
+    },
+    "77143": {
+      "systems": 186,
+      "same_ids": true,
+      "works": 50,
+      "test_overlap": 0
+    }
+  },
+  "components": {
+    "matches": [
+      -6.726571841706223,
+      4.6089566615619075
+    ],
+    "pitch_matches": [
+      -13.15408609887535,
+      -6.794785130396706
+    ],
+    "duration_matches": [
+      3.2592149034239535,
+      17.334750552850117
+    ]
+  }
+}

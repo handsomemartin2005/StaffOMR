@@ -25,6 +25,12 @@ ANNOTATIONS = ROOT / "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations"
 IMAGES = ROOT / "data/muscima_pp/CVC_MUSCIMA_PP_Annotated-Images/fulls"
 DEFAULT_CHECKPOINT = ROOT / "outputs/models/sam2/sam2.1_hiera_tiny.pt"
 DEFAULT_CLASSES = ("noteheadFull", "noteheadHalf", "stem", "beam")
+PROMPT_CLASS_MAP = {
+    "noteheadFull": "filled_notehead",
+    "noteheadHalf": "open_notehead",
+    "stem": "stem",
+    "beam": "beam",
+}
 
 
 def decode_rle(mask_text: str, height: int, width: int) -> np.ndarray:
@@ -85,13 +91,28 @@ def mask_metrics(pred: np.ndarray, gold: np.ndarray, staff: np.ndarray | None = 
     )
     outside = np.logical_and(pred, np.logical_not(gold))
     staff_leak = 0.0
+    dice = 2.0 * intersection / max(1, pred_area + gold_area)
+    staff_intersection_recall = 0.0
+    staff_intersection_pixels = 0
     if staff is not None:
         staff_leak = float(np.logical_and(outside, staff).sum()) / max(1, pred_area)
+        # MUSCIMA stores staff lines and symbol ink as separate annotation
+        # layers. A fixed 2-pixel band measures the physical crossing region
+        # without requiring the layers to share identical pixels.
+        staff_band = _dilate(staff, radius=2)
+        gold_staff = np.logical_and(gold, staff_band)
+        staff_intersection_pixels = int(gold_staff.sum())
+        staff_intersection_recall = float(np.logical_and(pred, gold_staff).sum()) / max(1, staff_intersection_pixels)
     return {
         "iou": intersection / union if union else 1.0,
+        "dice": float(dice),
         "boundary_f1": float(boundary_f1),
         "leakage": float(outside.sum()) / max(1, pred_area),
+        "background_leakage": float(outside.sum()) / max(1, pred_area),
         "staff_leakage": staff_leak,
+        "staff_intersection_recall": float(staff_intersection_recall),
+        "foreground_recall_at_staff_intersections": float(staff_intersection_recall),
+        "staff_intersection_pixels": float(staff_intersection_pixels),
         "area_ratio": pred_area / max(1, gold_area),
     }
 
@@ -136,6 +157,35 @@ def parse_writer_spec(value: str) -> set[int]:
     return result
 
 
+def build_staff_groups(nodes: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Group staff-line annotations into ordered five-line staff systems."""
+    ys = sorted(float(node["top"]) + 0.5 * float(node["height"]) for node in nodes if node["class"] == "staffLine")
+    if not ys:
+        return []
+    groups: list[list[float]] = []
+    for y in ys:
+        if not groups or y - groups[-1][-1] > 2.5 * max(1.0, (ys[1] - ys[0]) if len(ys) > 1 else 8.0):
+            groups.append([])
+        groups[-1].append(y)
+    return [
+        {"index": index, "lines": lines, "staff_space": float(np.median(np.diff(lines))) if len(lines) > 1 else 8.0}
+        for index, lines in enumerate(groups)
+        if len(lines) >= 2
+    ]
+
+
+def prompt_symbol(node: dict[str, Any], staves: list[dict[str, Any]], page_shape: tuple[int, int]) -> dict[str, Any]:
+    cls = PROMPT_CLASS_MAP[node["class"]]
+    x0, y0 = node["left"], node["top"]
+    x1, y1 = x0 + node["width"], y0 + node["height"]
+    cy = 0.5 * (y0 + y1)
+    staff = min(staves, key=lambda item: min(abs(cy - line) for line in item["lines"])) if staves else None
+    attrs = {"staff_space": staff["staff_space"] if staff else 8.0}
+    if staff:
+        attrs["staff"] = staff["index"]
+    return {"id": str(node["id"]), "class": cls, "bbox": [x0, y0, x1, y1], "attributes": attrs}
+
+
 def place_local(node: dict[str, Any], shape: tuple[int, int]) -> np.ndarray:
     result = np.zeros(shape, dtype=bool)
     top, left = node["top"], node["left"]
@@ -149,7 +199,17 @@ def aggregate(rows: list[dict[str, Any]], source: str, class_name: str | None = 
     selected = [
         row for row in rows if row["source"] == source and (class_name is None or row["class"] == class_name)
     ]
-    metrics = ("iou", "boundary_f1", "leakage", "staff_leakage", "area_ratio")
+    metrics = (
+        "iou",
+        "dice",
+        "boundary_f1",
+        "leakage",
+        "background_leakage",
+        "staff_leakage",
+        "staff_intersection_recall",
+        "foreground_recall_at_staff_intersections",
+        "area_ratio",
+    )
     return {
         "instances": len(selected),
         **{
@@ -177,9 +237,19 @@ def main() -> None:
         help="Evaluate the single-mask token used by decoder fine-tuning.",
     )
     parser.add_argument("--mask-threshold", type=float, help="Override the SAM2 logit threshold.")
+    parser.add_argument(
+        "--strategies",
+        default="box_only,box_positive,box_pos_neg_staff_unfiltered,box_pos_neg_staff_protected",
+        help="Comma-separated prompt strategies to evaluate.",
+    )
     parser.add_argument("--out", type=Path, default=ROOT / "outputs/muscima_sam2_mask_baseline")
     args = parser.parse_args()
     classes = tuple(item.strip() for item in args.classes.split(",") if item.strip())
+    strategies = tuple(item.strip() for item in args.strategies.split(",") if item.strip())
+    allowed_strategies = set(refine_masks_sam2.LEGACY_STRATEGIES)
+    unknown = sorted(set(strategies) - allowed_strategies)
+    if unknown:
+        parser.error(f"unknown strategies: {', '.join(unknown)}")
     all_paths = sorted(ANNOTATIONS.glob("*.xml"))
     if args.writers:
         writers = parse_writer_spec(args.writers)
@@ -199,8 +269,6 @@ def main() -> None:
     if args.decoder_state:
         state = torch.load(args.decoder_state.resolve(), map_location=predictor.device, weights_only=True)
         predictor.model.sam_mask_decoder.load_state_dict(state)
-    sam_source = "sam2_adapted" if args.decoder_state else "sam2_zero_shot"
-
     with torch.inference_mode():
         for xml_path in xml_paths:
             page_id = xml_path.stem
@@ -219,26 +287,38 @@ def main() -> None:
                     selected.append(node)
                     by_class[node["class"]] += 1
 
+            staves = build_staff_groups(nodes)
             predictor.set_image(image)
             for node in selected:
                 box = np.asarray(
                     [node["left"], node["top"], node["left"] + node["width"], node["top"] + node["height"]],
                     dtype=np.float32,
                 )
-                masks, scores, _ = predictor.predict(box=box, multimask_output=not args.single_mask)
-                best = int(np.argmax(scores))
-                pred = np.asarray(masks[best], dtype=bool)
                 gold = place_local(node, page_shape)
                 bbox = np.zeros(page_shape, dtype=bool)
                 bbox[node["top"] : node["top"] + node["height"], node["left"] : node["left"] + node["width"]] = True
-                for source, candidate in ((sam_source, pred), ("bbox_mask", bbox)):
+                symbol = prompt_symbol(node, staves, page_shape)
+                candidates: list[tuple[str, np.ndarray, float | None]] = [("bbox_mask", bbox, None)]
+                for strategy in strategies:
+                    point_coords, point_labels, _ = refine_masks_sam2.build_prompt_points(
+                        symbol, staves, image_size=(page_shape[1], page_shape[0]), strategy=strategy
+                    )
+                    masks, scores, _ = predictor.predict(
+                        point_coords=point_coords,
+                        point_labels=point_labels,
+                        box=box,
+                        multimask_output=not args.single_mask,
+                    )
+                    best = int(np.argmax(scores))
+                    candidates.append((f"sam2_{strategy}", np.asarray(masks[best], dtype=bool), float(scores[best])))
+                for source, candidate, score in candidates:
                     rows.append(
                         {
                             "page": page_id,
                             "symbol_id": node["id"],
                             "class": node["class"],
                             "source": source,
-                            "sam2_score": float(scores[best]) if source == "sam2_zero_shot" else None,
+                            "sam2_score": score,
                             **mask_metrics(candidate, gold, staff_mask),
                         }
                     )
@@ -254,13 +334,12 @@ def main() -> None:
         "multimask_output": not args.single_mask,
         "mask_threshold": predictor.mask_threshold,
         "writers": sorted({annotation_writer_id(path) for path in xml_paths}),
-        "overall": {
-            source: aggregate(rows, source) for source in ("bbox_mask", sam_source)
-        },
+        "strategies": list(strategies),
+        "overall": {source: aggregate(rows, source) for source in ("bbox_mask", *(f"sam2_{s}" for s in strategies))},
         "per_class": {
             class_name: {
                 source: aggregate(rows, source, class_name)
-                for source in ("bbox_mask", sam_source)
+                for source in ("bbox_mask", *(f"sam2_{s}" for s in strategies))
             }
             for class_name in classes
         },

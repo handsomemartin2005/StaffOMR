@@ -65,6 +65,11 @@ def main() -> None:
     parser.add_argument("--deim-inference-mode", choices=("full", "tile", "auto"), default="auto")
     parser.add_argument("--deim-tile-size", type=int, default=1280)
     parser.add_argument("--deim-tile-overlap", type=float, default=0.25)
+    parser.add_argument(
+        "--deim-tile-full-height",
+        action="store_true",
+        help="Force DEIM tiled inference to use full-height vertical tiles.",
+    )
     parser.add_argument("--deim-resize-mode", choices=("auto", "stretch", "keep-aspect", "original"), default="auto")
     parser.add_argument("--deim-input-size", type=int, default=640)
     parser.add_argument("--deim-taxonomy", choices=("base", "expanded", "expanded_clean"), default="base")
@@ -115,6 +120,7 @@ def main() -> None:
     parser.add_argument("--v2-1-symbol-crop-family-mass-threshold", type=float, default=0.50)
     parser.add_argument("--v2-1-symbol-crop-device", default="cpu")
     parser.add_argument("--skip-eval", action="store_true")
+    parser.add_argument("--skip-ocr", action="store_true", help="Skip OCR text extraction when only symbols/semantics are needed.")
     args = parser.parse_args()
 
     root = args.workdir.resolve()
@@ -279,6 +285,7 @@ def main() -> None:
                 str(args.deim_tile_size),
                 "--tile-overlap",
                 str(args.deim_tile_overlap),
+                *( ["--tile-full-height"] if args.deim_tile_full_height else [] ),
                 "--resize-mode",
                 args.deim_resize_mode,
                 "--input-size",
@@ -663,19 +670,24 @@ def main() -> None:
             "relation_overlay": str(relation_overlay),
             "metrics": str(v2_1_metrics),
         }
-    run(
-        [
-            py,
-            "tools/ocr_score_text.py",
-            "--symbols-json",
-            str(symbols_for_downstream),
-            "--out-json",
-            str(ocr_json),
-            "--overlay",
-            str(out / "ocr" / "ocr_overlay.png"),
-        ],
-        root,
-    )
+    if args.skip_ocr:
+        # Downstream reconstruction only needs a symbols JSON when OCR is not
+        # part of the requested run.  Keep the path explicit in the summary.
+        ocr_json = symbols_for_downstream
+    else:
+        run(
+            [
+                py,
+                "tools/ocr_score_text.py",
+                "--symbols-json",
+                str(symbols_for_downstream),
+                "--out-json",
+                str(ocr_json),
+                "--overlay",
+                str(out / "ocr" / "ocr_overlay.png"),
+            ],
+            root,
+        )
     if not args.skip_eval:
         run(
             [

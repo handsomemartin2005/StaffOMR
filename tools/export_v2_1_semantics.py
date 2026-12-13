@@ -335,9 +335,9 @@ def slur_statuses_for_events(events: list[dict[str, Any]]) -> dict[str, list[tup
     return {event_id: sorted(values, key=lambda item: item[0]) for event_id, values in statuses.items()}
 
 
-def add_attributes(measure: ET.Element, clef_type: str | None) -> None:
+def add_attributes(measure: ET.Element, clef_type: str | None, divisions: int = DIVISIONS) -> None:
     attrs = ET.SubElement(measure, "attributes")
-    add_text(attrs, "divisions", DIVISIONS)
+    add_text(attrs, "divisions", divisions)
     key = ET.SubElement(attrs, "key")
     add_text(key, "fifths", 0)
     time = ET.SubElement(attrs, "time")
@@ -416,10 +416,10 @@ def semantic_to_musicxml(semantics: dict[str, Any]) -> ET.ElementTree:
 
     for part in semantics.get("parts", []):
         part_el = ET.SubElement(root, "part", {"id": part["id"]})
-        for measure_data in part.get("measures", []):
+        for measure_index, measure_data in enumerate(part.get("measures", [])):
             measure_el = ET.SubElement(part_el, "measure", {"number": str(measure_data["number"])})
-            if int(measure_data["number"]) == 1:
-                add_attributes(measure_el, part.get("clef_type"))
+            if measure_index == 0:
+                add_attributes(measure_el, part.get("clef_type"), max(1, int(semantics.get("divisions") or DIVISIONS)))
             previous_x: float | None = None
             events = measure_data.get("events", [])
             beam_statuses = beam_statuses_for_events(events)

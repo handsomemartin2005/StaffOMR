@@ -37,6 +37,13 @@ def load_olimpic_modules(olimpic_root: Path):
 
 def linearize_musicxml(path: Path, Linearizer, MxlFile) -> str:
     tree = ET.ElementTree(ET.fromstring(path.read_text(encoding="utf-8")))
+    if __package__:
+        from .staff_query_lmx import staff_query_parts, linearize_staff_query
+    else:
+        from staff_query_lmx import staff_query_parts, linearize_staff_query
+    parts = staff_query_parts(tree.getroot())
+    if parts:
+        return linearize_staff_query(parts, Linearizer, sys.stderr)
     mxl = MxlFile(tree)
     try:
         part = mxl.get_piano_part()

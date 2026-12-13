@@ -1,0 +1,174 @@
+<mxfile host="Electron">
+  <diagram id="extract_07" name="07 Rhythm">
+    <mxGraphModel page="1" pageScale="1" pageWidth="707" pageHeight="368" grid="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rhythm_module" parent="1" style="group;" value="" vertex="1">
+          <mxGeometry height="337.75" width="676.761905" x="15.0" y="15.0" as="geometry" />
+        </mxCell>
+        <mxCell id="rhythm" parent="rhythm_module" style="fillColor=#eeeeee;strokeColor=#909294;strokeWidth=2.27;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=25.62;fontStyle=0;fontColor=#101010;rounded=1;absoluteArcSize=1;arcSize=38.86;" value="" vertex="1">
+          <mxGeometry height="337.75" width="676.761905" as="geometry" />
+        </mxCell>
+        <mxCell id="rhythm_title" parent="rhythm_module" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=34.16;fontStyle=1;fontColor=#101010;" value="Rhythm &amp;amp; Musical State Head" vertex="1">
+          <mxGeometry height="44" width="666.761905" x="5" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="triplet_head0" parent="rhythm_module" style="ellipse;fillColor=#111111;strokeColor=none;strokeWidth=2.27;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=29.04;fontStyle=0;fontColor=#101010;rotation=-25;" value="" vertex="1">
+          <mxGeometry height="8.095238095238095" width="12.952380952380953" x="38.857143" y="207.186667" as="geometry" />
+        </mxCell>
+        <mxCell id="triplet_stem0" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#111111;strokeWidth=2.59;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="51.80952414285707" y="211.23428571428553" as="sourcePoint" />
+            <mxPoint x="51.80952414285707" y="178.85333333333324" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="triplet_head1" parent="rhythm_module" style="ellipse;fillColor=#111111;strokeColor=none;strokeWidth=2.27;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=29.04;fontStyle=0;fontColor=#101010;rotation=-25;" value="" vertex="1">
+          <mxGeometry height="8.095238095238095" width="12.952380952380953" x="66.380953" y="207.186667" as="geometry" />
+        </mxCell>
+        <mxCell id="triplet_stem1" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#111111;strokeWidth=2.59;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="79.3333336666667" y="211.23428571428553" as="sourcePoint" />
+            <mxPoint x="79.3333336666667" y="178.85333333333324" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="triplet_head2" parent="rhythm_module" style="ellipse;fillColor=#111111;strokeColor=none;strokeWidth=2.27;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=29.04;fontStyle=0;fontColor=#101010;rotation=-25;" value="" vertex="1">
+          <mxGeometry height="8.095238095238095" width="12.952380952380953" x="93.904762" y="207.186667" as="geometry" />
+        </mxCell>
+        <mxCell id="triplet_stem2" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#111111;strokeWidth=2.59;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="106.85714319047611" y="211.23428571428553" as="sourcePoint" />
+            <mxPoint x="106.85714319047611" y="178.85333333333324" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="triplet_beam" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#111111;strokeWidth=5.50;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50.19047652380959" y="180.47238095238072" as="sourcePoint" />
+            <mxPoint x="106.85714319047611" y="180.47238095238072" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="triplet_left" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=0;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#474b4d;strokeWidth=1.62;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="45.333333666666704" y="161.0438095238094" />
+            </Array>
+            <mxPoint x="45.333333666666704" y="169.13904761904746" as="sourcePoint" />
+            <mxPoint x="68.00000033333322" y="161.0438095238094" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="triplet_right" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=0;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#474b4d;strokeWidth=1.62;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110.09523842857152" y="161.0438095238094" />
+            </Array>
+            <mxPoint x="89.04761938095226" y="161.0438095238094" as="sourcePoint" />
+            <mxPoint x="110.09523842857152" y="169.13904761904746" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="triplet_no" parent="rhythm_module" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=22.21;fontStyle=0;fontColor=#101010;" value="3" vertex="1">
+          <mxGeometry height="22.666666666666668" width="14.571428571428571" x="70.428572" y="149.710476" as="geometry" />
+        </mxCell>
+        <mxCell id="rhythm_staff0" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#414141;strokeWidth=1.38;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.8571431904761" y="161.0438095238094" as="sourcePoint" />
+            <mxPoint x="187.80952414285707" y="161.0438095238094" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhythm_staff1" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#414141;strokeWidth=1.38;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.8571431904761" y="172.37714285714264" as="sourcePoint" />
+            <mxPoint x="187.80952414285707" y="172.37714285714264" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhythm_staff2" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#414141;strokeWidth=1.38;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.8571431904761" y="183.71047619047613" as="sourcePoint" />
+            <mxPoint x="187.80952414285707" y="183.71047619047613" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhythm_staff3" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#414141;strokeWidth=1.38;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.8571431904761" y="195.0438095238094" as="sourcePoint" />
+            <mxPoint x="187.80952414285707" y="195.0438095238094" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhythm_staff4" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#414141;strokeWidth=1.38;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140.8571431904761" y="206.37714285714264" as="sourcePoint" />
+            <mxPoint x="187.80952414285707" y="206.37714285714264" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhythm_clef" parent="rhythm_module" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Segoe UI Symbol;fontSize=61.52;fontStyle=0;fontColor=#101010;" value="𝄞" vertex="1">
+          <mxGeometry height="93.90476190476191" width="51.80952380952381" x="137.619048" y="138.377143" as="geometry" />
+        </mxCell>
+        <mxCell id="state_grid" parent="rhythm_module" style="fillColor=#ffffff;strokeColor=#777777;strokeWidth=2.27;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=25.62;fontStyle=0;fontColor=#101010;rounded=0;absoluteArcSize=1;arcSize=0.00;" value="" vertex="1">
+          <mxGeometry height="85.80952380952381" width="85.80952380952381" x="229.904762" y="141.615238" as="geometry" />
+        </mxCell>
+        <mxCell id="state_grid_v1" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#a5a6a8;strokeWidth=1.30;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="251.3571431904761" y="141.61523809523806" as="sourcePoint" />
+            <mxPoint x="251.3571431904761" y="227.42476190476168" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="state_grid_v2" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#a5a6a8;strokeWidth=1.30;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="272.8095241428573" y="141.61523809523806" as="sourcePoint" />
+            <mxPoint x="272.8095241428573" y="227.42476190476168" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="state_grid_v3" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#a5a6a8;strokeWidth=1.30;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="294.26190509523803" y="141.61523809523806" as="sourcePoint" />
+            <mxPoint x="294.26190509523803" y="227.42476190476168" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="state_grid_h1" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#a5a6a8;strokeWidth=1.30;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="229.90476223809515" y="163.06761904761902" as="sourcePoint" />
+            <mxPoint x="315.7142860476192" y="163.06761904761902" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="state_grid_h2" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#a5a6a8;strokeWidth=1.30;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="229.90476223809515" y="184.51999999999975" as="sourcePoint" />
+            <mxPoint x="315.7142860476192" y="184.51999999999975" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="state_grid_h3" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=none;endSize=9.7;endFill=1;strokeColor=#a5a6a8;strokeWidth=1.30;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="229.90476223809515" y="205.97238095238072" as="sourcePoint" />
+            <mxPoint x="315.7142860476192" y="205.97238095238072" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xml_page" parent="rhythm_module" style="shape=stencil(lZHNDsIgEISfhmtDwRg91/oe2G6FiECAtvr2QtafBg/aC9mZ4cuGgfAmSOGAMDoTfiCM1ZSmM2lZaBEcdBHNSXglThowCdHbC8yqj09GGQlexZzylvBmsB7O3o6mR+1Evpmnq53y7htytKKvbffSOSKglVkA+9VEes4XUm+r3YatZOiPRX8hnbYB3ioNn2YGpTUWu8zLJpOF/8fbBw==);fillColor=#fafafa;strokeColor=#474b4d;strokeWidth=2.02;" value="" vertex="1">
+          <mxGeometry height="153.80952380952382" width="259.04761904761904" x="375.619048" y="107.615238" as="geometry" />
+        </mxCell>
+        <mxCell id="xml_fold" parent="rhythm_module" style="shape=stencil(jZBbDsIgEEVXw69BWEJb94HttExEIIBt3b2Q8UHQD3/I3Hs5mQeTXdTKAxN8Y7JnQhw5z2/WutEqehgTmasKqM4GKIkpuAtsOKUng1ZDwFRSOTDZzS7AEtzNTqS9Kj9LdXVr6b0Txw/81e3eOicCDNoKyMN9IbX3E/oLGY2L8Fa5+Mw8ozG0cp23O2aLLiuHBw==);fillColor=#eaeaea;strokeColor=#474b4d;strokeWidth=2.02;" value="" vertex="1">
+          <mxGeometry height="25.904761904761905" width="25.904761904761905" x="608.761905" y="107.615238" as="geometry" />
+        </mxCell>
+        <mxCell id="xml_line0" parent="rhythm_module" style="text;strokeColor=none;fillColor=none;align=left;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=24.77;fontStyle=0;fontColor=#101010;" value="&amp;lt;MusicXML&amp;gt;" vertex="1">
+          <mxGeometry height="27.523809523809526" width="238" x="390.190477" y="117.329524" as="geometry" />
+        </mxCell>
+        <mxCell id="xml_line1" parent="rhythm_module" style="text;strokeColor=none;fillColor=none;align=left;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=19.57;fontStyle=0;fontColor=#101010;" value="&amp;lt;note&amp;gt; E♭5, 1/8 &amp;lt;/note&amp;gt;" vertex="1">
+          <mxGeometry height="27.523809523809526" width="238" x="404.761905" y="143.234286" as="geometry" />
+        </mxCell>
+        <mxCell id="xml_line2" parent="rhythm_module" style="text;strokeColor=none;fillColor=none;align=left;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=20.56;fontStyle=0;fontColor=#101010;" value="&amp;lt;note&amp;gt; F4, 1/8 &amp;lt;/note&amp;gt;" vertex="1">
+          <mxGeometry height="27.523809523809526" width="238" x="404.761905" y="169.139048" as="geometry" />
+        </mxCell>
+        <mxCell id="xml_line3" parent="rhythm_module" style="text;strokeColor=none;fillColor=none;align=left;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=20.57;fontStyle=0;fontColor=#101010;" value="&amp;lt;note&amp;gt; C4, 1/4 &amp;lt;/note&amp;gt;" vertex="1">
+          <mxGeometry height="27.523809523809526" width="238" x="404.761905" y="195.04381" as="geometry" />
+        </mxCell>
+        <mxCell id="xml_line4" parent="rhythm_module" style="text;strokeColor=none;fillColor=none;align=left;html=1;whiteSpace=nowrap;spacing=0;fontFamily=Comic Sans MS;fontSize=24.77;fontStyle=0;fontColor=#101010;" value="&amp;lt;/MusicXML&amp;gt;" vertex="1">
+          <mxGeometry height="27.523809523809526" width="238" x="390.190477" y="220.948571" as="geometry" />
+        </mxCell>
+        <mxCell id="clef_to_grid" edge="1" parent="rhythm_module" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=block;endSize=9.7;endFill=1;strokeColor=#474b4d;strokeWidth=2.67;entryX=-0.01887;entryY=0.49057;entryPerimeter=0;" target="state_grid">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="189.42857176190478" y="183.71047619047613" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="grid_to_xml" edge="1" parent="rhythm_module" source="state_grid" style="edgeStyle=none;html=1;rounded=1;arcSize=10;endArrow=block;endSize=9.7;endFill=1;strokeColor=#474b4d;strokeWidth=2.67;exitX=1.00000;exitY=0.49057;exitPerimeter=0;entryX=-0.00625;entryY=0.49474;entryPerimeter=0;" target="xml_page">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

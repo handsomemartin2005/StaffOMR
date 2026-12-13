@@ -1,0 +1,72 @@
+{
+ "GrandStaff-LMX_source": {
+  "inputs": 160,
+  "notes": 11362,
+  "center": 52.26720647773279,
+  "shift": 55.87898257349058,
+  "blank_fraction": 0.3159654990318606
+ },
+ "GrandStaff-LMX_77141": {
+  "inputs": 50,
+  "notes": 3881,
+  "center": 57.38263334192219,
+  "shift": 62.02988920381345,
+  "blank_fraction": 0.25689255346560164
+ },
+ "GrandStaff-LMX_77142": {
+  "inputs": 50,
+  "notes": 4069,
+  "center": 59.9208650774146,
+  "shift": 64.57974932415827,
+  "blank_fraction": 0.245023347259769
+ },
+ "GrandStaff-LMX_77143": {
+  "inputs": 50,
+  "notes": 3845,
+  "center": 57.27256176853056,
+  "shift": 63.890247074122236,
+  "blank_fraction": 0.25487646293888166
+ },
+ "OLiMPiC_source": {
+  "inputs": 160,
+  "notes": 9391,
+  "center": 229.58588009796614,
+  "shift": 43.956447662655734,
+  "blank_fraction": 0.0075604301991268235
+ },
+ "OLiMPiC_77141": {
+  "inputs": 185,
+  "notes": 11768,
+  "center": 229.04367777022435,
+  "shift": 47.833361658735555,
+  "blank_fraction": 0.0015295717199184228
+ },
+ "OLiMPiC_77142": {
+  "inputs": 184,
+  "notes": 11249,
+  "center": 227.52822473108722,
+  "shift": 44.400124455507154,
+  "blank_fraction": 0.0036447684238598986
+ },
+ "OLiMPiC_77143": {
+  "inputs": 186,
+  "notes": 11325,
+  "center": 228.81183222958057,
+  "shift": 47.54896247240618,
+  "blank_fraction": 0.002295805739514349
+ },
+ "DoReMi_source": {
+  "inputs": 160,
+  "notes": 9736,
+  "center": 247.97884141331141,
+  "shift": 63.24702136400986,
+  "blank_fraction": 0.0
+ },
+ "Kozeluh_source": {
+  "inputs": 160,
+  "notes": 11269,
+  "center": 191.8775401544059,
+  "shift": 47.38539355754725,
+  "blank_fraction": 0.06895021741059544
+ }
+}

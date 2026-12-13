@@ -1,0 +1,15 @@
+{
+ "main": "0fbb2e02f5683f6d71a13e5f61d62088c8cc664035ba12be25eb9825379cfae7",
+ "rep": "a6320103d9a4e597b41d4c88bc470dc52a83cb0fc83bf3f8e40930fd6e2ffb1d",
+ "runner": "4f0024cdd6b3cc42bde207059355c289ecdcbd8cc946b9899a00848b0cf3d69f",
+ "seeds": [
+  77141,
+  77142,
+  77143
+ ],
+ "steps": [
+  120,
+  720
+ ],
+ "support": 50
+}

@@ -1,0 +1,13 @@
+{
+ "runner": "b3ae648e96a6c515fd8a2e6ba6f48ce8e7bcb6e4a77f3a2bed35e5902a0de1e9",
+ "previous": "9c1cb49ea919b741ab5c1f6ed30c716955ec738b70ddabb5a9764d152fe26569",
+ "extra": "a6320103d9a4e597b41d4c88bc470dc52a83cb0fc83bf3f8e40930fd6e2ffb1d",
+ "steps": 720,
+ "lr": 0.00035,
+ "shots": 50,
+ "seeds": [
+  77141,
+  77142,
+  77143
+ ]
+}

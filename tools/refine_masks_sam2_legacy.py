@@ -11,6 +11,18 @@ from PIL import Image
 from omr_v2_common import read_json, write_json
 
 
+# These four names are the controlled prompt ablation.  The historical
+# ``box_pos_neg_staff`` name is retained as an alias for the unfiltered
+# condition so existing cached runs remain readable.
+PROMPT_STRATEGIES = (
+    "box_only",
+    "box_positive",
+    "box_pos_neg_staff_unfiltered",
+    "box_pos_neg_staff_protected",
+    "box_pos_neg_staff",
+)
+
+
 def choose_device(requested: str) -> str:
     if requested != "auto":
         return requested
@@ -78,8 +90,6 @@ def negative_staff_points(
     height: int,
 ) -> list[tuple[float, float]]:
     cls = str(symbol.get("class") or "")
-    if cls in {"filled_notehead", "open_notehead", "ledger_line", "barline"}:
-        return []
     staff_lines = staff_lines_for_symbol(symbol, staves)
     if not staff_lines:
         return []
@@ -121,8 +131,20 @@ def build_prompt_points(
     width, height = image_size
     positives = [clamp_point(point, width, height) for point in positive_points(symbol)]
     negatives: list[list[float]] = []
-    if strategy == "box_pos_neg_staff":
+    if strategy in {"box_pos_neg_staff", "box_pos_neg_staff_unfiltered", "box_pos_neg_staff_protected"}:
         negatives = [clamp_point(point, width, height) for point in negative_staff_points(symbol, staves, width, height)]
+
+    removed_support_negatives = 0
+    if strategy == "box_pos_neg_staff_protected":
+        x0, y0, x1, y1 = (float(value) for value in symbol["bbox"])
+        kept: list[list[float]] = []
+        for point in negatives:
+            inside = x0 <= point[0] <= x1 and y0 <= point[1] <= y1
+            if inside:
+                removed_support_negatives += 1
+            else:
+                kept.append(point)
+        negatives = kept
 
     points = positives + negatives
     if not points:
@@ -132,6 +154,8 @@ def build_prompt_points(
         "strategy": strategy,
         "positive_points": positives,
         "negative_points": negatives,
+        "removed_support_negatives": removed_support_negatives,
+        "negative_filter": "detector_box" if strategy == "box_pos_neg_staff_protected" else "none",
     }
     return np.array(points, dtype=np.float32), np.array(labels, dtype=np.int32), metadata
 
@@ -220,7 +244,7 @@ def main() -> None:
     parser.add_argument("--multimask-output", action="store_true")
     parser.add_argument(
         "--prompt-strategy",
-        choices=("box_only", "box_positive", "box_pos_neg_staff"),
+        choices=PROMPT_STRATEGIES,
         default="box_only",
         help="SAM2 prompt ablation strategy. box_only matches the original behavior.",
     )

@@ -1,0 +1,41 @@
+{
+ "steps": 500,
+ "seeds": [
+  77141,
+  77142,
+  77143
+ ],
+ "arms": {
+  "reader": [
+   0.0,
+   1.0
+  ],
+  "mean": [
+   0.5,
+   0.5
+  ],
+  "sum": [
+   1.0,
+   1.0
+  ],
+  "vsm2": [
+   2.0,
+   0.0
+  ],
+  "cnn_sum": [
+   1.0,
+   1.0
+  ],
+  "cnn_mean": [
+   0.5,
+   0.5
+  ]
+ },
+ "primary": "mean",
+ "support_pages": 50,
+ "script": "28562ef365200a52eb4e8963b630370dbadd1d400a0c5a74eaa360ea60cb10d6",
+ "model": "e35196da727b85b68a3fcf4a05341970d3161fd2a151a818795bc4576d02d760",
+ "memory": "4f0024cdd6b3cc42bde207059355c289ecdcbd8cc946b9899a00848b0cf3d69f",
+ "main": "0fbb2e02f5683f6d71a13e5f61d62088c8cc664035ba12be25eb9825379cfae7",
+ "extra": "a6320103d9a4e597b41d4c88bc470dc52a83cb0fc83bf3f8e40930fd6e2ffb1d"
+}

@@ -1,0 +1,710 @@
+{
+  "schema_version": 1,
+  "kind": "experiment_queue_design",
+  "date": "2026-10-25",
+  "timezone": "Asia/Shanghai",
+  "status": "completed",
+  "execution_started": true,
+  "working_window_hours": 12,
+  "time_budget_note": "Planning allocations, not measured runtimes or completion guarantees. Update after fixed smoke runs without selecting by accuracy.",
+  "workspace": "D:/PyCharmPojects/Staff",
+  "output_root": "outputs/rebuttal_20261025",
+  "specification": "paper/aaai27/rebuttal/experiment_queue_20261025.md",
+  "resources": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_vram_gib_approx": 16,
+    "system_ram_gib_approx": 16,
+    "logical_cpus": 16,
+    "max_gpu_jobs": 1,
+    "initial_max_heavy_cpu_jobs": 1,
+    "initial_max_light_cpu_jobs": 1,
+    "timing_exclusive_of_other_queue_heavy_jobs": true
+  },
+  "completion_policy": {
+    "preserve_original_outputs": true,
+    "verify_cache_input_config_model_code_converter_identity": true,
+    "target_metric_based_main_configuration_selection": false,
+    "not_attempted_is_not_an_algorithm_failure": true,
+    "unsupported_metrics_remain_unavailable": true,
+    "uncompleted_comparisons_remain_evidence_gaps": true,
+    "automatic_external_publication": false
+  },
+  "tasks": [
+    {
+      "id": "G0",
+      "title": "Freeze submitted result mapping and evaluation manifests",
+      "priority": "P0",
+      "status": "completed",
+      "depends_on": [],
+      "resource": "light_cpu_and_audit",
+      "initial_budget_minutes": 45,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "outputs": [
+        "submission_result_map.csv",
+        "evaluation_manifest.csv",
+        "fixed_probe_ids.json"
+      ],
+      "gates_produced": [
+        "input_manifest_locked",
+        "submitted_run_mapping_verified"
+      ],
+      "acceptance": "Identify actual submitted sources and every core result, or explicitly flag unresolved mapping. Lock input IDs and probe selection before scores. Input-only work may proceed when input_manifest_locked is satisfied even if submitted_run_mapping_verified is pending.",
+      "completed_gates": [
+        "input_manifest_locked",
+        "submitted_score_version_user_confirmed",
+        "submitted_run_mapping_verified"
+      ],
+      "execution_state": {
+        "job": "G0",
+        "status": "completed",
+        "updated_at": "2026-10-24T18:31:36.970165+00:00",
+        "items": 248,
+        "submission_score": 8.985,
+        "submission_result_map": "G0/submission_result_map.csv",
+        "pdf_identity": "user-confirmed score version; no locally verified PDF containing8.985"
+      }
+    },
+    {
+      "id": "A1",
+      "title": "Parameter provenance, baseline protocol and overlap audit",
+      "priority": "P0",
+      "status": "audit_completed",
+      "depends_on": [
+        "G0"
+      ],
+      "resource": "light_cpu_and_audit",
+      "initial_budget_minutes": 120,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "outputs": [
+        "baseline_protocol.csv",
+        "parameter_provenance.csv",
+        "overlap_audit.json",
+        "dataset_composition.csv"
+      ],
+      "acceptance": "Trace selection and target exposure per reported run; disclose unknown coverage and verify source/document identifiers. Historical target-informed outputs are not retroactively labeled source-only.",
+      "execution_state": {
+        "job": "A1",
+        "status": "audit_completed",
+        "updated_at": "2026-10-24T19:23:37.211278+00:00",
+        "items": 248,
+        "detector_overlap_checked": 1714,
+        "auxiliary_overlap": "5 Polish test images; exclusion control preserves all 48 endpoints",
+        "target_parameter_selection": "OLiMPiC target score selection documented; historical source-only claim not certified"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Conversion, metric and failure-denominator audit",
+      "priority": "P0",
+      "status": "completed",
+      "depends_on": [
+        "G0"
+      ],
+      "resource": "cpu_and_implementation",
+      "initial_budget_minutes": 90,
+      "reviewers": [
+        "bdAh",
+        "NCN7"
+      ],
+      "needs_adapter_work": true,
+      "reference_tools": [
+        "tools/paper_evidence_metrics.py",
+        "tools/evaluate_olimpic_official_metrics.py",
+        ".local-tools/olimpic-icdar24/zeus/ser_metric.py"
+      ],
+      "outputs": [
+        "evaluation_protocol.md",
+        "conversion_audit.csv",
+        "failure_policy.json",
+        "metric_validation.json"
+      ],
+      "acceptance": "Drive evaluation from manifest, retain failures, verify representation adapters and distinguish SMT conversion failures from recognition failure. Compute micro-F1 from per-input matched counts.",
+      "execution_state": {
+        "job": "A2",
+        "status": "completed",
+        "updated_at": "2026-10-24T18:31:36.967563+00:00",
+        "representation_checks": "15 tests passed",
+        "native_polish_gold_events_retained": 10121,
+        "grace_policies": "historical and harmonized separately reported",
+        "TEDn_implementation": "original official ZSS"
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Audiveris modular baseline on matched Polish and Debussy inputs",
+      "priority": "P0",
+      "status": "completed",
+      "depends_on": [
+        "G0"
+      ],
+      "scoring_depends_on": [
+        "A2"
+      ],
+      "resource": "heavy_cpu",
+      "initial_budget_minutes": 180,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "input_gate": "input_manifest_locked",
+      "can_use_partial_G0_for_raw_inference": true,
+      "fixed_smoke_items": 6,
+      "target_items": 48,
+      "initial_timeout_seconds_per_item": 600,
+      "needs_adapter_work": true,
+      "reference_tools": [
+        ".local-tools/audiveris/5.10.2/Audiveris/Audiveris.exe"
+      ],
+      "outputs": [
+        "raw_outputs/",
+        "run_status.jsonl",
+        "per_item_results.csv",
+        "modular_baseline_table.csv"
+      ],
+      "acceptance": "Attempt all fixed 24+24 inputs with consistent settings; retain all statuses and native outputs. Any budget-limited incomplete run is explicitly partial. oemer may be a technical fallback or disclosed extra baseline, never selected because of scores.",
+      "execution_state": {
+        "job": "B1",
+        "status": "completed",
+        "updated_at": "2026-10-24T19:23:37.211278+00:00",
+        "items": 48,
+        "scored": 48,
+        "debussy_success": 19,
+        "debussy_process_error": 5,
+        "polish_success": 24
+      }
+    },
+    {
+      "id": "B1_ocr",
+      "title": "Audiveris default OCR dependency completion and all-input rerun",
+      "priority": "P0",
+      "status": "completed",
+      "depends_on": [
+        "G0",
+        "B6"
+      ],
+      "resource": "heavy_cpu",
+      "target_items": 61,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "outputs": [
+        "protocol.json",
+        "all_execution_summary.json",
+        "dependency_comparison_summary.csv",
+        "export_conditioned_comparison.csv"
+      ],
+      "acceptance": "All original48 and extension13 rerun with official default English OCR; preserve earlier outputs and use complete dependency results uniformly.",
+      "execution_state": {
+        "job": "B1_ocr",
+        "status": "completed",
+        "updated_at": "2026-10-24T19:24:40.981131+00:00",
+        "items": 61,
+        "original_inputs": 48,
+        "additional_inputs": 13,
+        "dependency_audit": "61 logs confirm default English OCR; 57/61 identical event counts; all Debussy counts unchanged",
+        "final_primary_baseline": true
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Structure metrics, OLiMPiC domain breakdown and numerical reconciliation",
+      "priority": "P0",
+      "status": "completed",
+      "depends_on": [
+        "A2"
+      ],
+      "resource": "cpu",
+      "initial_budget_minutes": 120,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "target_items_existing_predictions": 248,
+      "needs_adapter_work": true,
+      "outputs": [
+        "per_item_results.csv",
+        "structure_metrics.csv",
+        "olimpic_breakdown.csv",
+        "numeric_reconciliation.csv",
+        "metric_cases.md"
+      ],
+      "acceptance": "Use identical predictions per metric, document supported structure and failure scoring, verify synthetic/scanned metadata. SERnotuplets removes specified tokens on the same sample set; do not call it a no-tuplet subset. Reconcile both Debussy score versions and figure/table differences.",
+      "execution_state": {
+        "job": "B2",
+        "status": "completed",
+        "updated_at": "2026-10-24T19:24:40.981131+00:00",
+        "items": 248,
+        "rows": 792,
+        "official_olimpic_items": 200,
+        "domain": "synthetic",
+        "olimpic_source_scores": 13,
+        "primary_audiveris": "B1_ocr",
+        "official_event_count_identity": "600/600 after baseline update"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Controlled parser replacement",
+      "priority": "P1",
+      "status": "completed",
+      "depends_on": [
+        "A2"
+      ],
+      "resource": "cpu_and_implementation",
+      "initial_budget_minutes": 90,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "required_gate": "submitted_run_mapping_verified",
+      "target_items": 24,
+      "dataset": "Debussy24",
+      "variants": [
+        "no_relation",
+        "justified_geometric_alternative",
+        "submitted_parser"
+      ],
+      "conditional_variant": "learned_assembly_from_X1",
+      "needs_adapter_work": true,
+      "reference_tools": [
+        "tools/run_relation_edge_ablation.py"
+      ],
+      "outputs": [
+        "parser_protocol.md",
+        "per_item_results.csv",
+        "parser_comparison.csv"
+      ],
+      "acceptance": "First reproduce locked full baseline. Hold visual inputs, candidate scope and downstream reconstruction fixed where possible. Disclose any differences and do not claim full learned-parser comparison from local edge experiments.",
+      "execution_state": {
+        "job": "B3",
+        "status": "completed",
+        "updated_at": "2026-10-24T17:43:54.594855+00:00",
+        "items": 24,
+        "variants": 7,
+        "full_reproduction_verified": true
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Relation-threshold sensitivity around the locked main setting",
+      "priority": "P1",
+      "status": "completed",
+      "depends_on": [
+        "B3"
+      ],
+      "resource": "cpu",
+      "initial_budget_minutes": 60,
+      "reviewers": [
+        "bdAh",
+        "9PRF"
+      ],
+      "dataset": "Debussy24",
+      "target_items": 24,
+      "parameters": [
+        "note_stem_distance_scale",
+        "note_stem_x_scale",
+        "beam_endpoint_scale"
+      ],
+      "relative_factors": [
+        0.8,
+        0.9,
+        1.1,
+        1.2
+      ],
+      "include_default": true,
+      "design": "one_factor_at_a_time",
+      "configuration_count": 13,
+      "item_reconstructions": 312,
+      "needs_adapter_work": true,
+      "reference_tools": [
+        "tools/run_graph_parameter_ablation.py"
+      ],
+      "outputs": [
+        "threshold_configuration.json",
+        "effective_threshold_changes.csv",
+        "per_item_results.csv",
+        "sensitivity_summary.csv"
+      ],
+      "acceptance": "Report every configuration and default without selecting target-best. Check effective perturbations under pixel floors and edge changes. Existing different-configuration sweeps cannot substitute.",
+      "execution_state": {
+        "job": "B4",
+        "status": "completed",
+        "updated_at": "2026-10-24T17:45:10.907307+00:00",
+        "items": 24,
+        "variants": 13,
+        "full_reproduction_verified": true
+      }
+    },
+    {
+      "id": "B5",
+      "title": "SAM2 and prompt isolation",
+      "priority": "P1",
+      "status": "completed",
+      "depends_on": [
+        "A2"
+      ],
+      "resource": "gpu",
+      "initial_budget_minutes": 120,
+      "reviewers": [
+        "bdAh",
+        "9PRF"
+      ],
+      "required_gate": "submitted_run_mapping_verified",
+      "dataset": "Debussy24",
+      "target_items": 24,
+      "fixed_pilot_items": 2,
+      "variants": [
+        "no_sam2_real_geometry_fallback",
+        "sam2_box_only",
+        "verified_staff_aware_strategy"
+      ],
+      "needs_adapter_work": true,
+      "reference_tools": [
+        "tools/run_sam2_prompt_ablation.py"
+      ],
+      "outputs": [
+        "prompt_configuration.json",
+        "per_item_results.csv",
+        "sam2_prompt_comparison.csv"
+      ],
+      "acceptance": "Hold postprocessing and parser fixed; separate prompt effects from residual/fusion changes. If staff-aware was not the submitted default, label it exploratory. Use true labels for mask/edge accuracy claims.",
+      "execution_state": {
+        "job": "B5",
+        "status": "completed",
+        "updated_at": "2026-10-24T17:52:37.859740+00:00",
+        "items": 24,
+        "variants": 6,
+        "full_reproduction_verified": true
+      }
+    },
+    {
+      "id": "B6",
+      "title": "Real with/without-SAM2 end-to-end timing",
+      "priority": "P1",
+      "status": "completed",
+      "depends_on": [
+        "G0",
+        "B5"
+      ],
+      "resource": "exclusive_queue_cpu_gpu",
+      "initial_budget_minutes": 90,
+      "reviewers": [
+        "bdAh",
+        "9PRF"
+      ],
+      "fixed_items": 6,
+      "items_per_dataset": {
+        "Polish": 3,
+        "Debussy": 3
+      },
+      "configurations": 2,
+      "repetitions_per_item_configuration": 3,
+      "total_measured_runs": 36,
+      "needs_instrumentation": true,
+      "outputs": [
+        "timing_environment.json",
+        "timing_per_run.csv",
+        "stage_timing.csv",
+        "runtime_summary.csv"
+      ],
+      "acceptance": "Measure actual end-to-end execution and SAM2 stage, synchronize GPU, separate warmup/load, record sizes/symbol counts/memory and crop/page units. Do not use cache-read time or erase slow repeats.",
+      "execution_state": {
+        "job": "B6",
+        "status": "completed",
+        "updated_at": "2026-10-24T19:14:28.065138+00:00",
+        "runs": 36
+      }
+    },
+    {
+      "id": "B7",
+      "title": "Prior-art mechanism map and learned-assembly feasibility",
+      "priority": "P0_feasibility",
+      "status": "completed",
+      "depends_on": [],
+      "resource": "light_cpu_and_research",
+      "initial_budget_minutes": 60,
+      "reviewers": [
+        "bdAh",
+        "9PRF"
+      ],
+      "outputs": [
+        "prior_art_mechanism_matrix.md",
+        "learned_assembly_feasibility.md",
+        "local_relation_evidence_audit.json"
+      ],
+      "acceptance": "Verify closest methods, dates, interfaces and reproduction options. Audit existing writer-disjoint beam-notehead comparison, including results favoring learned heads. Identify whether X1 can fit without silently replacing full assembly by local prediction.",
+      "execution_state": {
+        "job": "B7",
+        "status": "completed",
+        "updated_at": "2026-10-24T18:31:36.967563+00:00",
+        "references": 8,
+        "positioning": "written",
+        "learned_comparison": "X1",
+        "prior_work_references": 8,
+        "dataset_references": 1,
+        "bibliography_entries": 9
+      }
+    },
+    {
+      "id": "B8",
+      "title": "Paired uncertainty and stage/case diagnostics",
+      "priority": "P0_aggregation",
+      "status": "completed",
+      "depends_on": [
+        "A2"
+      ],
+      "resource": "light_cpu_and_audit",
+      "initial_budget_minutes": 90,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "incremental_inputs": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "X1",
+        "X2"
+      ],
+      "bootstrap_replicates": 10000,
+      "seed": 20261025,
+      "outputs": [
+        "bootstrap_summary.json",
+        "per_item_differences.csv",
+        "stage_diagnostics.csv",
+        "case_selection.md"
+      ],
+      "acceptance": "Verify grouping before paired cluster resampling, recalculate micro-F1 from counts, report macro separately and retain failures. No fabricated per-item uncertainty or stage accuracy from internal confidence.",
+      "execution_state": {
+        "job": "B8",
+        "status": "completed",
+        "updated_at": "2026-10-24T19:40:11.359695+00:00",
+        "main_and_ablation_comparisons": 34,
+        "learned_relation_families": 5,
+        "coverage_comparisons": 3,
+        "common_export_diagnostics": 3,
+        "bootstrap_repetitions": 10000
+      }
+    },
+    {
+      "id": "X1",
+      "title": "Conditional learned-assembly reproduction",
+      "priority": "conditional_P1",
+      "status": "completed",
+      "depends_on": [
+        "B7",
+        "B3"
+      ],
+      "resource": "cpu_or_gpu_as_verified",
+      "initial_budget_minutes": 180,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "activation": "Verified method/data/interface and remaining budget; training/selection only on predeclared training/validation data.",
+      "outputs": [
+        "learned_assembly_protocol.md",
+        "per_item_results.csv",
+        "learned_comparison.csv"
+      ],
+      "acceptance": "Describe exact reproduced scope and training differences. If uncompleted, retain a full-assembly evidence gap; checkpoint absence alone is not proof of impossibility.",
+      "execution_state": {
+        "job": "X1",
+        "status": "completed",
+        "updated_at": "2026-10-24T18:36:14.248146+00:00",
+        "scope": "shared four-family relation prediction",
+        "epochs": 10,
+        "test_pages": 27
+      }
+    },
+    {
+      "id": "X2",
+      "title": "Conditional test-coverage expansion",
+      "priority": "conditional_P2",
+      "status": "completed",
+      "depends_on": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "resource": "cpu_or_gpu_as_required",
+      "initial_budget_minutes": 180,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "activation": "Core jobs complete or stable and budget sufficient. Freeze full standard split or reproducible extra subset before predictions.",
+      "outputs": [
+        "expansion_manifest.csv",
+        "per_item_results.csv",
+        "coverage_comparison.csv"
+      ],
+      "acceptance": "Run all compared methods on fixed extra IDs and distinguish original/expanded sets. Expansion does not establish historical target-free development.",
+      "execution_state": {
+        "job": "X2",
+        "status": "completed",
+        "updated_at": "2026-10-24T19:38:23.069522+00:00",
+        "additional_inputs": 13,
+        "combined_documents": 37,
+        "public_pool_documents": 37,
+        "combined_systems": 37,
+        "public_pool_systems": 491,
+        "compared_methods": [
+          "rigor",
+          "audiveris"
+        ]
+      }
+    },
+    {
+      "id": "Z0",
+      "title": "Evidence package and reviewer response ledger",
+      "priority": "P0_closeout",
+      "status": "completed",
+      "depends_on": [
+        "G0",
+        "A1",
+        "A2",
+        "B7",
+        "B8"
+      ],
+      "resource": "light_cpu_and_audit",
+      "initial_budget_minutes": 60,
+      "reviewers": [
+        "bdAh",
+        "9PRF",
+        "NCN7"
+      ],
+      "collect_and_label_completion_for": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "X1",
+        "X2"
+      ],
+      "outputs": [
+        "result_tables/",
+        "reviewer_response_ledger.md",
+        "artifact_index.md",
+        "remaining_gaps.md"
+      ],
+      "acceptance": "Tie every reviewer question to concrete evidence, truthful scope and status. Verify table/figure consistency and venue-permitted access. No automatic publication or claim that incomplete experiments are resolved.",
+      "execution_state": {
+        "job": "Z0",
+        "status": "completed",
+        "updated_at": "2026-10-24T19:40:11.359695+00:00",
+        "validation_checks": 771,
+        "unit_tests": "15 passed",
+        "report": "paper/aaai27/rebuttal/evidence_report_20261025.md",
+        "ledger": "paper/aaai27/rebuttal/reviewer_evidence_ledger_20261025.md",
+        "scope": "completed evidence package; main manuscript unchanged"
+      }
+    }
+  ],
+  "schedule_windows": [
+    {
+      "hours": [
+        0,
+        1
+      ],
+      "jobs": [
+        "G0",
+        "B7",
+        "A1"
+      ]
+    },
+    {
+      "hours": [
+        1,
+        3
+      ],
+      "jobs": [
+        "A2",
+        "B1",
+        "A1"
+      ]
+    },
+    {
+      "hours": [
+        3,
+        6
+      ],
+      "jobs": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "note": "Dependencies and memory limits override concurrent appearance in this window."
+    },
+    {
+      "hours": [
+        6,
+        8
+      ],
+      "jobs": [
+        "B6",
+        "B8"
+      ],
+      "note": "No other queue heavy job during timing."
+    },
+    {
+      "hours": [
+        8,
+        10
+      ],
+      "jobs": [
+        "X1",
+        "X2"
+      ],
+      "note": "Finish core gaps first; conditional jobs are not both promised."
+    },
+    {
+      "hours": [
+        10,
+        12
+      ],
+      "jobs": [
+        "B8",
+        "Z0"
+      ]
+    }
+  ],
+  "checkpoint_interval_hours": 2,
+  "defer_first_if_short_on_time": [
+    "X2",
+    "extra_prompt_variants",
+    "additional_oemer_run"
+  ],
+  "final_state_rule": "Report actual results and remaining gaps; planned tasks are not completed experiments.",
+  "started_at": "2026-10-24T17:18:01.123645+00:00",
+  "user_confirmed_submitted_debussy_f1": 8.985,
+  "updated_at": "2026-10-24T19:21:09.277651+00:00",
+  "completed_at": "2026-10-24T19:40:11.366124+00:00",
+  "completion_scope": "All activated experiment jobs and supplementary dependency checks completed; reviewer evidence package validated",
+  "primary_audiveris_outputs": "B1_ocr",
+  "validation": "outputs/rebuttal_20261025/Z0/validation.json"
+}

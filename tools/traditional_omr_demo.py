@@ -345,6 +345,27 @@ def group_staves(lines: list[StaffLine], space: float) -> list[Staff]:
     return staves
 
 
+def recover_staff_geometry_for_scans(
+    mask: np.ndarray,
+    staff_lines: list[StaffLine],
+    staff_space: float,
+    staves: list[Staff],
+    gray: np.ndarray | None = None,
+) -> tuple[list[StaffLine], float, list[Staff], dict[str, object]]:
+    """Compatibility fallback for scan pages with incomplete staff recovery.
+
+    The V2 pipeline has historically called this hook when fewer than two
+    staves are recovered.  Keep the already detected geometry intact so the
+    detector-driven path can continue and record the fallback explicitly.
+    """
+    return staff_lines, float(staff_space), staves, {
+        "mode": "identity_scan_recovery_fallback",
+        "original_lines": len(staff_lines),
+        "original_staves": len(staves),
+        "recovered_staves": len(staves),
+    }
+
+
 def remove_staff_lines(mask: np.ndarray, staves: list[Staff]) -> np.ndarray:
     cleaned = mask.copy()
     height, width = mask.shape

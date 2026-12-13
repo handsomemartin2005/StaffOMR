@@ -15,7 +15,14 @@ except ImportError:
 
 
 ROOT = Path(__file__).resolve().parent.parent
-LEGACY_STRATEGIES = ("box_only", "box_positive", "box_pos_neg_staff")
+LEGACY_STRATEGIES = (
+    "box_only",
+    "box_positive",
+    "box_pos_neg_staff_unfiltered",
+    "box_pos_neg_staff_protected",
+    # Backward-compatible spelling used by the original runs.
+    "box_pos_neg_staff",
+)
 METHOD_STRATEGY = "method_aligned"
 DEFAULT_PROMPT_STRATEGY = METHOD_STRATEGY
 STRATEGIES = (*LEGACY_STRATEGIES, METHOD_STRATEGY)

@@ -343,6 +343,7 @@ def predict_with_metadata(
     tile_overlap: float = 0.25,
     tile_aspect_trigger: float = 2.2,
     tile_edge_margin: int = 24,
+    tile_full_height: bool = False,
     resize_mode: str = "stretch",
     input_size: int = 640,
 ) -> tuple[Image.Image, list[dict[str, Any]], dict[str, Any]]:
@@ -382,7 +383,7 @@ def predict_with_metadata(
             tile_size,
             tile_overlap,
             tile_edge_margin,
-            tile_full_height=inference_mode == "auto" and aspect >= tile_aspect_trigger,
+            tile_full_height=bool(tile_full_height) or (inference_mode == "auto" and aspect >= tile_aspect_trigger),
             resize_mode=effective_resize_mode,
             input_size=input_size,
         )
@@ -422,6 +423,7 @@ def predict(
     tile_overlap: float = 0.25,
     tile_aspect_trigger: float = 2.2,
     tile_edge_margin: int = 24,
+    tile_full_height: bool = False,
     resize_mode: str = "stretch",
     input_size: int = 640,
 ) -> tuple[Image.Image, list[dict[str, Any]]]:
@@ -438,6 +440,7 @@ def predict(
         tile_overlap=tile_overlap,
         tile_aspect_trigger=tile_aspect_trigger,
         tile_edge_margin=tile_edge_margin,
+        tile_full_height=tile_full_height,
         resize_mode=resize_mode,
         input_size=input_size,
     )
@@ -462,6 +465,11 @@ def main() -> None:
     parser.add_argument("--tile-overlap", type=float, default=0.25)
     parser.add_argument("--tile-aspect-trigger", type=float, default=2.2)
     parser.add_argument("--tile-edge-margin", type=int, default=24)
+    parser.add_argument(
+        "--tile-full-height",
+        action="store_true",
+        help="Force tiled inference to use full-height vertical tiles. Useful for portrait pages with systems spanning the page width.",
+    )
     parser.add_argument(
         "--resize-mode",
         choices=("auto", "stretch", "keep-aspect", "original"),
@@ -491,6 +499,7 @@ def main() -> None:
         tile_overlap=args.tile_overlap,
         tile_aspect_trigger=args.tile_aspect_trigger,
         tile_edge_margin=args.tile_edge_margin,
+        tile_full_height=args.tile_full_height,
         resize_mode=args.resize_mode,
         input_size=args.input_size,
     )

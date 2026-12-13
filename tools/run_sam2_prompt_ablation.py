@@ -16,7 +16,12 @@ from run_abcd_module_ablation import Page, discover_pages, read_json, write_json
 from refine_masks_sam2 import load_predictor, refine_payload
 
 
-STRATEGIES = ("box_only", "box_positive", "box_pos_neg_staff")
+STRATEGIES = (
+    "box_only",
+    "box_positive",
+    "box_pos_neg_staff_unfiltered",
+    "box_pos_neg_staff_protected",
+)
 NATIVE = {"grandstaff": "box_only", "olimpic": "box_positive", "polish": "box_only"}
 
 
@@ -125,11 +130,23 @@ def main() -> None:
     parser.add_argument("--limit", type=int)
     parser.add_argument("--start-index", type=int, default=1, help="1-based first dataset page to process.")
     parser.add_argument("--end-index", type=int, help="1-based inclusive last dataset page to process.")
+    parser.add_argument(
+        "--strategies",
+        help="Comma-separated subset of prompt strategies; defaults to all four conditions.",
+    )
     args = parser.parse_args()
     if args.start_index < 1:
         parser.error("--start-index must be at least 1")
     if args.end_index is not None and args.end_index < args.start_index:
         parser.error("--end-index must be greater than or equal to --start-index")
+    strategies = STRATEGIES
+    if args.strategies:
+        strategies = tuple(item.strip() for item in args.strategies.split(",") if item.strip())
+        unknown = sorted(set(strategies) - set(STRATEGIES))
+        if unknown:
+            parser.error(f"unknown strategies: {', '.join(unknown)}")
+        if not strategies:
+            parser.error("--strategies must contain at least one strategy")
     sam2_root = str(Path(".local-tools/sam2-main").resolve())
     if sam2_root not in sys.path:
         sys.path.insert(0, sam2_root)
@@ -142,15 +159,15 @@ def main() -> None:
     end_index = min(args.end_index or total_pages, total_pages)
     pages = all_pages[args.start_index - 1 : end_index]
     for index, page in enumerate(pages, start=args.start_index):
-        for strategy in STRATEGIES:
+        for strategy in strategies:
             process(page, args.dataset, strategy, args.out_root, predictor)
-        write_json(args.out_root / args.dataset / "progress.json", {"pages_completed": index, "pages_total": total_pages, "strategies": STRATEGIES})
+        write_json(args.out_root / args.dataset / "progress.json", {"pages_completed": index, "pages_total": total_pages, "strategies": strategies})
         print(json.dumps({"dataset": args.dataset, "page": page.sample, "index": index, "total": total_pages}, ensure_ascii=False), flush=True)
     completed_index = end_index if pages else min(args.start_index - 1, total_pages)
     if completed_index == total_pages:
         if args.dataset == "polish":
             aggregate_polish(all_pages, args.out_root)
-        write_json(args.out_root / args.dataset / "summary.json", {"dataset": args.dataset, "pages": total_pages, "strategies": STRATEGIES})
+        write_json(args.out_root / args.dataset / "summary.json", {"dataset": args.dataset, "pages": total_pages, "strategies": strategies})
 
 
 if __name__ == "__main__":
