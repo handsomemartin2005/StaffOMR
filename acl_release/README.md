@@ -8,6 +8,12 @@
 - `figures/omr/` 中的最新总图、workflow 图和各模块拆分图，保留 `.drawio` 可编辑源文件。
 - 仓库根目录中的最新训练、推理、评测和审计代码，以及对应测试。
 
+### EventNet 视觉分支实验
+
+[实验报告](results/eventnet_improvement/README_zh.md) · [离线对照页面](results/eventnet_improvement/compare.html) · [网络、训练与补标公式](results/eventnet_improvement/METHOD_zh.md)
+
+这组实验比较原 CNN、ConvNeXt-lite、注意力前后取均值、按属性分工及对调分工。结果按固定主测、完整测试与开发集分别列出，原标注和休止符补标分开计分。三份复核脚本可用随附的匿名计数重算表格。另附[英文一页摘要](results/eventnet_improvement/EventNet_brief.pdf)和[双栏 LaTeX 表格](results/eventnet_improvement/eventnet_table.tex)。
+
 ## 有意排除
 
 - 原始数据集和谱面文件。

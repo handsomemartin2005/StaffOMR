@@ -1,0 +1,4 @@
+﻿dataset,inputs,original_labels,rest_reference,original_rests,added,final_rests,accepted,used_rests
+GrandStaff-LMX,160,11362,931,0,193,193,188,188
+DoReMi,160,9769,757,33,722,755,722,755
+Kozeluh,160,11793,529,524,0,524,0,524

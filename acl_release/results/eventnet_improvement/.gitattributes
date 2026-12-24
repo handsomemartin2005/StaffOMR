@@ -1,0 +1,6 @@
+# The portable recount checks the exact archived bytes of these four files.
+packed/*.json -text
+packed/*.csv -text
+*.gz -text
+*.png -text
+*.pdf -text

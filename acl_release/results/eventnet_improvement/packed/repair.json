@@ -1,0 +1,127 @@
+{
+ "torch": "2.11.0+cu128",
+ "device": "NVIDIA GeForce RTX 5070 Ti",
+ "precision": "highest",
+ "cuda": "12.8",
+ "code": {
+  "eventnet_packed": "e1327ea8efd286b877c1c8fa7f2c973f52cfc8f1cf67e76b347ea9ecea34ed20",
+  "eventnet_predict_dual": "89ecc2b66fd650f8d341a197631259075880a9b4260c45a59a4cc72aa2bbfb1e",
+  "eventnet_dual": "ef5a51bfaff388353312782924d653d8cc5c49b9e0a81cbc4f85f6fae2f5ea28",
+  "staff_query_model": "7205564824db8c3947e33c1f6ccd22daec47dabed7d0d723763d6b33ccb45514",
+  "verify_eventnet_packed": "2b313bf7c03d073e5fb4aacaba51acecfb122f9a6b335c52bffb725e04d3d283",
+  "eventnet_predict_repaired": "9a3b87c92fb595a788765d1506a24b9804cbb405c3d031b6c475d7f25bf5ddf3",
+  "verify_eventnet_repaired": "6c323f5a29ec5d3a7cc837f920c8fa769f460c4013426f317a32365ddd68ee54"
+ },
+ "results": [
+  {
+   "recipe": "source",
+   "pages": 0,
+   "views": 4,
+   "inputs": 34,
+   "events": 1838,
+   "checkpoint": "db82892507559a2f41eab61b88deabcf53ca3366c191c49549e76e1c195d6df4",
+   "previous": "160114deac0b9256141b406666ee0ed9895933fc0225d18236fd379aeaeebcf3",
+   "xml_equal": 34,
+   "vs_archived": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   },
+   "packed_vs_reference": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   }
+  },
+  {
+   "recipe": "target5",
+   "pages": 5,
+   "views": 1,
+   "inputs": 34,
+   "events": 1940,
+   "checkpoint": "a0b5fac5753b74eea13d9d2e1b30a02001e798f77d2e331cd8e42e722bff97dd",
+   "previous": "62445e69abf352140203e45baafbdfdc40caf9a6c961ab16a196f13d3186e518",
+   "xml_equal": 34,
+   "vs_archived": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   },
+   "packed_vs_reference": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   }
+  },
+  {
+   "recipe": "mixed5",
+   "pages": 5,
+   "views": 4,
+   "inputs": 34,
+   "events": 1884,
+   "checkpoint": "a71cc4c86442e649af804f079197c2c4ecf9d7ed2e2f5630874b44fa5721286b",
+   "previous": "aed12aa2e6b6fcbb302b3dd57804ff7e5994f2375d2839c0196e7074531be424",
+   "xml_equal": 34,
+   "vs_archived": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   },
+   "packed_vs_reference": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   }
+  },
+  {
+   "recipe": "target50",
+   "pages": 50,
+   "views": 4,
+   "inputs": 34,
+   "events": 1852,
+   "checkpoint": "a9c1ab3bd0b122f23aeaefc73a5e2cc5aa507995cc2048c65d0fe1f708cfef5e",
+   "previous": "a8038d44d8111cc39fb240e3d6b0f86ab3970266bd5f208c0590764797b45beb",
+   "xml_equal": 34,
+   "vs_archived": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   },
+   "packed_vs_reference": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   }
+  },
+  {
+   "recipe": "joint5",
+   "pages": 5,
+   "views": 4,
+   "inputs": 34,
+   "events": 1850,
+   "checkpoint": "57ace430fd8cb03d459c53270b2bd67adad03de756a7624deb779275605b5227",
+   "previous": "df6f85f9147f3cafab6fbed3418741ba6471782c3c2162b7515f85816cac0ca2",
+   "xml_equal": 34,
+   "vs_archived": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   },
+   "packed_vs_reference": {
+    "identical": 34,
+    "sizes_changed": 0,
+    "event_differences": 0,
+    "max_conf_delta": 0.0
+   }
+  }
+ ]
+}

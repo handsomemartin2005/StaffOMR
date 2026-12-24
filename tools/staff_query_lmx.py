@@ -74,6 +74,10 @@ def piano_part(parts):
 
 
 def linearize_staff_query(parts, linearizer_type, errout):
+    return linearize_piano(piano_part(parts), linearizer_type, errout)
+
+
+def linearize_piano(part, linearizer_type, errout):
     from app.linearization.vocabulary import NOTE_TYPE_TO_QUARTER_MULTIPLE, TIME_MODIFICATION_TOKENS
 
     class StaffLinearizer(linearizer_type):
@@ -118,5 +122,5 @@ def linearize_staff_query(parts, linearizer_type, errout):
             self.shift(element)
 
     writer = StaffLinearizer(errout=errout)
-    writer.process_part(piano_part(parts))
+    writer.process_part(part)
     return " ".join(writer.output_tokens)

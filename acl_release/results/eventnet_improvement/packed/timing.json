@@ -1,0 +1,38 @@
+{
+ "torch": "2.11.0+cu128",
+ "device": "NVIDIA GeForce RTX 5070 Ti",
+ "precision": "highest",
+ "cuda": "12.8",
+ "code": {
+  "eventnet_packed": "e1327ea8efd286b877c1c8fa7f2c973f52cfc8f1cf67e76b347ea9ecea34ed20",
+  "eventnet_predict_dual": "89ecc2b66fd650f8d341a197631259075880a9b4260c45a59a4cc72aa2bbfb1e",
+  "eventnet_dual": "ef5a51bfaff388353312782924d653d8cc5c49b9e0a81cbc4f85f6fae2f5ea28",
+  "staff_query_model": "7205564824db8c3947e33c1f6ccd22daec47dabed7d0d723763d6b33ccb45514",
+  "verify_eventnet_packed": "2b313bf7c03d073e5fb4aacaba51acecfb122f9a6b335c52bffb725e04d3d283"
+ },
+ "checkpoint": "983e5c025560ed23a149cbc8449c888b40f2da025f9abb63b64a75e29971f543",
+ "warmup": 30,
+ "runs": 10,
+ "blocks": 20,
+ "candidates_per_tile": 16,
+ "tiles": [
+  1,
+  128,
+  256
+ ],
+ "results": [
+  {
+   "batch": 1,
+   "reference_ms": 7.647361373901367,
+   "packed_ms": 5.484902572631835,
+   "percent_saved": 28.277188634624896
+  },
+  {
+   "batch": 16,
+   "reference_ms": 10.853740692138672,
+   "packed_ms": 8.701152038574218,
+   "percent_saved": 19.83268915871158
+  }
+ ],
+ "blocks_sha256": "af6a8b2e92700423609be9c57321145aefb2101e4a8d56a7b6830436d4398416"
+}

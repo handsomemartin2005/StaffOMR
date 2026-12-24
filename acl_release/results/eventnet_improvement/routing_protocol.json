@@ -1,0 +1,142 @@
+{
+  "driver": "07f7f58ad58280557e741d0ae83729ba25cddf7c8ec4f2eba18c94d0600c0efb",
+  "arms": [
+    "late_mean",
+    "swap"
+  ],
+  "seed": 77142,
+  "hardware": "NVIDIA GeForce RTX 5070 Ti",
+  "precision": "highest",
+  "torch": "2.11.0+cu128",
+  "opencv": "5.0.0",
+  "code": {
+    "eventnet_dual": "ef5a51bfaff388353312782924d653d8cc5c49b9e0a81cbc4f85f6fae2f5ea28",
+    "eventnet_late_mean": "2ab99b78796c2d09e60e8acde93c333147a7ec180340c6a33d1a88990e12a8f6",
+    "eventnet_attribute_swap": "7fe941d37561da1ba4e0a30c9b7752febeb5dbde38a1c0e9f8abffdc74ab8544",
+    "eventnet_source_rest_fit": "50a5c1dc4ae7dab517012df3c165385052e7e06477754d271cca33c87d6b7729",
+    "acl_transfer": "7187dddc63b39bdeecd144b6f0bfae408f7a3f938fb08ccce524e366051d144d",
+    "staff_query_model": "7205564824db8c3947e33c1f6ccd22daec47dabed7d0d723763d6b33ccb45514",
+    "eventnet_rest_fit": "d17785b3754922e71a177b2cd8aed3a97de9e227c8b0e7381307b0d48a74ad2b",
+    "eventnet_source_replay": "3eed74f97976b6146a55d6b86fc009855e4bc9056fc2950db3f519f79e537049",
+    "eventnet_joint_rests": "5725e26daa42cbb1ea075f03257a016859940c282a7c64aaa9737d60b4776c63",
+    "eventnet_modern": "0ec3d24db5cc73b5449b7a98fa2f453ed43b29ff91e468feddcf356518aa568e",
+    "staff_query_data": "b8d9763b70c7e3cba34d8a7de456287a7a82b4e3fec9335d3ad97b34229406dc",
+    "eventnet_dual_supplement": "25911451da186a61b6e1ae3b4ec7be7ffd36b4b5337b483d6bf63f0e65b072e2"
+  },
+  "parents": {
+    "source": "b823e6d293d13b478da9992dc92a00d174d4f68de58f403fd7cbbce90b6a15c0",
+    "mixed5": "bb54a181316c300463692cb3d525c0766e7e3b4483febea737d650524a64e31a"
+  },
+  "rest_add": [
+    910,
+    46
+  ],
+  "threshold": 0.25,
+  "source_steps": 1200,
+  "replay_steps": 120,
+  "batch": 24,
+  "source_stream": "677aaaf0ba08552f025a38bce85d09c3e029d095184c444ec4f49f6b4c4fd6e8",
+  "mixed_stream": "328797fb0a14b5b92b42746508616c6484e5d0bb798a0d25e02b24f61466dfed",
+  "mixed_labels": "58401017c958d0a9bda90e3f0c4aaee4dafaf4605aece19a6d8231dae934c412",
+  "primary": "Compare the joint 5-page dual against post-SEI mean and swapped roles. Single-view VSM on fixed 10 pages, Event F1. Same 393050 parameters, two MAHS and two tied SEI paths and the same modern detector design.",
+  "additional": "Full test and separate development panel. Source-only four views on main and full. Also retain the alternative view count with the same checkpoints.",
+  "selection": "One final model per setting. Use .25 of the reference for all comparisons. Also retain the source validation optimum for audit. No variant selection.",
+  "scope": "Post-hoc following joint label repair results. Unseen works are not claimed.",
+  "training_inputs": {
+    "source": 480,
+    "validation": 19,
+    "target": 14,
+    "pages": 5
+  },
+  "fits": {
+    "late_mean": {
+      "source": {
+        "arm": "late_mean",
+        "checkpoint": "919f47de26aefd694fff41bd3bb7a45deb121b845eec662327e13efac348522a",
+        "validation_cut": "0.25",
+        "source_validation": "49.14032168607876",
+        "threshold": "0.25",
+        "stream": "677aaaf0ba08552f025a38bce85d09c3e029d095184c444ec4f49f6b4c4fd6e8",
+        "parameters": "393050",
+        "locations": "33834",
+        "result": "dc0387951d4de4be9856e7ff265edd18aac4a44c18b9546f19a293cbd6699c3f"
+      },
+      "joint5": {
+        "arm": "late_mean",
+        "recipe": "mixed5",
+        "shots": "5",
+        "steps": "120",
+        "support": "14",
+        "threshold": "0.25",
+        "recovered": "46",
+        "target_rest_draws": "310",
+        "stream": "328797fb0a14b5b92b42746508616c6484e5d0bb798a0d25e02b24f61466dfed",
+        "labels": "58401017c958d0a9bda90e3f0c4aaee4dafaf4605aece19a6d8231dae934c412",
+        "checkpoint": "9f589bc81f0b72ac9310cf87ef5b5863983d03702bbc2f3f45050657e9dde403",
+        "parent": "919f47de26aefd694fff41bd3bb7a45deb121b845eec662327e13efac348522a",
+        "original": "57ace430fd8cb03d459c53270b2bd67adad03de756a7624deb779275605b5227",
+        "source_tiles": "2160",
+        "target_tiles": "720"
+      }
+    },
+    "swap": {
+      "source": {
+        "arm": "swap",
+        "checkpoint": "2dacc30faafd483ae10a5f59cd6e35e00c1bfb902ad0b3462e2eeb1661ed506e",
+        "validation_cut": "0.25",
+        "source_validation": "53.80374862183021",
+        "threshold": "0.25",
+        "stream": "677aaaf0ba08552f025a38bce85d09c3e029d095184c444ec4f49f6b4c4fd6e8",
+        "parameters": "393050",
+        "locations": "33834",
+        "result": "4f9aa776c2ee3fbbf9a46a0da7bdc4e28bbc3453526ba8edd9689466a9d155c2"
+      },
+      "joint5": {
+        "arm": "swap",
+        "recipe": "mixed5",
+        "shots": "5",
+        "steps": "120",
+        "support": "14",
+        "threshold": "0.25",
+        "recovered": "46",
+        "target_rest_draws": "310",
+        "stream": "328797fb0a14b5b92b42746508616c6484e5d0bb798a0d25e02b24f61466dfed",
+        "labels": "58401017c958d0a9bda90e3f0c4aaee4dafaf4605aece19a6d8231dae934c412",
+        "checkpoint": "b0e860f982197d239189a25e9351c536e1be829a5150120df5744ee17b1aa536",
+        "parent": "2dacc30faafd483ae10a5f59cd6e35e00c1bfb902ad0b3462e2eeb1661ed506e",
+        "original": "57ace430fd8cb03d459c53270b2bd67adad03de756a7624deb779275605b5227",
+        "source_tiles": "2160",
+        "target_tiles": "720"
+      }
+    }
+  },
+  "training_digest": "3c08145db13bd21a911f86bf1362dd4f25c5432fa7b4b0587c9543a435107ddf",
+  "evaluation_digest": "0296d2ee4843e17265c5eb70e5f099167b44ce03171065426d255e45e2b0da0e",
+  "layout": [
+    "page",
+    "inputs",
+    "reference",
+    "predicted",
+    "matches",
+    "pitch_matches",
+    "duration_matches",
+    "edit",
+    "tokens",
+    "empty",
+    "conversion_failed",
+    "reference_rest",
+    "predicted_rest",
+    "matches_rest",
+    "gold_third",
+    "pred_third",
+    "hits_third",
+    "added",
+    "removed"
+  ],
+  "note": "In replay metadata original points to the reference dual joint checkpoint, parent points to the actual trained source weights. Two new fits per arm.",
+  "inputs": {
+    "page_counts.json.gz": "e71905f05082ad27b3739445aefd995604b4493d29591f16df74516ce0cb62fb",
+    "rest_counts.json.gz": "793fc0671fcb2002bec2d9425eb664db37eaf90114e51953169a799a04db876d",
+    "routing_counts.json.gz": "d92782bb8a2c5113d789446585026deaa0c920510d252b99edb76fb4b0dda5bb"
+  }
+}
