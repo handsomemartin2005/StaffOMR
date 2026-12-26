@@ -1,0 +1,27 @@
+% !TeX root = ../main.tex
+\section{Introduction}
+Optical music recognition (OMR) converts score images into machine-readable symbolic notation. On MSU-Bench, some models achieve higher accuracy on complete-score question answering when given ABC notation text as input than when given PDF score images \citep{dai-etal-2026-musical}, highlighting the value of symbolic notation for music understanding. Yet adapting OMR to new collections often requires target-domain labels, and producing high-quality labels can be labor-intensive \citep{calvozaragoza2021understanding,rebelo2012optical}. We study low-resource OMR for accurate musical event recognition with few or no target labels.
+
+From the perspective of musical notation, a note is jointly defined by attributes such as pitch and duration. Pitch depends primarily on the notehead's position relative to the staff, whereas duration is encoded through notation forms such as notehead fill, flags, and augmentation dots. Figure~\ref{fig:event-pair} shows two notes that begin together, B4 and G$\sharp$4, whose reference durations are $\frac{3}{2}$ and $\frac{3}{4}$ beats, respectively. After pitch and duration are predicted, each duration must be correctly paired with its corresponding pitch to form a correct musical event.
+
+\input{figure/intro_event_pair.tex}%
+
+Under limited-resource conditions, finite supervision makes it difficult for a model to learn both the fine-grained visual representations required by different musical attributes and the relationships among those representations \citep{zhu-etal-2026-beyond,su-etal-2026-amadeus}. We find that changing the visual encoder affects pitch and duration recognition to different degrees. We refer to the different sensitivities of musical attributes to the choice of visual encoder as \textbf{Visual Asymmetry}. Thus, when target-domain annotations are limited, assigning suitable visual representations to different musical attributes while preserving their correct correspondence with shared event locations is an important challenge for low-resource OMR.
+
+Guided by this visual asymmetry, we propose \textbf{Divisi}, an event-centric architecture for low-resource OMR (Figure~\ref{fig:method}). Divisi organizes recognition around shared event locations and score context, while routing pitch and rest recognition and duration estimation through complementary visual pathways. This design allows each pathway to capture attribute-specific visual evidence while keeping the predictions aligned as a single musical event.
+
+Our main contributions are threefold:
+\begin{itemize}
+  \item \textbf{We examine visual representation learning for low-resource optical music recognition (OMR) through the lens of musical notation.}
+  Pitch is primarily determined by a note's relative position on the staff, whereas duration is encoded through notation forms such as notehead fill, flags, and augmentation dots.
+  Our experiments reveal that, under limited supervision, \textbf{pitch and duration recognition differ markedly in their sensitivity to the choice of visual encoder.}
+  We refer to this phenomenon as \textbf{Visual Asymmetry}.
+
+  \item \textbf{We propose Divisi, a low-resource OMR framework inspired by the principles of musical notation.}
+  Divisi decomposes musical event recognition into two complementary visual branches that share event locations while separately learning visual representations for pitch and duration.
+  This design enables the model to exploit the distinct visual cues associated with each musical attribute.
+
+  \item \textbf{We demonstrate the effectiveness of \mbox{Divisi} in musical event recognition under extremely limited supervision.}
+  On the full OLiMPiC test set, Divisi reaches \textbf{59.26 and 64.08 Event-F1} with zero and five labeled target-domain pages, respectively.
+  We define a matched retraining protocol for external systems and keep those comparisons separate from public-checkpoint exploratory results until retraining is complete.
+\end{itemize}

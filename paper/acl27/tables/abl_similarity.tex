@@ -1,0 +1,20 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Fixed (10)} & \multicolumn{2}{c}{Dev (30)} & \multicolumn{2}{c}{Full (407)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Weight & 0 & 5 & 0 & 5 & 0 & 5 \\
+\midrule
+$1$ & 67.16 & 70.33 & 54.46 & 59.53 & TBD & TBD \\
+$s_{\max}$ & 65.57 & 70.66 & 53.80 & 59.97 & TBD & TBD \\
+$s_{\max}^2$ & 64.58 & 70.71 & 53.26 & 60.16 & TBD & TBD \\
+Rescaled & 65.84 & 71.42 & 53.86 & 60.36 & 59.26 & 64.08 \\
+\bottomrule
+\end{tabular*}
+\caption{Header vote weights on OLiMPiC. The four variants reuse one checkpoint per label budget. Dev uses a 30-page subset. A weight of one retains the neighbor vote at full strength.}
+\label{tab:similarity}
+\end{table}

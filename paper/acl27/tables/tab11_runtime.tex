@@ -1,0 +1,18 @@
+% !TeX root = ../main.tex
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Model & Params & FLOPs/tile & ms/tile & Tiles/s \\
+\midrule
+Original CNN & 357,442 & 0.729 & 3.38 & 4,411 \\
+ConvNeXt-lite & 380,794 & 0.954 & 4.04 & 2,423 \\
+Early-mean dual & 393,050 & 1.678 & 4.21 & 2,070 \\
+Dual readout & 393,050 & 1.669 & 5.97 & 1,695 \\
+\bottomrule
+\end{tabular*}
+\caption{Trainable parameters, profiled FLOPs per $128\times256$ tile, latency at batch size one and throughput at batch size 16. Measurements use FP32 on an NVIDIA RTX 5070 Ti and cover the event network and attribute heads.}
+\label{tab:runtime}
+\end{table}

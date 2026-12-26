@@ -1,0 +1,19 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Fixed (10)} & \multicolumn{2}{c}{Full (407)}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Sources & CNN & Divisi & CNN & Divisi \\
+\midrule
+120 & 48.30 & 54.83 & 46.18 & 48.95 \\
+240 & 62.50 & 64.91 & 54.28 & 56.32 \\
+480 & 60.13 & 61.97 & 54.28 & 55.99 \\
+\bottomrule
+\end{tabular*}
+\caption{Zero-shot OLiMPiC Event-F1 by source pool size with original rest labels and four views.}
+\label{tab:source}
+\end{table}

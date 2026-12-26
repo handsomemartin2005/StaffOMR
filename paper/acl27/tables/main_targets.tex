@@ -1,0 +1,39 @@
+% !TeX root = ../main.tex
+\begin{table*}[!tp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\newcommand{\pendingScore}{\textcolor[gray]{0.44}{\footnotesize TBD}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+\multirow{2}{*}{Dataset} & \multirow{2}{*}{Model}
+ & \multicolumn{2}{c}{Event-F1 $\uparrow$} & \multicolumn{2}{c}{SER $\downarrow$}
+ & Params \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+ & & 0-shot & 5-shot & 0-shot & 5-shot & (M) \\
+\midrule
+\multirow{6}{*}{\textbf{OLiMPiC}} & YOLO & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & CNN & 61.10 & 65.99 & 72.40 & 72.06 & 0.357 \\
+ & Zeus & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & SMT & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & TrOMR & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & \textbf{Divisi (Ours)} & 65.84 & 71.42 & 72.10 & 71.60 & 0.393 \\
+\midrule
+\multirow{6}{*}{\textbf{DoReMi}} & YOLO & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & CNN & 57.94 & \textbf{62.30} & \pendingScore & \pendingScore & 0.357 \\
+ & Zeus & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & SMT & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & TrOMR & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & \textbf{Divisi (Ours)} & 63.11 & 60.84 & \pendingScore & \pendingScore & 0.393 \\
+\midrule
+\multirow{6}{*}{\textbf{Ko\v{z}eluh}} & YOLO & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & CNN & 71.85 & 71.18 & \pendingScore & \pendingScore & 0.357 \\
+ & Zeus & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & SMT & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & TrOMR & \pendingScore & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+ & \textbf{Divisi (Ours)} & \textbf{74.10} & \textbf{73.16} & \pendingScore & \pendingScore & 0.393 \\
+\bottomrule
+\end{tabular*}
+\caption{Ten fixed pages per dataset, with zero or five labeled target pages. External baselines await matched retraining from their official implementations. Bold marks the best available scores among completed local runs. TBD indicates pending results. Params gives trainable parameters in millions. FLOPs, latency and throughput are reported separately in Table~\ref{tab:runtime}.}
+\label{tab:targets}
+\end{table*}

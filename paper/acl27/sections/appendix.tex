@@ -1,0 +1,165 @@
+% !TeX root = ../main.tex
+\section{Additional Evaluation Details}
+\label{app:extra}
+
+\subsection{Evaluation and training details}
+\label{app:settings}
+\paragraph{Evaluation splits.}
+The ten fixed OLiMPiC pages span eight works, 34 systems, and 1,798 reference events. The full test set contains 1,493 systems. We pool event counts within each work and count each work once in paired comparisons. The development set contains 375 pages from 100 other works. We fix image and reference hashes for every evaluation panel.
+
+The OLiMPiC fold uses recovered source rest labels. The other folds use the original source labels. For DoReMi and Ko\v{z}eluh we exclude candidate support pages sharing a contiguous sequence of 20 notes with a test page.
+
+\paragraph{Public checkpoints.}
+SMT reads complete systems and TrOMR reads individual staves. On the fixed DoReMi pages, public SMT matches 524 of 656 reference events in 733 predictions. Divisi matches 408 in 637 predictions with four views and source retrieval. For five-page Zeus adaptation, an LMX round trip removes and adds 26 events each on DoReMi and one each on Ko\v{z}eluh. Evaluation uses the original references.
+
+\input{tables/app_resource_framing.tex}%
+\input{tables/app_lodo_baselines.tex}%
+
+\paragraph{Low-resource sequence training.}
+Across the 480 source and 14 support systems, converting the training labels to LMX and back removes 533 reference events and adds 533 others. At evaluation, a failed parse counts as an empty prediction. We retain truncated predictions.
+
+\paragraph{Training and inference.}
+In Equation~\ref{eq:loss}, the weights for rest status, note type, dots, tuplet ratio, clef, grace status, pitch, and key signature are $0.45$, $1$, $0.50$, $0.28$, $0.80$, $0.18$, $0.70$, and $0.25$, respectively. The pitch loss supervises the joint clef and alteration distribution in Equation~\ref{eq:dpgl_pitch}. We skip missing labels for each attribute and clip the gradient norm at 5.
+
+For the OLiMPiC architecture comparison, all six models use the same training examples, recovered rest positions, and detection threshold of 0.25 selected on source validation data. Each configuration reports a single run. Where multiple runs were available, we use the best final source-validation Event-F1 and keep its metrics together. Event positions are shared across branches within a model and may differ across models. In the zero-shot setting, we retrieve source headers and combine four shifted views. After five-page adaptation, we retrieve headers from the five pages and use one view. Both settings use only the retrieval component of HVSM. DoReMi retains the source header bank during adaptation. The separate 720-step system in Table~\ref{tab:50page} uses both HVSM components.
+
+\subsection{Architecture details}
+\label{app:hvsm}
+We normalize the staff spacing to eight pixels and divide each staff into overlapping $128\times256$ grayscale tiles. The shared $5\times5$ convolution uses stride two. ConvNeXt-lite uses 16, 24, and 40 channels, $7\times7$ depthwise convolutions, channel normalization, and pointwise projections. The duration CNN uses batch normalization and SiLU activations. Both branches produce $40\times32\times64$ feature grids. Phase-FiLM starts with zero scale and shift corrections. DINOv2-small reads the first 160 staff pixels and pools tokens into an $8\times384$ representation shared by the branches.
+
+During training, we map annotated events to the nearest grid cells and supervise the pitch-branch heatmap with the detection loss. At inference, we select horizontal local maxima over five cells and assign overlapping tile edges to neighboring tile centers.
+
+MAHS samples the Cartesian product of horizontal offsets $\{-12,-6,0,6,12\}$ and vertical offsets $\{-6,0,6\}$ in pixels. Each of the two SEI layers uses four heads and 80-dimensional states.
+
+\paragraph{Header retrieval.}
+We set $\beta=32$. Equation~\ref{eq:hvsm_vote} uses the maximum cosine similarity $s_{\max}$ directly. The runs in Table~\ref{tab:branch-variants} use the rescaled factor in the main setting and replace the direct weight with $\operatorname{clip}((s_{\max}-0.42)/0.38,0,1)$. Table~\ref{tab:similarity} compares the four weighting choices.
+
+At inference, we add $3.5\mathbf v^c$ and $5\mathbf v^k$ to the clef and key signature logits, respectively, before applying softmax in DPGL. We use $\mathbf v_{\mathrm{ret}}$ for retrieval alone and $\mathbf v_{\mathrm{hybrid}}$ for fusion with the CNN--BiGRU trained on the same support.
+
+\paragraph{Data checks.}
+Development and test works are disjoint. One title shared by development and the 50-page support corresponds to distinct composers and work identifiers.
+
+We store estimated rest positions separately. Source recovery adds 188 positions in GrandStaff-LMX and 722 in DoReMi, leaving Ko\v{z}eluh unchanged. Source validation fixes the candidate threshold before the matched comparisons.
+
+\subsection{Additional ablation details}
+\label{app:ablation-detail}
+
+\paragraph{Extended branch and fusion comparisons.}
+The main text focuses on the standard and reversed assignments. Table~\ref{tab:branch-variants} reports the other matched readout and fusion controls.
+\input{tables/app_branch_variants.tex}%
+
+\subsubsection{Detector and Encoder Choices}
+Table~\ref{tab:parts} reports one-component detector and encoder alternatives. Entries marked TBD remain pending matched evaluations.
+\input{tables/abl_components.tex}%
+
+\subsubsection{Header Recognition}
+Table~\ref{tab:reader} reports the supplementary header-reader comparisons.
+\input{tables/abl_reader.tex}%
+
+\subsubsection{Weighting the Retrieved Prior}
+\label{sec:similarity}
+We keep the retrieved neighbors and model weights fixed while varying the similarity weight (Table~\ref{tab:similarity}). The main setting uses the rescaled weight $\operatorname{clip}((s_{\max}-0.42)/0.38,0,1)$.
+\input{tables/abl_similarity.tex}%
+
+\subsection{Additional Visual Analysis}
+\label{app:visual-detail}
+\subsubsection{Local occlusion}
+\input{figure/fig10_pitch_occlusion.tex}%
+
+We then erase one $7\times7$ patch at a time while holding detection positions fixed. We track the absolute change in the log-probability gap between the two highest-ranked pitches on the original input. For the same E$\flat$3, both models respond most strongly near the notehead, yet neither changes its top prediction across 5,440 mask locations (Figure~\ref{fig:pitch-occlusion}a).
+
+On the ten fixed pages, the models agree on pitch at 1,334 shared note positions. All five masks fit at 1,289 of them. Masking the center produces a larger response than the average of the four nearby masks at 96.6\% of these positions for the CNN and 97.1\% for Divisi. In both models, the mean response is about 18 times as large at the center, with a larger center response on every page (Figure~\ref{fig:pitch-occlusion}b).
+
+\clearpage
+\subsection{Auxiliary Experiments and Visualizations}
+\label{sec:aux}
+\subsubsection{Target and Source Data Budgets}
+\input{tables/aux_budget.tex}%
+
+\paragraph{Target annotations.}
+Table~\ref{tab:sweep} varies the number of labeled target pages. From one to 50 pages, full-test OLiMPiC Event-F1 increases from 58.74 to 68.42 for Divisi. The largest change on Ko\v{z}eluh occurs between one and five pages, from 49.58 to 73.16. DoReMi remains below its zero-shot score through 20 pages.
+
+\input{tables/aux_source.tex}%
+
+\paragraph{Source training data.}
+Table~\ref{tab:source} uses the original rest labels. Divisi gains 7.37 points on the full test from 120 to 240 systems and changes little at 480. Source validation selects the initialization for each pool. The 480-system run also uses higher matrix multiplication precision.
+
+\subsubsection{Adaptation and Header Retrieval}
+Table~\ref{tab:budget} varies the target budget using the original rest labels, single-view retrieval and 120 updates. Target-only training draws 24 target tiles per step. Mixed replay draws six target and 18 labeled source tiles. Replay improves full-test F1 by 8.84 points at one page and 3.58 at five pages. The difference falls to $-0.13$ at 20 pages.
+
+\input{tables/tab06_label_budget.tex}%
+
+Table~\ref{tab:replay} fixes the number of target tiles. Unlabeled source tiles affect batch normalization but contribute no supervised loss. Relative to this control, adding their labels improves full-test F1 by 3.92 points and fixed-panel F1 by 5.11.
+
+\input{tables/tab07_source_replay.tex}%
+
+\paragraph{Header bank.}
+With original labels and one view, replacing source headers with target headers changes full-test Event-F1 from 56.20 to 54.62 after one-page mixed adaptation and from 58.89 to 59.26 after five pages. Both comparisons keep the corresponding network weights fixed.
+
+\subsubsection{Rest Recovery and Event Errors}
+\label{sec:reststudy}
+\input{tables/tab04_rest_recovery.tex}%
+
+When a MusicXML training file omits the horizontal position of a visible rest, we align rendered symbols with neighboring noteheads and verify the estimated position against the training image. This recovers 46 of 58 visible rest positions in the five-page target support and 910 source rest positions across GrandStaff-LMX and DoReMi.
+
+Recovering only target rests improves full-test F1 by 1.33 points for the CNN and 1.87 for dual readout (Table~\ref{tab:rests}). Adding source positions brings a further 2.95 points for dual readout. With both sets repaired, the dual model matches 3,425 more notes but 630 fewer rests than the CNN. Its rest predictions drop from 10,644 to 8,789, raising rest F1 from 74.53 to 75.25 despite lower recall.
+
+\input{tables/tab12_fixed_panel.tex}%
+On the ten fixed pages, we use four views without target labels and one view after five-page adaptation (Table~\ref{tab:fixed}). With five pages and the original labels, dual readout wins on four of eight works. Recovering target rest positions raises this count to six. Recovering source positions as well extends the gain to all eight works.
+
+With joint recovery, the CNN predicts 106,074 events on the full test and dual readout predicts 100,756. Requiring duration agreement reduces pitch matches from 72,252 to 60,046 for the CNN and from 73,460 to 62,841 for dual readout (Table~\ref{tab:eventtype}).
+
+\input{tables/tab10_event_counts.tex}%
+
+Dual readout gains 1,208 pitch or rest matches and loses 1,587 fewer when we require exact duration. This yields 2,795 additional joint matches from 5,318 fewer predictions.
+
+\subsubsection{Inference and Extended Adaptation}
+Four-view inference shifts each staff by 0, 49, 98, and 147 pixels. We group detections by height and horizontal proximity, then vote by confidence. With the same five-page weights, four views improve full-test F1 by 0.50 but lower fixed-panel F1 by 0.81 (Table~\ref{tab:views}).
+
+\input{tables/tab08_inference_views.tex}%
+
+For 50 pages (184 systems), we use 720 target-only updates, target rest recovery, and four views with HVSM. The rhythm classifier switches between ordinary and triplet eighth notes while keeping positions and counts fixed (Table~\ref{tab:50page}). Zeus adapts its output layer on the same pages. We retain 13 capped Zeus outputs and one parsing failure. Dropping the 11 affected pages from both systems gives Event-F1 of 73.13 for the corrected model and 54.56 for Zeus.
+
+\input{tables/tab09_fifty_pages.tex}%
+
+This separate recipe adds rhythm correction to a four-view system with hybrid memory. The 73.28 score thus includes several changes relative to 68.42 under the 120-step schedule.
+
+\paragraph{Truncation sensitivity.}
+At five pages, seven Zeus outputs reach the 700-token cap. After we remove the six affected pages, dual readout scores 64.38, and Zeus scores 53.96. The difference of 10.41 points uses unrounded scores.
+
+\subsubsection{Runtime and Model Size}
+Table~\ref{tab:runtime} measures FP32 inference on an NVIDIA RTX 5070 Ti. Timings include the network and attribute heads, excluding input preparation, DINOv2 extraction, retrieval and export. Dual readout adds 35,608 trainable parameters over the CNN.
+
+\input{tables/tab11_runtime.tex}%
+
+A packed implementation reuses local samples and batches the two SEI calls. In separate paired tests, latency fell from 7.647 to 5.485 ms for one tile and from 10.854 to 8.701 ms for 16 tiles. Background loads differed across sessions. Checked events, scores and MusicXML exports were identical.
+
+\subsubsection{Additional Collections}
+\input{tables/aux_domains.tex}%
+
+Table~\ref{tab:extra} completes the eight-collection evaluation. On GrandStaff-LMX, Divisi drops from 45.74 to 21.84 with five labeled excerpts. On handwritten MUSCIMA++, it improves from 0.32 to 17.25 but trails the adapted CNN. Zeus reaches the 700-token limit on 39 of 63 Polish Scores inputs and 31 of 44 Debussy inputs. Its page segmentation approximates systems by pairing adjacent staves.
+
+\paragraph{Localization.}
+The CNN scores 93.17 and dual readout 97.71 on notehead-center F1 for ten DeepScoresV2 pages. This task measures localization alone and is excluded from Table~\ref{tab:crossdomain}.
+
+\subsubsection{Detection and Attribute Errors}
+\label{sec:cases}
+\input{figure/fig04_responses.tex}%
+Figure~\ref{fig:responses} separates changes in detection from changes in duration. In (a), dual readout retains eight peaks instead of 16, with fewer peaks on the clef and near the chords. In (b), the score on the beam falls from 0.357 to 0.031, below the threshold of 0.25. The extra peak disappears and the other six stay in place. In (c), the models agree on all 18 peak locations and pitches but predict different durations at three of those locations.
+
+\input{figure/fig05_error_cases.tex}%
+\input{figure/fig08_event_alignment.tex}%
+
+\paragraph{Localizing responses.}
+We use the five-page models from Table~\ref{tab:attributes} with joint rest recovery and single-view retrieval. For each retained peak, we find the four-connected region of detector cells with scores of at least 0.25. Inverting staff normalization maps its bounds to the score. The boxes in Figures~\ref{fig:workflow} and~\ref{fig:cases} show the extent of this response. Event-F1 uses the pitch and duration of each event and ignores its position.
+
+\paragraph{Chord and beam errors.}
+Figure~\ref{fig:cases}(a) shows a dotted chord in measure 5 of work 6209607. The CNN lowers both outer notes by a semitone and shortens B$\flat$4. Dual readout recovers all four pitch--duration pairs. In measure 82 of work 6302395, the CNN treats part of the beam as an extra note. The beam passage is shown in Figure~\ref{fig:responses}(b). The extra peak lies on the beam above the first note, where the CNN predicts B3.
+
+\paragraph{Where matches increase.}
+Eighth notes account for 1,363 of the 3,425 additional note matches reported in Table~\ref{tab:eventtype}. Of these, 574 fall in C3--B3 and 539 at B2 or below. These counts depend on how often each group occurs in the test set. After accounting for 630 fewer rest matches, the net gain is 2,795 events.
+
+\paragraph{Attribute errors at shared onsets.}
+Figure~\ref{fig:alignment}(b) shows measure 21 of work 6378373. Both models locate the three beamed notes and the rest, but only dual readout identifies the first note as B2. In measure 24 of work 6447342 (panel d), dual readout recovers the sixteenth note F$\sharp$4 and the lower chord pitch G$\sharp$4. It gives G$\sharp$4 the same duration as B4 above it, $3/2$ quarter notes, twice the reference value of $3/4$.
+
+\FloatBarrier

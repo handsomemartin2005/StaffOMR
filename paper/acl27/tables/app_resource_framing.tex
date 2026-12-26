@@ -1,0 +1,21 @@
+% !TeX root = ../main.tex
+\begin{table*}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Dataset & Shots & Task data (\% of Zeus) & Peak GPU memory (\% of Zeus)
+& Event-F1 (\% of Zeus) & SER (\% of Zeus; $\downarrow$) \\
+\midrule
+OLiMPiC & 0 & 1.15 & TBD & 128.1 & 128.6 \\
+OLiMPiC & 5 & 1.19 & TBD & 132.9 & 132.3 \\
+DoReMi & 0 & 1.15 & TBD & 121.7 & TBD \\
+DoReMi & 5 & 1.17 & TBD & 117.2 & TBD \\
+Ko\v{z}eluh & 0 & 1.15 & TBD & 102.5 & TBD \\
+Ko\v{z}eluh & 5 & 1.23 & TBD & 100.1 & TBD \\
+\bottomrule
+\end{tabular*}
+\caption{Exploratory resource framing against the public Zeus checkpoint. Task-data ratios include the 480 source systems and the support systems for the indicated budget, divided by the corresponding Zeus task-training inputs. Event-F1 is Divisi divided by Zeus, so values above 100 indicate a higher score. SER is Divisi divided by Zeus, so lower is better. Peak GPU memory has not yet been measured under a matched protocol and remains TBD. These rows are descriptive public-checkpoint comparisons and are excluded from the matched main-result claims.}
+\label{tab:resource-framing}
+\end{table*}

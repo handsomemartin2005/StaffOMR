@@ -1,0 +1,1299 @@
+{
+  "panel_sha256": "4494c3f8efd9d91278b98053d97ee9a67a978cd3d8f37a7d25541c8515a3785e",
+  "table_sha256": "c4ad5d9259824d7fb1a81eb6a850eb9e63d378197e80219ec720f8d98e497263",
+  "maps_sha256": "537f0afe84c4966b1ab45cb2e960dbfc597ad9ceaf698641b9ec27163bb82700",
+  "setting": "joint5, VSM, one view",
+  "threshold": 0.25,
+  "duration_unit": "quarter",
+  "coordinate_system": "zero-based staff and detector grid; original image pixels, xyxy",
+  "display": "Hand-selected windows. All retained events from that staff inside each crop. Ordered by x, then by height for chords. Empty slots align an extra response.",
+  "regions": "Tight bounds of four-connected cells with sigmoid >= 0.25 containing each retained peak. Grid stride 4. These are response regions, not symbol extents.",
+  "models": {
+    "grammar": {
+      "checkpoint": "51a6614946171dcaeab6f1c1a0482d0e8d9d73527726b205f2deac14fc400466",
+      "event_f1": 59.61587148721971,
+      "pitch_f1": 71.73443604394295,
+      "duration_f1": 81.04128711347627,
+      "prediction_sha256": "87613a6189a5e26730fc38dc503f6f0088bd853ac875200a97d3449c2c97d646",
+      "trace_max_score_difference": 0.0,
+      "fixed_counts": {
+        "reference": 1798,
+        "predicted": 1972,
+        "matches": 1244,
+        "pitch_matches": 1405,
+        "duration_matches": 1660
+      },
+      "fixed_f1": 65.9946949602122
+    },
+    "late_mean": {
+      "checkpoint": "9f589bc81f0b72ac9310cf87ef5b5863983d03702bbc2f3f45050657e9dde403",
+      "event_f1": 61.26255524306951,
+      "pitch_f1": 73.35275210928084,
+      "duration_f1": 81.78686219365207
+    },
+    "swap": {
+      "checkpoint": "b0e860f982197d239189a25e9351c536e1be829a5150120df5744ee17b1aa536",
+      "event_f1": 53.43669349625806,
+      "pitch_f1": 72.19474357071377,
+      "duration_f1": 70.5887986056912
+    },
+    "dual": {
+      "checkpoint": "57ace430fd8cb03d459c53270b2bd67adad03de756a7624deb779275605b5227",
+      "event_f1": 64.08260038240918,
+      "pitch_f1": 74.91140854047164,
+      "duration_f1": 84.10554493307839,
+      "prediction_sha256": "c8c1ee3d84554a4b5b65c8ee82014788cb3e21f67828c5fcbc544af399ad95be",
+      "trace_max_score_difference": 0.0,
+      "fixed_counts": {
+        "reference": 1798,
+        "predicted": 1862,
+        "matches": 1307,
+        "pitch_matches": 1430,
+        "duration_matches": 1657
+      },
+      "fixed_f1": 71.4207650273224
+    }
+  },
+  "cases": [
+    {
+      "name": "Dotted chord",
+      "system": "OLiMPiC_test_002",
+      "staff": 0,
+      "measure": 5,
+      "window": [
+        178,
+        20,
+        250,
+        99
+      ],
+      "crop_xyxy": [
+        623,
+        81,
+        814,
+        291
+      ],
+      "geometry": [
+        150.0,
+        197.8,
+        0.3764705882352941
+      ],
+      "reference": [
+        {
+          "xml_note": 6,
+          "pitch": "D0@5",
+          "divisions": 24,
+          "ticks": 36,
+          "duration": "3/2",
+          "xy": [
+            212.28439933938108,
+            56.0
+          ]
+        },
+        {
+          "xml_note": 5,
+          "pitch": "B-1@4",
+          "divisions": 24,
+          "ticks": 36,
+          "duration": "3/2",
+          "xy": [
+            212.28439933938108,
+            64.0
+          ]
+        },
+        {
+          "xml_note": 4,
+          "pitch": "F0@4",
+          "divisions": 24,
+          "ticks": 36,
+          "duration": "3/2",
+          "xy": [
+            212.28439933938108,
+            76.0
+          ]
+        },
+        {
+          "xml_note": 3,
+          "pitch": "D0@4",
+          "divisions": 24,
+          "ticks": 36,
+          "duration": "3/2",
+          "xy": [
+            212.28439933938108,
+            84.0
+          ]
+        }
+      ],
+      "source": {
+        "image": ".local-tools/olimpic-1.0-synthetic/samples/6209607/p1-s2.png",
+        "reference": ".local-tools/olimpic-1.0-synthetic/samples/6209607/p1-s2.musicxml",
+        "image_sha256": "f0f6208a3abca0abba9d943b4b3a6c6de369b1244d0d0663832bd08e38494659",
+        "reference_sha256": "28700dbc775143880ebd28695d3197b479ce863f5a763ce92e54386dae28a354"
+      },
+      "grammar": [
+        {
+          "index": 3,
+          "pitch": "D-1@5",
+          "duration": "3/2",
+          "score": 0.8737874627113342,
+          "xy": [
+            212,
+            56
+          ],
+          "center": [
+            713.125,
+            176.55
+          ],
+          "cells": [
+            [
+              53,
+              14,
+              0.8737874627113342
+            ],
+            [
+              54,
+              14,
+              0.7803950309753418
+            ]
+          ],
+          "response_xyxy": [
+            707.8125,
+            171.2375,
+            729.0625,
+            181.8625
+          ]
+        },
+        {
+          "index": 4,
+          "pitch": "B-1@4",
+          "duration": "1",
+          "score": 0.7621468901634216,
+          "xy": [
+            216,
+            64
+          ],
+          "center": [
+            723.75,
+            197.8
+          ],
+          "cells": [
+            [
+              53,
+              16,
+              0.7542174458503723
+            ],
+            [
+              54,
+              16,
+              0.7621468901634216
+            ]
+          ],
+          "response_xyxy": [
+            707.8125,
+            192.4875,
+            729.0625,
+            203.1125
+          ]
+        },
+        {
+          "index": 6,
+          "pitch": "F0@4",
+          "duration": "3/2",
+          "score": 0.7981003522872925,
+          "xy": [
+            216,
+            76
+          ],
+          "center": [
+            723.75,
+            229.675
+          ],
+          "cells": [
+            [
+              53,
+              19,
+              0.7835372090339661
+            ],
+            [
+              54,
+              19,
+              0.7981003522872925
+            ]
+          ],
+          "response_xyxy": [
+            707.8125,
+            224.3625,
+            729.0625,
+            234.9875
+          ]
+        },
+        {
+          "index": 7,
+          "pitch": "D-1@4",
+          "duration": "3/2",
+          "score": 0.8083603382110596,
+          "xy": [
+            212,
+            84
+          ],
+          "center": [
+            713.125,
+            250.925
+          ],
+          "cells": [
+            [
+              53,
+              21,
+              0.8083603382110596
+            ],
+            [
+              54,
+              21,
+              0.6830844283103943
+            ]
+          ],
+          "response_xyxy": [
+            707.8125,
+            245.6125,
+            729.0625,
+            256.2375
+          ]
+        }
+      ],
+      "dual": [
+        {
+          "index": 3,
+          "pitch": "D0@5",
+          "duration": "3/2",
+          "score": 0.6926344633102417,
+          "xy": [
+            212,
+            56
+          ],
+          "center": [
+            713.125,
+            176.55
+          ],
+          "cells": [
+            [
+              53,
+              14,
+              0.6926344633102417
+            ],
+            [
+              54,
+              14,
+              0.6373084783554077
+            ]
+          ],
+          "response_xyxy": [
+            707.8125,
+            171.2375,
+            729.0625,
+            181.8625
+          ]
+        },
+        {
+          "index": 4,
+          "pitch": "B-1@4",
+          "duration": "3/2",
+          "score": 0.703900158405304,
+          "xy": [
+            212,
+            64
+          ],
+          "center": [
+            713.125,
+            197.8
+          ],
+          "cells": [
+            [
+              53,
+              16,
+              0.703900158405304
+            ],
+            [
+              54,
+              16,
+              0.6621235013008118
+            ]
+          ],
+          "response_xyxy": [
+            707.8125,
+            192.4875,
+            729.0625,
+            203.1125
+          ]
+        },
+        {
+          "index": 6,
+          "pitch": "F0@4",
+          "duration": "3/2",
+          "score": 0.8173408508300781,
+          "xy": [
+            212,
+            76
+          ],
+          "center": [
+            713.125,
+            229.675
+          ],
+          "cells": [
+            [
+              53,
+              19,
+              0.8173408508300781
+            ],
+            [
+              54,
+              19,
+              0.7662969827651978
+            ]
+          ],
+          "response_xyxy": [
+            707.8125,
+            224.3625,
+            729.0625,
+            234.9875
+          ]
+        },
+        {
+          "index": 7,
+          "pitch": "D0@4",
+          "duration": "3/2",
+          "score": 0.7370782494544983,
+          "xy": [
+            212,
+            84
+          ],
+          "center": [
+            713.125,
+            250.925
+          ],
+          "cells": [
+            [
+              53,
+              21,
+              0.7370782494544983
+            ],
+            [
+              54,
+              21,
+              0.64423006772995
+            ]
+          ],
+          "response_xyxy": [
+            707.8125,
+            245.6125,
+            729.0625,
+            256.2375
+          ]
+        }
+      ],
+      "crop_pixels_sha256": "6b79426915fd26382ebc544cb6a31924a70a0de991d97ec179eac927bc34dc4e"
+    },
+    {
+      "name": "Notes and rest",
+      "system": "OLiMPiC_test_031",
+      "staff": 1,
+      "measure": 21,
+      "window": [
+        516,
+        26,
+        635,
+        106
+      ],
+      "crop_xyxy": [
+        1606,
+        428,
+        1933,
+        648
+      ],
+      "geometry": [
+        187.0,
+        532.0,
+        0.36363636363636365
+      ],
+      "reference": [
+        {
+          "xml_note": 44,
+          "pitch": "B0@2",
+          "divisions": 2,
+          "ticks": 1,
+          "duration": "1/2",
+          "xy": [
+            539.0451236283105,
+            72.0
+          ]
+        },
+        {
+          "xml_note": 45,
+          "pitch": "F1@3",
+          "divisions": 2,
+          "ticks": 1,
+          "duration": "1/2",
+          "xy": [
+            565.7234577772617,
+            56.0
+          ]
+        },
+        {
+          "xml_note": 46,
+          "pitch": "B0@3",
+          "divisions": 2,
+          "ticks": 1,
+          "duration": "1/2",
+          "xy": [
+            592.4097794514071,
+            44.0
+          ]
+        },
+        {
+          "xml_note": 47,
+          "pitch": "R",
+          "divisions": 2,
+          "ticks": 1,
+          "duration": "1/2",
+          "xy": null
+        }
+      ],
+      "source": {
+        "image": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s3.png",
+        "reference": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s3.musicxml",
+        "image_sha256": "675222385933b210ba1edba320e6807e4082d031cc97eff2006c6f879df6f1c2",
+        "reference_sha256": "65d94248520b1267e2238b45838d71ca27a22ad7014e29e76df7415caf565f94"
+      },
+      "grammar": [
+        {
+          "index": 64,
+          "pitch": "G0@4",
+          "duration": "1/2",
+          "score": 0.7418684959411621,
+          "xy": [
+            540,
+            72
+          ],
+          "center": [
+            1672.0,
+            554.0
+          ],
+          "cells": [
+            [
+              134,
+              18,
+              0.46334442496299744
+            ],
+            [
+              135,
+              18,
+              0.7418684959411621
+            ]
+          ],
+          "response_xyxy": [
+            1655.5,
+            548.5,
+            1677.5,
+            559.5
+          ]
+        },
+        {
+          "index": 60,
+          "pitch": "F1@3",
+          "duration": "1/2",
+          "score": 0.6887120604515076,
+          "xy": [
+            568,
+            56
+          ],
+          "center": [
+            1749.0,
+            510.0
+          ],
+          "cells": [
+            [
+              141,
+              14,
+              0.6078325510025024
+            ],
+            [
+              142,
+              14,
+              0.6887120604515076
+            ]
+          ],
+          "response_xyxy": [
+            1732.5,
+            504.5,
+            1754.5,
+            515.5
+          ]
+        },
+        {
+          "index": 66,
+          "pitch": "B0@3",
+          "duration": "1/2",
+          "score": 0.8125516176223755,
+          "xy": [
+            592,
+            44
+          ],
+          "center": [
+            1815.0,
+            477.0
+          ],
+          "cells": [
+            [
+              148,
+              11,
+              0.8125516176223755
+            ]
+          ],
+          "response_xyxy": [
+            1809.5,
+            471.5,
+            1820.5,
+            482.5
+          ]
+        },
+        {
+          "index": 68,
+          "pitch": "R",
+          "duration": "1/2",
+          "score": 0.6743148565292358,
+          "xy": [
+            620,
+            64
+          ],
+          "center": [
+            1892.0,
+            532.0
+          ],
+          "cells": [
+            [
+              154,
+              16,
+              0.6707718968391418
+            ],
+            [
+              155,
+              16,
+              0.6743148565292358
+            ]
+          ],
+          "response_xyxy": [
+            1875.5,
+            526.5,
+            1897.5,
+            537.5
+          ]
+        }
+      ],
+      "dual": [
+        {
+          "index": 52,
+          "pitch": "B0@2",
+          "duration": "1/2",
+          "score": 0.7309504747390747,
+          "xy": [
+            540,
+            72
+          ],
+          "center": [
+            1672.0,
+            554.0
+          ],
+          "cells": [
+            [
+              134,
+              18,
+              0.3335212767124176
+            ],
+            [
+              135,
+              18,
+              0.7309504747390747
+            ]
+          ],
+          "response_xyxy": [
+            1655.5,
+            548.5,
+            1677.5,
+            559.5
+          ]
+        },
+        {
+          "index": 48,
+          "pitch": "F1@3",
+          "duration": "1/2",
+          "score": 0.6473649144172668,
+          "xy": [
+            568,
+            56
+          ],
+          "center": [
+            1749.0,
+            510.0
+          ],
+          "cells": [
+            [
+              141,
+              14,
+              0.4615831971168518
+            ],
+            [
+              142,
+              14,
+              0.6473649144172668
+            ]
+          ],
+          "response_xyxy": [
+            1732.5,
+            504.5,
+            1754.5,
+            515.5
+          ]
+        },
+        {
+          "index": 54,
+          "pitch": "B0@3",
+          "duration": "1/2",
+          "score": 0.8197202682495117,
+          "xy": [
+            592,
+            44
+          ],
+          "center": [
+            1815.0,
+            477.0
+          ],
+          "cells": [
+            [
+              148,
+              11,
+              0.8197202682495117
+            ]
+          ],
+          "response_xyxy": [
+            1809.5,
+            471.5,
+            1820.5,
+            482.5
+          ]
+        },
+        {
+          "index": 56,
+          "pitch": "R",
+          "duration": "1/2",
+          "score": 0.5927326679229736,
+          "xy": [
+            616,
+            64
+          ],
+          "center": [
+            1881.0,
+            532.0
+          ],
+          "cells": [
+            [
+              154,
+              16,
+              0.5927326679229736
+            ],
+            [
+              155,
+              16,
+              0.47284165024757385
+            ]
+          ],
+          "response_xyxy": [
+            1875.5,
+            526.5,
+            1897.5,
+            537.5
+          ]
+        }
+      ],
+      "crop_pixels_sha256": "a75981c66c997167b635a249acbf26ba2de935a3deae932d98bba7b344035f24"
+    },
+    {
+      "name": "Extra detection",
+      "system": "OLiMPiC_test_008",
+      "staff": 1,
+      "measure": 82,
+      "window": [
+        59,
+        22,
+        154,
+        105
+      ],
+      "crop_xyxy": [
+        340,
+        361,
+        607,
+        594
+      ],
+      "geometry": [
+        174.0,
+        479.0,
+        0.35555555555555557
+      ],
+      "reference": [
+        {
+          "xml_note": 8,
+          "pitch": "E0@2",
+          "divisions": 24,
+          "ticks": 12,
+          "duration": "1/2",
+          "xy": [
+            78.85916496431582,
+            88.0
+          ]
+        },
+        null,
+        {
+          "xml_note": 10,
+          "pitch": "G0@3",
+          "divisions": 24,
+          "ticks": 12,
+          "duration": "1/2",
+          "xy": [
+            123.47392369411578,
+            52.0
+          ]
+        },
+        {
+          "xml_note": 9,
+          "pitch": "E0@3",
+          "divisions": 24,
+          "ticks": 12,
+          "duration": "1/2",
+          "xy": [
+            123.47392369411578,
+            60.0
+          ]
+        }
+      ],
+      "source": {
+        "image": ".local-tools/olimpic-1.0-synthetic/samples/6302395/p8-s1.png",
+        "reference": ".local-tools/olimpic-1.0-synthetic/samples/6302395/p8-s1.musicxml",
+        "image_sha256": "624c7b1dcaf412add28fb46c0121ddc705d672dad4261832f3ccfca2956373f0",
+        "reference_sha256": "1abacb5fe76ab73e1b1bce54740737748f23bb9bdb3593437f92cb8adf87811c"
+      },
+      "grammar": [
+        {
+          "index": 34,
+          "pitch": "E0@2",
+          "duration": "1",
+          "score": 0.660263180732727,
+          "xy": [
+            80,
+            88
+          ],
+          "center": [
+            399.0,
+            546.5
+          ],
+          "cells": [
+            [
+              19,
+              22,
+              0.49419406056404114
+            ],
+            [
+              20,
+              22,
+              0.660263180732727
+            ]
+          ],
+          "response_xyxy": [
+            382.125,
+            540.875,
+            404.625,
+            552.125
+          ]
+        },
+        {
+          "index": 30,
+          "pitch": "B0@3",
+          "duration": "1/2",
+          "score": 0.35672298073768616,
+          "xy": [
+            88,
+            44
+          ],
+          "center": [
+            421.5,
+            422.75
+          ],
+          "cells": [
+            [
+              22,
+              11,
+              0.35672298073768616
+            ]
+          ],
+          "response_xyxy": [
+            415.875,
+            417.125,
+            427.125,
+            428.375
+          ]
+        },
+        {
+          "index": 31,
+          "pitch": "G0@3",
+          "duration": "1/2",
+          "score": 0.7263689041137695,
+          "xy": [
+            124,
+            52
+          ],
+          "center": [
+            522.75,
+            445.25
+          ],
+          "cells": [
+            [
+              30,
+              13,
+              0.42947325110435486
+            ],
+            [
+              31,
+              13,
+              0.7263689041137695
+            ]
+          ],
+          "response_xyxy": [
+            505.875,
+            439.625,
+            528.375,
+            450.875
+          ]
+        },
+        {
+          "index": 32,
+          "pitch": "E-1@3",
+          "duration": "1/2",
+          "score": 0.7768169045448303,
+          "xy": [
+            124,
+            60
+          ],
+          "center": [
+            522.75,
+            467.75
+          ],
+          "cells": [
+            [
+              30,
+              15,
+              0.5567993521690369
+            ],
+            [
+              31,
+              15,
+              0.7768169045448303
+            ]
+          ],
+          "response_xyxy": [
+            505.875,
+            462.125,
+            528.375,
+            473.375
+          ]
+        }
+      ],
+      "dual": [
+        {
+          "index": 34,
+          "pitch": "E0@2",
+          "duration": "1/2",
+          "score": 0.7656738758087158,
+          "xy": [
+            80,
+            88
+          ],
+          "center": [
+            399.0,
+            546.5
+          ],
+          "cells": [
+            [
+              20,
+              22,
+              0.7656738758087158
+            ]
+          ],
+          "response_xyxy": [
+            393.375,
+            540.875,
+            404.625,
+            552.125
+          ]
+        },
+        null,
+        {
+          "index": 32,
+          "pitch": "G0@3",
+          "duration": "1/2",
+          "score": 0.8419488072395325,
+          "xy": [
+            124,
+            52
+          ],
+          "center": [
+            522.75,
+            445.25
+          ],
+          "cells": [
+            [
+              31,
+              13,
+              0.8419488072395325
+            ]
+          ],
+          "response_xyxy": [
+            517.125,
+            439.625,
+            528.375,
+            450.875
+          ]
+        },
+        {
+          "index": 33,
+          "pitch": "E0@3",
+          "duration": "1/2",
+          "score": 0.831840991973877,
+          "xy": [
+            124,
+            60
+          ],
+          "center": [
+            522.75,
+            467.75
+          ],
+          "cells": [
+            [
+              31,
+              15,
+              0.831840991973877
+            ]
+          ],
+          "response_xyxy": [
+            517.125,
+            462.125,
+            528.375,
+            473.375
+          ]
+        }
+      ],
+      "crop_pixels_sha256": "72b512aa928460bf322b2b6f9a1f47357f703715f47db175666e056844314dbf"
+    },
+    {
+      "name": "Mixed durations",
+      "system": "OLiMPiC_test_027",
+      "staff": 0,
+      "measure": 24,
+      "window": [
+        168,
+        34,
+        284,
+        112
+      ],
+      "crop_xyxy": [
+        623,
+        140,
+        931,
+        347
+      ],
+      "geometry": [
+        177.0,
+        219.6,
+        0.3764705882352941
+      ],
+      "reference": [
+        {
+          "xml_note": 4,
+          "pitch": "B0@4",
+          "divisions": 4,
+          "ticks": 6,
+          "duration": "3/2",
+          "xy": [
+            192.643490624323,
+            64.0
+          ]
+        },
+        {
+          "xml_note": 6,
+          "pitch": "G1@4",
+          "divisions": 4,
+          "ticks": 3,
+          "duration": "3/4",
+          "xy": [
+            192.643490624323,
+            72.0
+          ]
+        },
+        {
+          "xml_note": 7,
+          "pitch": "F1@4",
+          "divisions": 4,
+          "ticks": 1,
+          "duration": "1/4",
+          "xy": [
+            236.08492975262976,
+            76.0
+          ]
+        },
+        {
+          "xml_note": 8,
+          "pitch": "E0@4",
+          "divisions": 4,
+          "ticks": 2,
+          "duration": "1/2",
+          "xy": [
+            260.0277690141297,
+            80.0
+          ]
+        }
+      ],
+      "source": {
+        "image": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s4.png",
+        "reference": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s4.musicxml",
+        "image_sha256": "3be5ea553d8bc027ee23a9b64bfa4f950d5f82e0f10d66563238025838d8eafa",
+        "reference_sha256": "5d313c79bfbc432473b4744d74b27d3f2a628d61e23b96a0d95d90a461d2c9fa"
+      },
+      "grammar": [
+        {
+          "index": 5,
+          "pitch": "B0@4",
+          "duration": "3/2",
+          "score": 0.8106759190559387,
+          "xy": [
+            192,
+            64
+          ],
+          "center": [
+            687.0,
+            219.6
+          ],
+          "cells": [
+            [
+              47,
+              16,
+              0.34805828332901
+            ],
+            [
+              48,
+              16,
+              0.8106759190559387
+            ]
+          ],
+          "response_xyxy": [
+            671.0625,
+            214.2875,
+            692.3125,
+            224.9125
+          ]
+        },
+        {
+          "index": 8,
+          "pitch": "G0@4",
+          "duration": "3/4",
+          "score": 0.8999923467636108,
+          "xy": [
+            192,
+            72
+          ],
+          "center": [
+            687.0,
+            240.85
+          ],
+          "cells": [
+            [
+              48,
+              18,
+              0.8999923467636108
+            ]
+          ],
+          "response_xyxy": [
+            681.6875,
+            235.5375,
+            692.3125,
+            246.1625
+          ]
+        },
+        {
+          "index": 10,
+          "pitch": "F1@4",
+          "duration": "1/2",
+          "score": 0.8785396814346313,
+          "xy": [
+            236,
+            76
+          ],
+          "center": [
+            803.875,
+            251.475
+          ],
+          "cells": [
+            [
+              59,
+              19,
+              0.8785396814346313
+            ]
+          ],
+          "response_xyxy": [
+            798.5625,
+            246.1625,
+            809.1875,
+            256.7875
+          ]
+        },
+        {
+          "index": 11,
+          "pitch": "E0@4",
+          "duration": "1/2",
+          "score": 0.9022286534309387,
+          "xy": [
+            260,
+            80
+          ],
+          "center": [
+            867.625,
+            262.1
+          ],
+          "cells": [
+            [
+              65,
+              20,
+              0.9022286534309387
+            ]
+          ],
+          "response_xyxy": [
+            862.3125,
+            256.7875,
+            872.9375,
+            267.4125
+          ]
+        }
+      ],
+      "dual": [
+        {
+          "index": 6,
+          "pitch": "B0@4",
+          "duration": "3/2",
+          "score": 0.9091106653213501,
+          "xy": [
+            192,
+            64
+          ],
+          "center": [
+            687.0,
+            219.6
+          ],
+          "cells": [
+            [
+              48,
+              16,
+              0.9091106653213501
+            ]
+          ],
+          "response_xyxy": [
+            681.6875,
+            214.2875,
+            692.3125,
+            224.9125
+          ]
+        },
+        {
+          "index": 9,
+          "pitch": "G1@4",
+          "duration": "3/2",
+          "score": 0.9244288206100464,
+          "xy": [
+            192,
+            72
+          ],
+          "center": [
+            687.0,
+            240.85
+          ],
+          "cells": [
+            [
+              47,
+              18,
+              0.3067709803581238
+            ],
+            [
+              48,
+              18,
+              0.9244288206100464
+            ]
+          ],
+          "response_xyxy": [
+            671.0625,
+            235.5375,
+            692.3125,
+            246.1625
+          ]
+        },
+        {
+          "index": 11,
+          "pitch": "F1@4",
+          "duration": "1/4",
+          "score": 0.8809483051300049,
+          "xy": [
+            236,
+            76
+          ],
+          "center": [
+            803.875,
+            251.475
+          ],
+          "cells": [
+            [
+              59,
+              19,
+              0.8809483051300049
+            ]
+          ],
+          "response_xyxy": [
+            798.5625,
+            246.1625,
+            809.1875,
+            256.7875
+          ]
+        },
+        {
+          "index": 12,
+          "pitch": "E0@4",
+          "duration": "1/2",
+          "score": 0.913553774356842,
+          "xy": [
+            260,
+            80
+          ],
+          "center": [
+            867.625,
+            262.1
+          ],
+          "cells": [
+            [
+              65,
+              20,
+              0.913553774356842
+            ]
+          ],
+          "response_xyxy": [
+            862.3125,
+            256.7875,
+            872.9375,
+            267.4125
+          ]
+        }
+      ],
+      "crop_pixels_sha256": "363ab1552547c14a3051a824e47753687d2deeb4cedf6bff7abb5acc4f885e3f"
+    }
+  ]
+}

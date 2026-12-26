@@ -1,0 +1,26 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Target & Labels & Zeus & CNN & Divisi \\
+\midrule
+GrandStaff-LMX & 0 & 35.05 & 44.44 & 45.74 \\
+ & 1 & 36.20 & 40.32 & 38.08 \\
+ & 5 & 36.47 & 23.44 & 21.84 \\
+ & 10 & 36.52 & 25.79 & 20.57 \\
+ & 20 & 36.55 & 22.63 & 19.29 \\
+ & 50 & 36.27 & 26.93 & 19.25 \\
+\midrule
+FP-GrandStaff & 0 & 77.90 & 75.29 & 74.79 \\
+Polish Scores & 0 & 13.91 & 37.84 & 36.35 \\
+Debussy & 0 & 3.95 & 10.16 & 7.42 \\
+MUSCIMA++ & 0 & 16.24 & 0.22 & 0.32 \\
+MUSCIMA++ & 5 & TBD & 22.53 & 17.25 \\
+\bottomrule
+\end{tabular*}
+\caption{Additional collections, ten units each. GrandStaff-LMX uses single-system excerpts. Debussy includes every available system per page. MUSCIMA++ lacks LMX support labels for Zeus.}
+\label{tab:extra}
+\end{table}

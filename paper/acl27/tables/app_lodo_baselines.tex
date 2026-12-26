@@ -1,0 +1,18 @@
+% !TeX root = ../main.tex
+\begin{table*}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Held-out target & Events & YOLO & CNN & Zeus & SMT & TrOMR & Divisi \\
+\midrule
+OLiMPiC & 1,798 & TBD & TBD & TBD & TBD & TBD & 65.84 \\
+DoReMi & 656 & TBD & TBD & TBD & TBD & TBD & 63.11 \\
+Ko\v{z}eluh & 4,482 & TBD & TBD & TBD & TBD & TBD & 74.10 \\
+GrandStaff-LMX & 884 & TBD & TBD & TBD & TBD & TBD & 45.74 \\
+\bottomrule
+\end{tabular*}
+\caption{Supplementary external-baseline comparison for Leave-One-Domain-Out Event-F1. The baseline columns will be filled only after each official implementation is retrained under the same four-fold protocol, source pool, target budget and scorer.}
+\label{tab:app-lodo-baselines}
+\end{table*}

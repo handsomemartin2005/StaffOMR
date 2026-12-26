@@ -1,0 +1,7 @@
+% !TeX root = ../main.tex
+\section{Related Work}
+\paragraph{Symbols and musical events.} OMR links symbol detection to notation reconstruction \citep{rebelo2012optical,calvozaragoza2021understanding}. MUSCIMA++ annotates handwritten symbols and relations \citep{hajic2017muscima}, DeepScores benchmarks printed symbol detection \citep{tuggener2018deepscores,tuggener2020deepscoresv2}, and Camera-PrIMuS tests transcription under image degradation \citep{calvozaragoza2018primus}. We evaluate whether a recognizer assigns the correct duration to each pitch.
+
+\paragraph{Polyphonic transcription.} TrOMR and Sheet Music Transformer transcribe polyphonic scores \citep{li2023tromr,riosvila2024smt}. GrandStaff and OLiMPiC support pianoform recognition \citep{riosvila2023grandstaff,mayer2024practical}, and full-page systems use synthetic curricula and target adaptation \citep{riosvila2026fullpage}. Divisi predicts events before exporting a sequence, so we report event matching and sequence error separately.
+
+\paragraph{Transfer and visual features.} Features learned for one task can vary in their usefulness for another \citep{pan2010transfer,yosinski2014transferable}. We study transfer at the level of note attributes. All variants use frozen DINOv2 features \citep{oquab2023dinov2} for staff context. We vary which features each attribute reads at a shared event location.

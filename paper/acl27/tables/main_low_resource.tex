@@ -1,0 +1,22 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Fixed (10)} & \multicolumn{2}{c}{Full (407)}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Model & 0 & 5 & 0 & 5 \\
+\midrule
+SMT & 0.43 & 2.06 & 0.49 & 1.72 \\
+TrOMR & 2.51 & 4.30 & 2.94 & 5.08 \\
+Zeus & 0.56 & 1.89 & 0.77 & 2.04 \\
+\midrule
+CNN & 61.10 & 65.99 & 56.44 & 59.62 \\
+Divisi & 65.84 & 71.42 & 59.26 & 64.08 \\
+\bottomrule
+\end{tabular*}
+\caption{OLiMPiC Event-F1 with 480 source systems and zero or five adaptation pages. The first three models start from random weights. CNN and Divisi reuse the runs in Tables~\ref{tab:targets} and~\ref{tab:zeus} with frozen DINOv2 and position labels.}
+\label{tab:low}
+\end{table}

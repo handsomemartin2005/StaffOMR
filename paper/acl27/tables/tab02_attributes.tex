@@ -1,0 +1,20 @@
+% !TeX root = ../main.tex
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Readout & Pitch only & Duration only & Joint \\
+\midrule
+Original CNN & 71.73 & 81.04 & 59.62 \\
+ConvNeXt-lite & 71.62 & 74.16 & 55.50 \\
+Early mean & 70.93 & 78.90 & 57.96 \\
+Late mean & 73.35 & 81.79 & 61.26 \\
+Reversed roles & 72.19 & 70.59 & 53.44 \\
+Dual readout & \textbf{74.91} & \textbf{84.11} & \textbf{64.08} \\
+\bottomrule
+\end{tabular*}
+\caption{F1 on all 407 OLiMPiC pages after five-page adaptation. Pitch-only matching retains the rest token. Duration-only matching ignores pitch and rest identity.}
+\label{tab:attributes}
+\end{table}

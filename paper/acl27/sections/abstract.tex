@@ -1,0 +1,8 @@
+% !TeX root = ../main.tex
+\begin{abstract}
+Low-resource optical music recognition (OMR) faces two challenges: complex score notation and limited target-domain annotations. A model must identify attributes such as pitch and duration and correctly pair them within each musical event. We find that changes in the visual encoder affect pitch and duration recognition to different degrees, a phenomenon we term \textbf{Visual Asymmetry}.
+
+To address this challenge, we propose \textbf{Divisi}, a dual-branch framework for low-resource OMR. Divisi organizes recognition around shared event locations and score context, using complementary visual pathways to recognize pitch and rests and estimate duration. This design allows each attribute to use relevant visual cues while preserving its correspondence with the same musical event.
+
+On the full OLiMPiC test set, Divisi reaches 59.26 and 64.08 Event-F1 with zero and five labeled target-domain pages, respectively. We define a matched retraining protocol for external systems and keep those comparisons separate from public-checkpoint exploratory results until retraining is complete. Divisi also achieves good recognition performance in cross-domain evaluations on additional datasets.
+\end{abstract}

@@ -1,0 +1,26 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Fixed (10)} & \multicolumn{2}{c}{Full (407)}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Replacement & 0 & 5 & 0 & 5 \\
+\midrule
+Divisi (EventNet) & 65.84 & 71.42 & 59.26 & 64.08 \\
+\midrule
+YOLO centers & TBD & TBD & TBD & TBD \\
+RT-DETR centers & TBD & TBD & TBD & TBD \\
+\midrule
+Duration, ResNet & TBD & TBD & TBD & TBD \\
+Duration, ConvNeXt-lite & TBD & TBD & TBD & TBD \\
+Pitch, ResNet & TBD & TBD & TBD & TBD \\
+Local, patch projection & TBD & TBD & TBD & TBD \\
+Stem, patch projection & TBD & TBD & TBD & TBD \\
+\bottomrule
+\end{tabular*}
+\caption{Planned one-component replacements in Divisi. The first pair replaces EventNet peak detection. Other rows change one encoder or projection. Scores are Event-F1.}
+\label{tab:parts}
+\end{table}

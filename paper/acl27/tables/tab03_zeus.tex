@@ -1,0 +1,23 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\newcommand{\pendingScore}{\textcolor[gray]{0.44}{\scriptsize TBD}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\multirow{2}{*}{Model} & \multicolumn{2}{c}{Event-F1 $\uparrow$} & \multicolumn{2}{c}{SER $\downarrow$}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & 0-shot & 5-shot & 0-shot & 5-shot \\
+\midrule
+YOLO & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+CNN & 56.44 & 59.62 & 71.58 & 71.80 \\
+Zeus & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+SMT & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+TrOMR & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
+\textbf{Divisi (Ours)} & \textbf{59.26} & \textbf{64.08} & 70.85 & 71.06 \\
+\bottomrule
+\end{tabular*}
+\caption{Full OLiMPiC test set (407 pages, 95,369 events), including the ten pages in Table~\ref{tab:targets}. External baselines await matched retraining.}
+\label{tab:zeus}
+\end{table}

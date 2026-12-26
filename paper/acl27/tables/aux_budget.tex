@@ -1,0 +1,22 @@
+% !TeX root = ../main.tex
+\begin{table*}[!tp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{OLiMPiC (10)} & \multicolumn{3}{c}{OLiMPiC (407)} & \multicolumn{3}{c}{DoReMi (10)} & \multicolumn{3}{c}{Ko\v{z}eluh (10)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(l){11-13}
+Pages & Zeus & CNN & Divisi & Zeus & CNN & Divisi & Zeus & CNN & Divisi & Zeus & CNN & Divisi \\
+\midrule
+0 & 51.38 & 61.10 & 65.84 & 52.47 & 56.44 & 59.26 & 51.86 & 57.94 & 63.11 & 72.29 & 71.85 & 74.10 \\
+1 & 53.38 & 64.12 & 67.72 & 53.66 & 56.52 & 58.74 & 56.36 & 60.03 & 60.33 & 72.96 & 52.33 & 49.58 \\
+5 & 53.76 & 65.99 & 71.42 & 53.77 & 59.62 & 64.08 & 51.90 & 62.30 & 60.84 & 73.11 & 71.18 & 73.16 \\
+10 & 53.32 & 69.25 & 71.41 & 53.82 & 61.49 & 64.83 & 54.73 & 65.03 & 60.23 & 72.87 & 70.97 & 72.12 \\
+20 & 54.22 & 69.75 & 73.23 & 53.59 & 61.05 & 66.57 & 53.18 & 64.27 & 61.53 & 72.59 & 71.55 & 73.36 \\
+50 & 54.31 & 72.69 & 76.64 & 53.52 & 63.52 & 68.42 & 54.64 & 65.03 & 64.46 & -- & -- & -- \\
+\bottomrule
+\end{tabular*}
+\caption{Event-F1 with nested target support sets. Each positive budget uses 120 adaptation updates. Parentheses count test pages. Only 23 eligible support pages remain for Ko\v{z}eluh, so the 50-page condition is unavailable.}
+\label{tab:sweep}
+\end{table*}

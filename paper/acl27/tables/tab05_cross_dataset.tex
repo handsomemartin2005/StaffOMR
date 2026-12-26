@@ -1,0 +1,18 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Held-out target & Events & Divisi \\
+\midrule
+OLiMPiC & 1,798 & 65.84 \\
+DoReMi & 656 & 63.11 \\
+Ko\v{z}eluh & 4,482 & 74.10 \\
+GrandStaff-LMX & 884 & 45.74 \\
+\bottomrule
+\end{tabular*}
+\caption{Leave-one-domain-out Event-F1 for Divisi. Each fold trains on 160 systems per remaining domain and tests on ten pages or ten GrandStaff-LMX excerpts. The first three scores repeat Table~\ref{tab:targets}. External-baseline comparisons are reserved for Appendix~\ref{app:extra}.}
+\label{tab:crossdomain}
+\end{table}

@@ -1,0 +1,86 @@
+% !TeX root = ../main.tex
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Experiment Settings}
+\label{sec:settings}
+
+\paragraph{Evaluation.}
+We evaluate Divisi with no target-domain labels (\textit{zero-shot}) and after adaptation on five labeled target pages (\textit{few-shot}). In polyphonic music, simultaneous notes can have different durations. Our primary metric, Event-F1, therefore credits a note only when its MIDI pitch and exact duration match the same reference event. We represent rests with a dedicated token and their duration. Let $\mathcal P_s$ and $\mathcal G_s$ denote the multisets of predicted and reference events in staff system $s$. We pool matches over systems and compute
+\begin{equation}
+\mathrm{Event\text{-}F1} =
+\frac{2\sum_s |\mathcal P_s \cap \mathcal G_s|}
+     {\sum_s (|\mathcal P_s|+|\mathcal G_s|)}\times 100.
+\label{eq:event-f1}
+\end{equation}
+Matching is one-to-one and independent of event order. For Ko\v{z}eluh we pool the six strips of each page before matching. We also measure symbol error rate (SER) on linearized MusicXML (LMX) sequences. We sum edit distances across systems and divide by the total number of reference tokens, reporting the result as a percentage.
+
+\paragraph{Baselines.}
+For the main comparison, we will retrain the official implementations of Zeus-GrandStaff \citep{mayer2024practical}, Sheet Music Transformer (SMT) \citep{riosvila2024smt}, and TrOMR \citep{li2023tromr} under the same source pool, target-page budgets, and fixed test panels as Divisi. Public-checkpoint evaluations are exploratory records and are excluded from Tables~\ref{tab:targets} and~\ref{tab:zeus}. Until matched runs are complete, the corresponding entries remain TBD. Our internal baseline uses a single CNN for all attributes.
+
+\paragraph{Datasets and Data Splitting.}
+We report ten fixed test pages each from synthetic OLiMPiC, DoReMi \citep{shatri2021doremi} and Ko\v{z}eluh \citep{hentschel2025corpus}. We chose these three collections after examining zero-shot results. Section~\ref{sec:aux} reports the remaining five. We include all available systems on each OLiMPiC page and also score the full test set of 407 pages from 100 works, including the fixed ten. The five support pages come from separate works on OLiMPiC and from other pages of the test works on DoReMi and Ko\v{z}eluh.
+
+For each target, we draw 160 source systems from each remaining collection in the four-domain pool comprising these three datasets and GrandStaff-LMX \citep{riosvila2023grandstaff,mayer2024practical}. Both label budgets use the same 480 source systems.
+
+\paragraph{Training.}
+For the main OLiMPiC experiments, we recover missing rest positions in the training data (Section~\ref{sec:reststudy}). We combine focal loss for localization with cross-entropy losses for the annotated attributes $\mathcal A$,
+\begin{equation}
+\mathcal L=\mathcal L_{\mathrm{det}}+
+\sum_{a\in\mathcal A}\lambda_a\mathcal L_a,
+\label{eq:loss}
+\end{equation}
+where $\lambda_a$ weights the loss for attribute $a$. We freeze DINOv2-S and use AdamW \citep{loshchilov2019decoupled} with cosine learning rate decay. We train for 1,200 source updates at an initial learning rate of $1.5\times10^{-3}$. For five-page adaptation, we start at $3.5\times10^{-4}$ and run 120 updates, mixing six target and 18 labeled source tiles per batch. Appendix~\ref{app:settings} details the splits, loss weights, and inference settings.
+
+\subsection{Main Results}
+\label{sec:mainresults}
+
+\paragraph{Zero-shot and few-shot recognition.}
+Divisi exceeds the single-branch CNN on all three zero-shot panels (Table~\ref{tab:targets}). The five-page results vary by collection. On OLiMPiC, Divisi improves from 65.84 to 71.42, while on DoReMi and Ko\v{z}eluh it decreases by 2.27 and 0.94 points, respectively. These completed rows compare the two local models under the same protocol. External baselines remain TBD until their official implementations have been retrained under this protocol. Divisi uses four views at zero shots and one after adaptation.
+
+\input{tables/main_targets.tex}%
+
+\paragraph{Low-resource recognition.}
+On the full 407-page OLiMPiC test, Divisi reaches 59.26 and 64.08 Event-F1 with zero and five labeled pages. Divisi uses 480 source systems, or $1.15\%$ of the 41,598 used by public Zeus. Including the five support pages gives task-input ratios of $1.19\%$, $1.17\%$ and $1.23\%$ on OLiMPiC, DoReMi and Ko\v{z}eluh. These ratios exclude general pretraining, repeated sampling, annotation effort and compute. External rows in the full-test table remain TBD until matched retraining is complete. Divisi exports events as a single measure per system, so event recognition and sequence quality remain separate questions. Table~\ref{tab:low} fixes the source pool and update counts. We train the sequence models for 1,200 updates with four systems per batch, then adapt for 120 updates with three source systems and one target system. SMT uses a simplified two-staff \texttt{kern} representation, Zeus uses LMX, and TrOMR reads individual staves. CNN and Divisi use 24 tiles per step, position supervision and frozen visual features. The sequence models struggle to decode under this budget. For example, zero-shot Zeus reaches the length limit on all 34 fixed systems. The local LMX conversion also changes some training labels (Appendix~\ref{app:settings}).
+
+\input{tables/tab03_zeus.tex}%
+\input{tables/main_low_resource.tex}%
+
+\paragraph{Leave-one-domain-out.}
+Each fold in Table~\ref{tab:crossdomain} follows the zero-shot protocol of Table~\ref{tab:targets} with four views and source header retrieval. Divisi matches 395 of 884 reference events in 843 predictions on the held-out GrandStaff-LMX excerpts. We report Divisi alone in the main text to isolate the cross-domain adaptation result. External-baseline comparisons use a separate appendix table and will be filled after the same fold protocol is run for each model.
+
+\input{tables/tab05_cross_dataset.tex}%
+
+\FloatBarrier
+\subsection{Ablation Studies}
+\label{sec:ablations}
+
+\paragraph{Effect of Asymmetric Branch Assignment.}
+Table~\ref{tab:branch-swap} compares the standard and reversed pitch--duration assignments under five-page adaptation. Both variants retain the same detector, parameter count, initialization, data, and two SEI calls. Reversing the branch roles lowers Event-F1 from 64.08 to 53.44 on the full 407-page test set, a decrease of 10.64 points. The standard assignment wins on all 100 test works. This comparison supports the value of assigning the two attributes to different branches.
+
+\input{tables/tab01_readout_comparison.tex}%
+
+\paragraph{Effect of the Four Modules.}
+Table~\ref{tab:modules} removes one component at a time while keeping the remaining training and evaluation protocol fixed. The four controls test the MAHS residual, SEI, DPGL, and header retrieval. Module-ablation scores remain TBD pending the matched runs.
+
+\input{tables/abl_modules.tex}%
+
+\subsection{Visual Analysis}
+\label{sec:visual}
+\subsubsection{Attribute recognition}
+\label{sec:attributes}
+\input{figure/fig09_asymmetry.tex}%
+\input{tables/tab02_attributes.tex}%
+
+Table~\ref{tab:attributes} shows gains over the CNN of 3.18 points for pitch, 3.06 for duration and 4.47 for joint F1. The pitch and duration scores allow different events to supply each attribute. A joint match requires both in one prediction.
+
+\subsubsection{Feature attribution}
+We compute integrated gradients \citep{sundararajan2017axiomatic} at a shared E$\flat$3 detection. With the row fixed, the pitch comparison isolates E$\flat$3 versus E3. The notehead region accounts for 35.8\% of absolute pitch attribution in the CNN and 42.3\% in Divisi, compared with 13.4\% and 14.1\% for duration (Figure~\ref{fig:asymmetry}). The adjacent upper beam shows the opposite pattern.
+
+\subsubsection{Recognition workflow}
+\input{figure/fig03_workflow.tex}%
+
+Figure~\ref{fig:workflow} follows a printed system through the five-page model. We first read the staff header and select the tile. The two feature maps feed the pitch/rest and duration branches, which produce a detector response at shared event locations. The decoded events are then mapped back to both staves. In this example, dual readout matches 58 of 64 reference events in 65 predictions, whereas the CNN matches 54 in 77. Local occlusion results are provided in Appendix~\ref{app:visual-detail}.
+
+\textbf{We report the remaining branch, detector, encoder, retrieval-weight and per-work comparisons in Appendix~\ref{app:ablation-detail}.}
+

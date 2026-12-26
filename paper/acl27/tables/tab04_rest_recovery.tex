@@ -1,0 +1,19 @@
+% !TeX root = ../main.tex
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Fixed} & \multicolumn{2}{c}{Full}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Recovery & CNN & Dual & CNN & Dual \\
+\midrule
+None & 65.54 & 66.07 & 56.23 & 59.26 \\
+Target & \textbf{66.51} & 67.73 & 57.56 & 61.13 \\
+Both & 65.99 & \textbf{71.42} & \textbf{59.62} & \textbf{64.08} \\
+\bottomrule
+\end{tabular*}
+\caption{Five-page Event-F1 with rest positions recovered on target pages alone or on both training sets.}
+\label{tab:rests}
+\end{table}

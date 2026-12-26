@@ -1,0 +1,166 @@
+% !TeX root = ../main.tex
+\section{Methodology}
+\label{sec:method}
+\input{figure/fig01_method.tex}%
+\subsection{Overview}
+Inspired by the principles of musical notation, we propose Divisi, a framework for low-resource optical music recognition. As shown in Figure~\ref{fig:method}, Divisi addresses the visual asymmetry between pitch and duration recognition through a dual-branch visual architecture that learns attribute-specific visual representations for pitch and duration at shared musical event locations. To leverage the notational knowledge embedded in limited labeled examples, we introduce Hybrid Visual Signature Memory (HVSM), which provides global musical priors for pitch recognition. We further design Musically-Anchored Sampling (MAHS) to enhance fine-grained notational features through high-resolution local sampling. Finally, the Differentiable Pitch-Grammar Layer (DPGL) combines clef and key signature priors with local visual evidence to infer pitch. In parallel, the duration head predicts the rhythmic attributes of each event to determine its duration. The resulting pitch and duration are then paired at their shared event location to form a complete musical event.
+
+\subsection{Hybrid Visual Signature Memory (HVSM)}
+\label{sec:hvsm}
+The clef and key signature jointly provide a global musical prior for pitch recognition. We observe that a given clef or key signature retains a similar visual structure across scores. Building on this observation, we introduce Hybrid Visual Signature Memory (HVSM), which identifies clefs and key signatures by combining visual priors learned from scores with evidence retrieved from similar staff headers.
+
+\paragraph{Learned Visual Prior.}
+The staff header encodes the shape of the clef as well as the type, number, and order of sharps or flats in the key signature. We crop the header image $I_h$ from the normalized staff and extract local visual features with a convolutional neural network (CNN). We then arrange the feature columns in left-to-right order and use a bidirectional gated recurrent unit (BiGRU) to model spatial dependencies among symbols,
+\begin{equation}
+\mathbf H_h =
+\operatorname{BiGRU}\bigl(\operatorname{Seq}(\operatorname{CNN}(I_h))\bigr),
+\label{eq:hvsm_header}
+\end{equation}
+where $\operatorname{Seq}(\cdot)$ converts the feature map into a horizontal sequence. We average $\mathbf H_h$ over the sequence to predict the clef distribution $\mathbf p_{\mathrm{learn}}^c$ and derive the key signature distribution $\mathbf p_{\mathrm{learn}}^k$ from the predicted type and count of accidentals.
+
+\paragraph{Visual Memory Retrieval.}
+To improve recognition with little additional annotation or training, we exploit recurring notation patterns by retrieving visually similar labeled headers. For each attribute, we construct a visual memory $\mathcal M=\{(\mathbf r_j,y_j)\}_{j=1}^{N}$, where $\mathbf r_j$ is a reference descriptor and $y_j$ is its clef or key signature label.
+
+We suppress staff lines and extract separate descriptors for the clef and key signature regions. To accommodate variations in layout, we shift each query region horizontally and take the maximum cosine similarity to each reference,
+\begin{equation}
+s_j=\max_{\delta\in\{-3,\ldots,3\}}
+\frac{\mathbf q_\delta^\top\mathbf r_j}
+{\|\mathbf q_\delta\|_2\|\mathbf r_j\|_2},
+\label{eq:hvsm_similarity}
+\end{equation}
+where $\mathbf q_\delta$ denotes the query descriptor after a shift of $\delta$ pixels. We use the highest cosine similarity $s_{\max}=\max_j s_j$ directly as the confidence weight for the vote of the five nearest neighbors $\mathcal N_5(\mathbf q)$,
+\begin{equation}
+\mathbf v_{\mathrm{ret}}=s_{\max}
+\sum_{j\in\mathcal N_5(\mathbf q)}
+\frac{\exp(\beta s_j)}
+{\sum_{k\in\mathcal N_5(\mathbf q)}\exp(\beta s_k)}
+\mathbf e_{y_j},
+\label{eq:hvsm_vote}
+\end{equation}
+where $\mathbf e_{y_j}$ is the one-hot encoding of $y_j$. The inverse temperature $\beta$ controls the relative weights of the five neighbors, and $s_{\max}$ scales their combined vote. We compute $s_{\max}$ separately for the clef and key signature. Section~\ref{sec:similarity} compares this direct weight with the rescaled similarity used for the main results in Table~\ref{tab:targets}.
+
+\paragraph{Prior Fusion.}
+For the clef ($c$) and key signature ($k$), we fuse the learned and retrieved priors separately,
+\begin{equation}
+\mathbf v_{\mathrm{hybrid}}^a
+=\alpha\mathbf p_{\mathrm{learn}}^a
++(1-\alpha)\mathbf v_{\mathrm{ret}}^a,
+\quad a\in\{c,k\}.
+\label{eq:hvsm_fusion}
+\end{equation}
+We set $\alpha=0.5$. The fused priors provide the Differentiable Pitch-Grammar Layer (DPGL) with staff-level context for decoding the pitch of each event.
+
+A frozen DINOv2-S encoder \citep{oquab2023dinov2} also extracts visual features from the staff header. Both visual branches attend to these features through cross-attention, giving each local event access to the global notation context.
+
+\subsection{Dual-Branch Visual Encoding and Sparse Event Self-Attention (SEI)}
+\label{sec:dual-sei}
+Musical notation encodes pitch and duration through different visual cues. We find that pitch and duration recognition differ in their sensitivity to the choice of visual encoder. Inspired by this \textbf{Visual Asymmetry}, we propose a dual-branch architecture that learns attribute-specific visual representations for pitch and duration at shared event locations.
+
+\paragraph{Dual-Branch Visual Encoding.}
+To standardize the spacing between staff lines across scores, we first normalize each staff in the input image. A shared $5\times5$ convolution extracts low-level visual features and feeds them to the pitch and duration branches. The pitch branch uses ConvNeXt-lite, whose large-kernel depthwise convolutions and residual connections capture the spatial context of notation symbols \citep{liu2022convnet}. The duration branch uses a stack of convolutional layers to capture local features of note shapes. We write the two encoding paths as
+\begin{equation}
+\begin{aligned}
+\mathbf U &= \operatorname{Conv}_{5\times5}(I),\\
+\mathbf F^P &= f_{\mathrm{ConvNeXt}}(\mathbf U),\\
+\mathbf F^D &= f_{\mathrm{CNN}}(\mathbf U),
+\end{aligned}
+\label{eq:dual-encoding}
+\end{equation}
+where $I$ is the normalized staff image, $\mathbf U$ denotes the low-level visual features extracted by the shared convolutional layer, and $\mathbf F^P$ and $\mathbf F^D$ are the spatially aligned pitch and duration feature maps. We encode the distance of each grid location from the middle staff line and use cross-attention to incorporate the staff-header features from Section~\ref{sec:hvsm} into both branches.
+
+\paragraph{Shared Event Localization.}
+Notes that begin together can differ in both pitch and duration. Recognizing each event requires pairing each note's pitch with its own duration. We therefore use event locations as shared anchors for the two visual branches. At inference, the pitch branch produces an event heatmap. We select local maxima to identify the most likely event locations within individual neighborhoods, forming a candidate set $\mathcal C=\{(x_i,y_i)\}_{i=1}^{N}$. For each candidate, both branches extract event representations at the same location,
+\begin{equation}
+\begin{aligned}
+\mathbf e_i^P &= \widetilde{\mathbf F}^P(x_i,y_i),\\
+\mathbf e_i^D &= \widetilde{\mathbf F}^D(x_i,y_i),
+\end{aligned}
+\label{eq:shared-localization}
+\end{equation}
+where $\widetilde{\mathbf F}^P$ and $\widetilde{\mathbf F}^D$ incorporate staff position and header context. The shared index $i$ pairs each pitch representation with its corresponding duration representation. Before self-attention, MAHS (Section~\ref{sec:mahs}) enriches both representations with fine-grained visual details.
+
+\paragraph{Sparse Event Self-Attention.}
+The spatial arrangement of events reflects their musical relationships. Notes in a chord often occupy similar horizontal positions, and notes connected by beams form rhythmic groups. Sparse Event Self-Attention (SEI) models these dependencies by restricting attention to candidate events within each tile.
+
+Horizontal and vertical offsets convey different musical information. Each attention head learns a separate bias for each axis and combines them as $b_{ij}=b_x(x_i-x_j)+b_y(y_i-y_j)$. The attention weight from event $i$ to event $j$ is
+\begin{equation}
+a_{ij}=\operatorname{softmax}_{j}\!\left(
+\frac{\mathbf q_i^\top\mathbf k_j}{\sqrt{d_h}}+b_{ij}
+\right),
+\label{eq:relattn}
+\end{equation}
+where $\mathbf q_i$ and $\mathbf k_j$ are the query and key vectors of the head, each of dimension $d_h$.
+
+SEI comprises two self-attention layers with four heads each. The two visual branches share SEI parameters and contextualize their event representations independently, yielding $\mathbf h_i^P$ and $\mathbf h_i^D$. Each attribute head reads from its designated branch,
+\begin{equation}
+\boldsymbol{\ell}_i^a=
+\begin{cases}
+\mathbf W_a\mathbf h_i^P+\mathbf b_a, & a\in\mathcal A_P,\\
+\mathbf W_a\mathbf h_i^D+\mathbf b_a, & a\in\mathcal A_D,
+\end{cases}
+\label{eq:routing}
+\end{equation}
+where $\mathcal A_P$ comprises rest status, clef, and local accidental, and $\mathcal A_D$ comprises note type, dot count, tuplet ratio, and grace status. Shared localization and separate attribute readouts allow Divisi to learn attribute-specific visual features while modeling structural relationships among musical events.
+
+\subsection{Musically-Anchored Sampling (MAHS)}
+\label{sec:mahs}
+In musical notation, augmentation dots and accidentals modify a note's duration and pitch, respectively. Because these symbols are small, visual encoders can lose these fine-grained details during successive stages of downsampling. To preserve these details and improve the accuracy of musical event recognition, we propose Musically-Anchored Sampling (MAHS). MAHS uses each musical event's location as an anchor to extract local notation details from high-resolution visual features and enrich the event representation.
+
+\paragraph{Event-Anchored Local Sampling.}
+We use a shallow CNN to extract a high-resolution local feature map $\mathbf F_{\mathrm{loc}}$ from the normalized staff image $I$. This map has twice the height and width of the feature maps in the pitch and duration branches.
+
+For each candidate event $i$, we center a $5\times3$ sampling grid on the high-resolution feature map at the location corresponding to the shared event anchor $\mathbf p_i=(x_i,y_i)$. We use bilinear interpolation to extract local visual features at each sampling point,
+\begin{equation}
+\mathbf u_{i,\delta}=\mathcal B\bigl(\mathbf F_{\mathrm{loc}},2\mathbf p_i+\boldsymbol\delta\bigr),
+\label{eq:mahs-sampling}
+\end{equation}
+where $\mathcal B$ denotes bilinear interpolation and $\boldsymbol\delta$ is the offset from the event center in units of the high-resolution feature map. This sampling scheme allows MAHS to capture finer visual details of each event and the small notation symbols around it.
+
+\paragraph{High-Resolution Detail Enhancement.}
+To help the model distinguish small symbols such as augmentation dots and accidentals, we concatenate the local visual features in spatial order to form $\mathbf u_i$. We then apply a nonlinear projection to obtain detail features that enrich the event representation,
+\begin{equation}
+\mathbf m_i=\operatorname{SiLU}(\mathbf W_m\mathbf u_i+\mathbf b_m),
+\label{eq:mahs-projection}
+\end{equation}
+where $\mathbf W_m$ and $\mathbf b_m$ are learnable projection parameters that map local notation details into the event representation space.
+
+To help both the pitch and duration branches distinguish fine-grained notation cues, we incorporate the detail features into each branch through a residual connection,
+\begin{equation}
+\mathbf z_i^a=\mathbf e_i^a+\mathbf m_i,\quad a\in\{P,D\}.
+\label{eq:mahs}
+\end{equation}
+Both branches thus share high-resolution notation details for the same musical event while retaining their attribute-specific visual representations. We then pass the enriched representations of each branch separately to Sparse Event Self-Attention (SEI) to model contextual relationships among musical events.
+
+\subsection{Differentiable Pitch-Grammar Layer (DPGL)}
+\label{sec:dpgl}
+A note's pitch depends on its staff position, clef, key signature, and local accidentals. DPGL expresses these notation rules as a differentiable probabilistic model that combines global priors with local visual evidence.
+
+\paragraph{Gated Accidental Fusion.}
+Each clef $c$ maps event $i$'s vertical position $y_i$ to a diatonic note name $l_i^c$. At inference, we combine HVSM priors with pitch branch predictions to obtain clef and key signature distributions $p_c$ and $p_k$.
+
+We average the default alterations in the notation lookup table $\mathbf T$ over possible key signatures to obtain a prior for each clef,
+\begin{equation}
+\pi_i(a\mid c)=\sum_k p_k(k)T_{l_i^c,k,a},
+\label{eq:dpgl_gate}
+\end{equation}
+where $T_{l,k,a}$ equals one if key signature $k$ assigns alteration $a$ to note name $l$ and zero otherwise.
+
+A local accidental can override the key signature. A learned gate $g_i=\sigma(\mathbf w_g^\top\mathbf h_i^P+b_g)$ balances local evidence $p_i^{\mathrm{loc}}$ and the global prior in the joint distribution over clefs and alterations,
+\begin{equation}
+\begin{aligned}
+p_i(c,a)=p_c(c)\bigl[&g_i p_i^{\mathrm{loc}}(a)\\
+&+(1-g_i)\pi_i(a\mid c)\bigr].
+\end{aligned}
+\label{eq:dpgl_pitch}
+\end{equation}
+The pitch loss backpropagates through DPGL to train all three predictors jointly.
+
+\paragraph{Pitch and Duration Decoding.}
+The most probable clef and alteration pair determines pitch at position $y_i$. We assign rests the token $R$.
+
+In parallel, we decode rhythmic attributes from $\mathbf h_i^D$ to compute duration in quarter-note units,
+\begin{equation}
+\tau_i=(1-z_i)\,2^{t_i-4}(2-2^{-d_i})\frac{b_i}{a_i},
+\label{eq:duration}
+\end{equation}
+where $t_i$ indexes note type ($4$ for a quarter note), $d_i$ counts dots, $b_i/a_i$ scales tuplet durations, and $z_i$ marks grace notes. We pair pitch and duration at their shared location to form a musical event.

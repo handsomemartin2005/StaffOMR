@@ -1,0 +1,20 @@
+% !TeX root = ../main.tex
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Fixed} & \multicolumn{2}{c}{Full}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Pages & Sys. & Target & Mix & Target & Mix \\
+\midrule
+1 & 4 & 55.03 & 62.26 & 45.78 & 54.62 \\
+5 & 14 & 63.02 & 66.07 & 55.68 & 59.26 \\
+10 & 34 & 65.52 & 65.68 & 59.75 & 60.29 \\
+20 & 70 & 67.00 & 67.13 & 62.02 & 61.90 \\
+\bottomrule
+\end{tabular*}
+\caption{Event-F1 across target-label budgets with original rest labels. Sys. counts labeled systems. Mix adds labeled source tiles. Fixed and Full cover 10 and 407 test pages.}
+\label{tab:budget}
+\end{table}

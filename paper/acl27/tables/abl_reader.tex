@@ -1,0 +1,20 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Header model & Fixed & Extra \\
+\midrule
+No prior & 70.24 & 58.33 \\
+Retrieval & 74.02 & 64.05 \\
+CNN--BiGRU & 74.25 & 64.62 \\
+Retrieval + CNN--MLP & 73.62 & 63.97 \\
+Retrieval + CNN--BiGRU & 75.04 & 64.66 \\
+Retrieval + ViT--BiGRU & TBD & TBD \\
+\bottomrule
+\end{tabular*}
+\caption{Earlier single-branch EventNet with 50 adaptation pages and 720 updates. Event-F1 on ten fixed pages and 50 additional pages. Paired priors use equal weights.}
+\label{tab:reader}
+\end{table}

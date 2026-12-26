@@ -1,5 +1,11 @@
+% !TeX program = pdflatex
+% !TeX encoding = UTF-8
 \documentclass[11pt]{article}
-\usepackage[review]{acl}
+% Keep the original ACL package and its BibTeX style together.
+\let\originalbibliographystyle\bibliographystyle
+\renewcommand{\bibliographystyle}[1]{\originalbibliographystyle{sections/style/#1}}
+\usepackage[review]{sections/style/acl}
+\let\bibliographystyle\originalbibliographystyle
 \usepackage{times}
 \usepackage{latexsym}
 \usepackage[T1]{fontenc}
@@ -8,233 +14,36 @@
 \usepackage{inconsolata}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{placeins}
 \usepackage{array}
 \usepackage{multirow}
 \usepackage{amsmath,amssymb}
 
-\title{Separating Pitch and Duration Readouts for Low-Resource Optical Music Recognition}
+\title{Divisi: Shared Event Localization and Attribute-Specific\\Visual Branches for Low-Resource Optical Music Recognition}
 \author{Anonymous ACL submission}
 
 \begin{document}
 \maketitle
 
-\begin{abstract}
-Optical music recognition must identify both the location and musical attributes of dense score symbols. We study whether pitch and duration should read a shared visual representation through the same path when only a few target pages are labeled. Our dual-readout EventNet uses a ConvNeXt-style branch for event localization, pitch, and rests, while an original CNN branch reads duration attributes. Both branches share the candidate set, contextual modules, and output heads. On OLiMPiC, with five labeled target pages and recovered rest positions in source and target training data, the method reaches 71.42 Event-F1 on a fixed ten-page panel and 64.08 on the 407-page test set. The original CNN obtains 65.99 and 59.62 under the same protocol. A parameter-matched control with two event-attention reads but no attribute split scores 61.26 on the full test set, 2.82 points below our routing. The result is consistent across 92 of 100 works. Across eight additional fixed-panel event-recognition evaluations, scores improve on five and decline on three. Sequence error remains higher than Zeus, so the evidence supports a low-label event-recognition advantage rather than a general advantage in complete score transcription.
-\end{abstract}
+\input{sections/abstract.tex}%
 
-\section{Introduction}
-Optical music recognition (OMR) converts score images into symbolic events and structured notation. The task combines small-object localization with staff-relative pitch, duration, symbol relations, and score order \citep{rebelo2012optical,calvozaragoza2021understanding}. Recent end-to-end systems use image-to-sequence models for polyphonic and pianoform music \citep{li2023tromr,riosvila2024smt,riosvila2026fullpage,mayer2024practical}. Their progress has made transfer across collections an important practical question. A model trained with one renderer, notation inventory, or page layout may face materially different visual and symbolic conditions at deployment.
+\input{sections/introduction.tex}%
 
-One design choice is how to use visual features for attributes that have different evidence. Pitch and rest status depend strongly on staff-relative vertical structure and notehead appearance. Duration depends on flags, beams, notehead fill, dots, and tuplets. A shared representation can support both, while forcing every attribute to use the same readout path may discard task-specific cues. CNNs remain effective for local shape evidence, and ConvNeXt modernizes convolutional blocks with larger depthwise kernels and channel mixing \citep{liu2022convnet}. We test a division of labor that retains both families in a single event recognizer.
+\input{sections/related_work.tex}%
 
-We present a dual-readout EventNet for low-resource OMR. A modern convolutional branch proposes a common set of event locations and reads pitch and rest attributes. An original CNN branch reads duration fields at those same candidates. Shared context and event-interaction modules preserve a common interface to the symbolic decoder. This design is evaluated against direct backbone replacement, feature averaging, late averaging, and reversed attribute routing. The controlled comparisons isolate routing from parameter count and number of attention reads.
+\input{sections/methodology.tex}%
 
-Our contributions are threefold. First, we introduce a task-routed visual readout for pitch/rest and duration prediction over shared score-event candidates. Second, we evaluate it with a fixed target-label budget and matched controls, obtaining a 4.47-point Event-F1 gain over the original CNN on the full OLiMPiC test set. Third, we preserve the original paper's evaluation forms by reporting data-budget, cross-dataset, component-ablation, and diagnostic analyses with the current EventNet evidence. We report sequence error alongside event recognition to distinguish local event quality from complete score transcription.
+\input{sections/experiments.tex}%
 
-\section{Related Work}
-\paragraph{OMR systems and representations.} OMR surveys describe pipelines that combine staff and symbol analysis with notation reconstruction \citep{rebelo2012optical,calvozaragoza2021understanding}. Handwritten symbol and relation annotations support component-level research \citep{hajic2017muscima}. Printed-symbol benchmarks such as DeepScores and DeepScoresV2 target dense small-object recognition \citep{tuggener2018deepscores,tuggener2020deepscoresv2}. Camera-PrIMuS studies end-to-end recognition under image degradation \citep{calvozaragoza2018primus}. These settings motivate evaluating both musical event attributes and visual localization.
+\input{sections/conclusion.tex}%
 
-\paragraph{Polyphonic and pianoform recognition.} GrandStaff established a pianoform benchmark and sequence-recognition setting \citep{riosvila2023grandstaff}. TrOMR and Sheet Music Transformer extend image-to-sequence recognition to polyphonic music \citep{li2023tromr,riosvila2024smt}. Full-page approaches combine convolutional encoders, autoregressive decoding, synthetic curricula, and target-domain adaptation \citep{riosvila2026fullpage}. OLiMPiC and its LMX-based evaluation support direct comparison of recognized musical content \citep{mayer2024practical}. Our evaluation uses event-level matching and reports sequence error separately because the two measures capture different output properties.
-
-\paragraph{Local symbols and structured outputs.} Printed-score datasets support dense detection and classification of small notation objects, while handwritten corpora expose symbol and relation variation \citep{tuggener2018deepscores,tuggener2020deepscoresv2,hajic2017muscima}. End-to-end recognizers couple visual encoding with a sequence decoder, which provides an explicit path to output order and notation structure \citep{riosvila2024smt,riosvila2026fullpage,mayer2024practical}. EventNet makes local pitch-duration events explicit before export. The two design choices emphasize different error surfaces, so our experiments retain both event matching and sequence edit distance.
-
-\paragraph{Transfer and visual feature design.} Transfer learning studies describe how representations vary in reuse across tasks and domains \citep{pan2010transfer,yosinski2014transferable,ganin2016domain,wang2021generalizing}. ConvNeXt revisits convolutional design with modern training and block choices \citep{liu2022convnet}, while DINOv2 provides general-purpose visual features learned without labels \citep{oquab2023dinov2}. Our method uses a frozen DINOv2 staff-header representation and focuses its architectural contribution on attribute-specific visual readout after event candidates are shared.
-
-\section{Method}
-\subsection{Task and shared event candidates}
-Given an image $I$ of a score staff, the system predicts a multiset of events $E=\{(p_i,\tau_i,x_i,y_i)\}_{i=1}^{n}$. Here $p_i$ is a written pitch or the rest symbol $R$, $\tau_i$ is an exact rational duration in quarter-note units, and $(x_i,y_i)$ is the staff-relative event position. We evaluate pitch-duration events independently of measure and voice ordering, then also measure errors in the exported linearized notation.
-
-Each staff is normalized to a line spacing of eight pixels and cropped into overlapping $128\times256$ grayscale tiles. A shared stride-2 convolution produces an intermediate feature map. The representation then forks into two visual paths with aligned $40\times32\times64$ outputs. The pitch path uses compact ConvNeXt-style residual blocks with depthwise $7\times7$ convolutions, channel normalization, and pointwise projections \citep{liu2022convnet}. The duration path keeps the original CNN stack with batch normalization and SiLU activations. This split retains the original local feature interface used by downstream EventNet modules.
-
-Training candidate coordinates are mapped to the nearest output-grid cell. At inference, local maxima from the pitch-branch heatmap propose candidates, with overlapping tile edges assigned to neighboring tile centers. A common candidate list is passed to both feature paths. This makes event identity and location shared while preserving separate attribute evidence. The detector uses a focal-style objective with reduced weight for selected neighboring negatives, which addresses the density of score symbols without changing the attribute-routing comparison.
-
-\begin{figure*}[t]
-  \centering
-  \includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{figure/A_OMR_Full_v10.pdf}
-  \caption{EventNet architecture used in this study. The ConvNeXt-lite branch proposes a common set of event locations and reads pitch and rest attributes. The original CNN branch reads duration attributes at those candidates. Frozen DINOv2 staff-header features, local detail sampling, event interaction, pitch grammar, and duration decoding form the surrounding recognition pipeline.}
-  \label{fig:method}
-\end{figure*}
-
-\subsection{Context and routed attribute readout}
-The aligned branches share positional and contextual processing. A staff-relative encoding conditions the feature grid on vertical distance from staff lines. A frozen DINOv2 encoder summarizes the left staff-header region and supplies clef and key context \citep{oquab2023dinov2}. Multi-offset local sampling adds fine detail around each event candidate. The same sampled residual is added to the corresponding locations in both branches.
-
-The staff-relative encoding maps each grid row to a compact function of its distance from the staff center. A local feature path is combined with a downsampled context path, then staff-header tokens are read by cross-attention. The local sampler extracts 15 offsets in a $5\times3$ pattern around each candidate, at six-pixel spacing and with horizontal extrema at twelve pixels. A learned projection converts the sampled detail into a residual shared by both branches. These operations keep the two representations spatially aligned before event interaction.
-
-For candidate $i$, let $z_i^P$ and $z_i^D$ denote pitch-branch and duration-branch features after local detail sampling. A shared relative-position event-interaction module applies two layers of multi-head self-attention within each tile. It is called separately on each branch, yielding $h_i^P$ and $h_i^D$. Let $\mathcal{A}_D$ contain type, dot, ratio, and grace fields, and let $\mathcal{A}_P$ contain rest, clef, and alteration fields. The classifier heads are shared by name and dimensionality, while each attribute reads from one branch:
-{\small
-\begin{equation}
-\ell_i^a =
-\begin{cases}
-W_a h_i^D+b_a, & a\in\mathcal{A}_D,\\
-W_a h_i^P+b_a, & a\in\mathcal{A}_P.
-\end{cases}
-\label{eq:routing}
-\end{equation}
-}
-The pitch branch's heatmap proposes locations and receives the detection loss. The split therefore assigns readout roles while retaining shared lower-level processing and a single candidate set. It does not require that either branch represent only one musical concept.
-
-Within each tile, event attention uses relative horizontal and vertical offsets. For head $h$, the unnormalized attention score is
-\begin{equation}
-q_i^{(h)\top}k_j^{(h)}/\sqrt{20}+b_x^{(h)}(c_i-c_j)+b_y^{(h)}(r_i-r_j),
-\label{eq:relattn}
-\end{equation}
-where the learned bias tables use clipped grid offsets. Padding candidates are excluded from attention. Each branch applies the same two-layer, four-head SEI weights independently, so event context is shared by design and branch activations remain separate until their fields are read.
-
-\subsection{Musical decoding and training}
-Pitch decoding combines the predicted clef, staff-relative position, key signature, and local accidental evidence. A gate mixes local accidental probabilities with the accidental implied by the predicted key signature. A detected rest is assigned pitch token $R$. Duration is decoded from note type, dots, tuplet ratio, and grace status. With type index $t$, dot count $d$, actual and normal tuplet counts $a,b$, and grace flag $z$, duration is
-\begin{equation}
-\tau=(1-z)\,2^{t-4}(2-2^{-d})\frac{b}{a}.
-\label{eq:duration}
-\end{equation}
-Rational arithmetic is retained through event scoring. A visual staff-memory retrieval module supplies clef and key hints in the zero- and five-page experiments. It reads staff-header regions and does not change candidate locations or duration predictions.
-
-For pitch, the staff row determines a diatonic position under each candidate clef. The predicted key distribution supplies the default accidental for that letter and position. A learned gate then mixes that grammar-based distribution with the local accidental classifier. This separates spelling context from glyph evidence while keeping final pitch selection deterministic. For duration, each selected field tuple is converted by Equation~\ref{eq:duration} and reduced to a rational number before event matching. A rest uses the same duration branch as pitched events.
-
-Training uses a focal-style detection objective plus cross-entropy terms for observed attributes. The weighted objective is
-\begin{align}
-\mathcal{L}={}&\mathcal{L}_{\mathrm{det}}+0.45L_{\mathrm{rest}}+L_{\mathrm{type}}+0.50L_{\mathrm{dots}}\nonumber\\
-&+0.28L_{\mathrm{ratio}}+0.80L_{\mathrm{clef}}+0.18L_{\mathrm{grace}}\nonumber\\
-&+0.70L_{\mathrm{pitch}}+0.25L_{\mathrm{key}}.
-\label{eq:loss}
-\end{align}
-Missing labels are omitted from the corresponding attribute term. The architecture variants use the same data schedule and loss definition.
-
-\subsection{Recovering missing rest positions}
-Some training MusicXML files identify visible rests but omit their horizontal coordinates. The original conversion treated those events as unlocated and could leave them as background for the detector. We recover candidate positions on training images by aligning score-rendered symbols to neighboring noteheads, searching a local image window, and retaining only candidates that pass duration and shape-consistency checks. The renderer proposes a local search region. Final crop and shape tests use the original training image. No target test image contributes labels. This procedure adds 46 of 58 visible target rests in the five-page support and 910 source-rest positions across GrandStaff-LMX and DoReMi. The recovered positions are estimates and are used only in training. We compare original labels, target-only recovery, and joint source-target recovery in Section~\ref{sec:reststudy}.
-
-\section{Experiments}
-\subsection{Protocol and baselines}
-We use OLiMPiC's synthetic printed-score data for the primary comparison \citep{mayer2024practical}. The source pool contains 480 examples, with 160 each from GrandStaff-LMX, DoReMi, and Ko\v{z}eluh. The source model is trained for 1,200 updates. The five-page condition labels five target pages covering 14 staff systems and adapts for 120 updates. Each mixed update contains six target tiles and 18 labeled source tiles. All compared five-page models use the same target support, source replay, recovered rest positions, and single-view inference.
-
-The fixed OLiMPiC panel contains ten pages from eight works and all available lineages on each page. The full test contains 407 pages from 100 works and includes the fixed panel. A separate development set contains 375 pages from 100 works. The fixed samples and reference hashes follow \texttt{outputs/ten\_per\_dataset/manifest.json}. We report both fixed and full results because the panel is useful for controlled comparison while the larger test checks behavior across more works. The two test rows are overlapping and are not independent evaluations.
-
-Event-F1 matches pitch or rest identity and exact rational duration within a lineage. We aggregate event counts before computing $F_1=200M/(P+G)$. Sequence error rate (SER) is normalized edit distance over linearized LMX symbols and is lower-is-better. It includes order and structure that Event-F1 does not. The original CNN is the primary architectural baseline. ConvNeXt-lite is a direct replacement. The early-mean control averages branch features before event interaction. The late-mean control averages after two event-interaction reads. The role-swap control assigns pitch/rest to the CNN branch and duration to ConvNeXt-lite. Unless noted, each condition is represented by one trained checkpoint and one set of metrics from that checkpoint. The candidate threshold is 0.25, selected by source validation for the reported five-page configuration.
-
-\subsection{Low-resource comparison}
-Table~\ref{tab:main} shows the main result. With five labeled target pages and joint recovery of source and target rest positions, dual readout improves Event-F1 by 5.43 points on the fixed panel and 4.47 points on all 407 pages. It also exceeds direct ConvNeXt-lite replacement and feature averaging. The dual model wins on 92 of 100 works in the full test. Under zero target labels, it scores 59.26 on the full test, 2.82 points above the original CNN. The fixed zero-label panel favors the late-mean architecture by 0.63 points, a condition-specific exception to the five-page pattern.
-
-\begin{table*}[t]
-\centering
-\small
-\setlength{\tabcolsep}{5pt}
-\caption{Event-F1 for the original CNN, direct ConvNeXt-lite replacement, early feature mean, and dual readout. Five-page rows use mixed source replay and joint rest recovery. The 407-page test includes the fixed ten-page panel.}
-\label{tab:main}
-\begin{tabular}{llrrrr}
-\toprule
-Target labels & Evaluation & CNN & ConvNeXt-lite & Early mean & Dual readout \\
-\midrule
-0 pages & Fixed 10 pages & 61.10 & 53.05 & 63.03 & 65.84 \\
-0 pages & Full 407 pages & 56.44 & 49.62 & 56.87 & 59.26 \\
-5 pages & Fixed 10 pages & 65.99 & 60.26 & 64.81 & \textbf{71.42} \\
-5 pages & Full 407 pages & 59.62 & 55.50 & 57.96 & \textbf{64.08} \\
-5 pages & Dev 375 pages & 56.61 & 51.77 & 54.97 & \textbf{60.43} \\
-\bottomrule
-\end{tabular}
-\end{table*}
-
-\subsection{Matched routing ablation}
-The routing comparison in Table~\ref{tab:routing} separates attribute allocation from the number of event-interaction reads. The late-mean model has the same 393,050 trainable parameters and two event-interaction calls as dual readout. On the 407-page test, assigning pitch/rest and duration to separate branches improves Event-F1 by 2.82 points over late averaging. Reversing the roles lowers the score to 53.44. The normal split also wins on 87 of 100 works against late averaging. This pattern supports attribute routing as the source of the gain within the matched architecture family.
-
-\begin{table*}[t]
-\centering
-\small
-\caption{Five-page matched architecture controls. Early mean uses one event-interaction read. The remaining dual-branch variants use two reads and 393,050 trainable parameters.}
-\label{tab:routing}
-\begin{tabular}{lrrrr}
-\toprule
-Evaluation & Early mean & Late mean & Roles swapped & Dual readout \\
-\midrule
-Fixed 10 pages & 64.81 & 68.61 & 55.91 & \textbf{71.42} \\
-Full 407 pages & 57.96 & 61.26 & 53.44 & \textbf{64.08} \\
-Dev 375 pages & 54.97 & 57.90 & 50.04 & \textbf{60.43} \\
-\bottomrule
-\end{tabular}
-\end{table*}
-
-\begin{figure*}[t]
-\centering
-\includegraphics[width=\textwidth]{figure/OLiMPiC_407.pdf}
-\caption{Event-F1 and paired work-level differences for the original CNN and dual readout on the 407-page OLiMPiC test. Each point in the right panel is one work. The fixed ten-page panel contains eight of these 100 works.}
-\label{fig:results}
-\end{figure*}
-
-\subsection{Comparison with Zeus and sequence quality}
-Table~\ref{tab:zeus} compares EventNet with the public Zeus system on the same 407-page OLiMPiC test. Under the five-page condition, EventNet's event score is 10.31 points higher. EventNet's SER is 17.35 points higher, where lower is better. This difference is consistent with the metric definitions: local pitch-duration events can be correct even when global ordering and score hierarchy remain incomplete. The five-page EventNet run uses 494 training input examples compared with 41,612 task-training inputs for Zeus, approximately 1.19\% by input count. This ratio does not measure pretraining, annotation, or compute cost.
-
-\begin{table*}[t]
-\centering
-\small
-\caption{Event recognition and sequence error on all 407 OLiMPiC test pages. Event-F1 is higher-is-better. SER is lower-is-better.}
-\label{tab:zeus}
-\begin{tabular}{lrrrr}
-\toprule
-Setting & EventNet F1 & Zeus F1 & EventNet SER & Zeus SER \\
-\midrule
-Zero target labels & 59.26 & 52.47 & 70.85 & 55.10 \\
-Five pages, joint rest recovery & \textbf{64.08} & 53.77 & 71.06 & \textbf{53.71} \\
-\bottomrule
-\end{tabular}
-\end{table*}
-
-\subsection{Rest-label diagnostic}
-\label{sec:reststudy}
-Table~\ref{tab:rests} varies rest-position recovery while holding the five-page architecture and schedule fixed. Recovering target rests alone raises full-test Event-F1 by 1.33 points for the CNN and 1.87 for dual readout relative to the original labels. Joint source-target recovery yields 59.62 and 64.08. On the full test, the dual model produces 2,795 more matched events than the CNN under joint recovery. The difference includes 3,425 additional matched pitched notes and 630 fewer matched rests. Rest F1 still rises from 74.53 to 75.25 because the dual system also makes fewer unmatched rest predictions.
-
-\begin{table*}[t]
-\centering
-\small
-\caption{Five-page rest-position recovery controls. ``Target'' recovers target training positions while leaving source labels unchanged. ``Joint'' recovers source and target positions.}
-\label{tab:rests}
-\begin{tabular}{lrrrr}
-\toprule
-Training labels & CNN 10p & CNN 407p & Dual 10p & Dual 407p \\
-\midrule
-Original & 65.54 & 56.23 & 66.07 & 59.26 \\
-Target recovery & 66.51 & 57.56 & 67.73 & 61.13 \\
-Joint recovery & 65.99 & 59.62 & \textbf{71.42} & \textbf{64.08} \\
-\bottomrule
-\end{tabular}
-\end{table*}
-
-\subsection{Cross-dataset evaluation}
-We retain the original cross-dataset experiment form with a fixed ten-unit panel for each dataset. OLiMPiC and Debussy units are original pages with all available lineages. GrandStaff-LMX units are single-lineage excerpts. Other units are pages. Table~\ref{tab:crossdomain} reports per-dataset checkpoints and protocols rather than a score from one universal model. Dual readout improves five of eight event-recognition datasets. The largest gain is on DoReMi. Debussy and Polish Scores favor the original CNN, while GrandStaff-LMX is nearly tied.
-
-\begin{table*}[t]
-\centering
-\small
-\setlength{\tabcolsep}{5pt}
-\caption{Event-F1 on fixed ten-unit cross-dataset panels. Each dataset uses its local checkpoint and threshold protocol. DeepScoresV2 localization is reported separately in Appendix~\ref{app:extra}.}
-\label{tab:crossdomain}
-\begin{tabular}{llrrr}
-\toprule
-Dataset & Unit & Original CNN & Dual readout & Difference \\
-\midrule
-OLiMPiC & Page & 47.64 & \textbf{51.62} & +3.98 \\
-GrandStaff-LMX & Single-system excerpt & \textbf{42.65} & 42.19 & $-0.46$ \\
-DoReMi & Page & 60.40 & \textbf{68.73} & +8.33 \\
-Ko\v{z}eluh & Page & 66.08 & \textbf{68.14} & +2.06 \\
-MUSCIMA++ & Handwritten page & 0.11 & \textbf{0.65} & +0.54 \\
-Debussy & Page & \textbf{10.79} & 7.32 & $-3.47$ \\
-FP-GrandStaff & Page & 71.83 & \textbf{71.90} & +0.08 \\
-Polish Scores & Page & \textbf{36.28} & 34.96 & $-1.32$ \\
-\bottomrule
-\end{tabular}
-\end{table*}
-
-\subsection{Implementation and reproducibility}
-The frozen header encoder is DINOv2-small. EventNet is optimized with AdamW, cosine learning-rate decay, and gradient clipping. The source model uses a 0.0015 initial learning rate and the target adaptation uses 0.00035. The matched five-page runs share 480 source examples, 120 adaptation steps, tile sampling, input labels, and the 0.25 candidate threshold. Reported architecture values come from one run per configuration. The result bundle includes the training and evaluation protocols, per-page counts, per-work pairings, recovered-label records, plotting code, and scripts that recount the aggregates. The editable method diagram and source figure are included with this paper under \texttt{figure/}.
-
-\section{Limitations}
-Event-F1 ignores measure, voice, and global order, and the EventNet-to-LMX exporter does not yet reconstruct complete score hierarchy. The SER comparison reflects this gap and favors Zeus. Cross-dataset gains are not uniform. The method loses on Debussy and Polish Scores, is nearly tied on GrandStaff-LMX, and remains weak on handwritten MUSCIMA++. Rest coordinates recovered from rendered symbols and image matching are estimated labels that can introduce noise. Finally, the OLiMPiC test informed earlier error analysis during method development, so the complete 407-page result should not be described as an untouched benchmark. The reported evidence is a single selected run for each condition, with settings selected using the stated source-validation rule.
-
-\section{Conclusion}
-We studied attribute-specific visual readout for low-resource OMR. A ConvNeXt-lite path handles event location, pitch, and rest status, while an original CNN path reads duration at the same candidates. The five-page OLiMPiC result improves over the original CNN on both the fixed panel and full test. Parameter-matched controls show that the role assignment contributes beyond simply performing two event-attention reads. The cross-dataset results are mixed, and sequence reconstruction remains a distinct challenge. These findings motivate task-routed local recognition as a component for OMR systems whose global notation structure is modeled separately.
+\input{sections/limitations.tex}%
 
 \clearpage
-\bibliography{references}
+\bibliography{reference}
 
 \clearpage
 \appendix
-\input{appendix.tex}
+\input{sections/appendix.tex}%
 
 \end{document}
