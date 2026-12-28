@@ -1,0 +1,18 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{crr}
+\toprule
+$\alpha$ & Dev (375) & Fixed (10) \\
+\midrule
+0.00 & 67.602 & 77.315 \\
+0.25 & 67.923 & 77.644 \\
+0.50 & \textbf{68.264} & 78.137 \\
+0.75 & 68.253 & 78.849 \\
+1.00 & 68.123 & \textbf{78.959} \\
+\bottomrule
+\end{tabular}
+\caption{HVSM fusion on OLiMPiC with 50 labeled pages. Event-F1 uses retrieval alone at $\alpha=0$ and the CNN--BiGRU alone at $\alpha=1$.}
+\label{tab:hvsm-alpha}
+\end{table}

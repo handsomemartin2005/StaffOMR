@@ -1,0 +1,22 @@
+{
+ "panel": "main",
+ "model": "dual",
+ "metrics": {
+  "midmeasure_clef_affected": {
+   "n": 22,
+   "correct": 8,
+   "accuracy": 36.36363636363637
+  },
+  "cross_staff_voice": {
+   "n": 29,
+   "correct": 25,
+   "accuracy": 86.20689655172414
+  },
+  "persistent_accidental": {
+   "n": 36,
+   "correct": 8,
+   "accuracy": 22.22222222222222
+  }
+ },
+ "protocol": "6e475be4c9b0efbb4353c772dfc22b0e5912bfb54fff48076cc454b62c156d1f"
+}

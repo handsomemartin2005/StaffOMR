@@ -1,0 +1,18 @@
+% !TeX root = ../main.tex
+\begin{table*}[!t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model & 0-shot Event-F1 & 5-shot Event-F1 & Divisi relative (0-shot) & Divisi relative (5-shot) \\
+\midrule
+Public Zeus & 51.38 & 53.76 & 127.61\% & 131.43\% \\
+Public SMT & 77.17 & 80.63 & 84.96\% & 87.63\% \\
+Public TrOMR & 80.22 & 82.42 & 81.73\% & 85.73\% \\
+\textbf{Divisi} & \textbf{65.57} & \textbf{70.66} & 100.00\% & 100.00\% \\
+\bottomrule
+\end{tabular}
+\caption{Public-model recognition results on the fixed OLiMPiC panel. Ratios use the displayed public scores.}
+\label{tab:public-ol}
+\end{table*}

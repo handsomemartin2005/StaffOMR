@@ -1,0 +1,148 @@
+{
+ "OLiMPiC1": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "reference_sha256": 0
+ },
+ "OLiMPiC5": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "reference_sha256": 0
+ },
+ "OLiMPiC10": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "reference_sha256": 0
+ },
+ "OLiMPiC20": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "reference_sha256": 0
+ },
+ "OLiMPiC50": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "reference_sha256": 0
+ },
+ "GrandStaff-LMX1": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0
+ },
+ "GrandStaff-LMX5": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0
+ },
+ "GrandStaff-LMX10": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0
+ },
+ "GrandStaff-LMX20": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0
+ },
+ "GrandStaff-LMX50": {
+  "work": 0,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0
+ },
+ "DoReMi1": {
+  "work": 1,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 14,
+  "lmx_extra": 14
+ },
+ "DoReMi5": {
+  "work": 5,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 26,
+  "lmx_extra": 26
+ },
+ "DoReMi10": {
+  "work": 10,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 28,
+  "lmx_extra": 28
+ },
+ "DoReMi20": {
+  "work": 20,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 58,
+  "lmx_extra": 58
+ },
+ "DoReMi50": {
+  "work": 50,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 87,
+  "lmx_extra": 87
+ },
+ "Kozeluh1": {
+  "work": 5,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 0,
+  "lmx_extra": 0
+ },
+ "Kozeluh5": {
+  "work": 30,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 1,
+  "lmx_extra": 1
+ },
+ "Kozeluh10": {
+  "work": 56,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 16,
+  "lmx_extra": 16
+ },
+ "Kozeluh20": {
+  "work": 115,
+  "page": 0,
+  "image_sha256": 0,
+  "pixels": 0,
+  "reference_sha256": 0,
+  "lmx_missing": 21,
+  "lmx_extra": 21
+ }
+}

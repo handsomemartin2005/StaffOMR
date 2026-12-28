@@ -1,0 +1,19 @@
+% !TeX root = ../main.tex
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Matches} & \multicolumn{2}{c}{Event-F1}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Event & CNN & Dual & CNN & Dual \\
+\midrule
+Notes & 53,026 & 56,451 & 58.08 & \textbf{63.02} \\
+Rests & 7,020 & 6,390 & 74.53 & \textbf{75.25} \\
+All events & 60,046 & 62,841 & 59.62 & \textbf{64.08} \\
+\bottomrule
+\end{tabular*}
+\caption{Full-test event matches with rescaled retrieval.}
+\label{tab:eventtype}
+\end{table}

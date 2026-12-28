@@ -1,0 +1,56 @@
+{
+  "0main": {
+    "reference": 1798,
+    "predicted": 1838,
+    "matches": 1192,
+    "pitch_matches": 1352,
+    "duration_matches": 1584,
+    "edit": 5522,
+    "tokens": 7662,
+    "inputs": 34,
+    "f1": 65.56655665566556,
+    "ser": 72.06995562516315
+  },
+  "0": {
+    "reference": 95369,
+    "predicted": 99673,
+    "matches": 57505,
+    "pitch_matches": 68453,
+    "duration_matches": 80068,
+    "edit": 287025,
+    "tokens": 405104,
+    "inputs": 1493,
+    "f1": 58.96678664082608,
+    "ser": 70.85217623128875,
+    "wins": 74,
+    "rel": 12.392313288078771,
+    "matched_wins": 100
+  },
+  "5main": {
+    "reference": 1798,
+    "predicted": 1862,
+    "matches": 1293,
+    "pitch_matches": 1411,
+    "duration_matches": 1657,
+    "edit": 5486,
+    "tokens": 7662,
+    "inputs": 34,
+    "f1": 70.65573770491804,
+    "ser": 71.60010441138084
+  },
+  "5": {
+    "reference": 95369,
+    "predicted": 100752,
+    "matches": 62447,
+    "pitch_matches": 73000,
+    "duration_matches": 82479,
+    "edit": 287852,
+    "tokens": 405104,
+    "inputs": 1493,
+    "f1": 63.68211461291754,
+    "ser": 71.05632133970536,
+    "wins": 87,
+    "rel": 18.436059657061186,
+    "matched_wins": 100
+  }
+}

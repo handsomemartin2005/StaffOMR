@@ -1,0 +1,25 @@
+dataset,test_pages,model,event_f1_0,event_f1_5,lmx_ser_0,lmx_ser_5,params_M
+OLiMPiC,10,Zeus,0.56,1.89,432.56,411.90,6.081
+OLiMPiC,10,SMT,0.43,2.06,,,11.414
+OLiMPiC,10,TrOMR,2.51,4.30,,,21.534
+OLiMPiC,10,YOLO11n + Divisi,41.69,44.58,79.90,79.82,2.590
+OLiMPiC,10,Single-branch CNN,60.52,65.68,72.45,72.06,0.357
+OLiMPiC,10,Divisi (Ours),65.57,70.66,72.07,71.60,0.393
+DoReMi,10,Zeus,3.34,1.53,342.56,347.72,6.079
+DoReMi,10,SMT,2.03,1.67,,,11.398
+DoReMi,10,TrOMR,0.68,2.39,,,21.534
+DoReMi,10,YOLO11n + Divisi,44.02,44.98,78.59,79.04,2.590
+DoReMi,10,Single-branch CNN,57.94,55.30,66.37,64.84,0.357
+DoReMi,10,Divisi (Ours),63.26,61.15,66.03,65.62,0.393
+Koželuh,10,Zeus,2.72,4.99,348.81,321.15,6.082
+Koželuh,10,SMT,0.37,1.91,,,11.468
+Koželuh,10,TrOMR,5.39,10.97,,,21.534
+Koželuh,10,YOLO11n + Divisi,51.46,51.56,78.67,78.67,2.590
+Koželuh,10,Single-branch CNN,71.85,71.18,71.22,71.77,0.357
+Koželuh,10,Divisi (Ours),74.06,72.81,70.51,71.08,0.393
+OLiMPiC,407,Zeus,0.77,2.04,356.60,339.83,
+OLiMPiC,407,SMT,0.49,1.72,,,
+OLiMPiC,407,TrOMR,2.94,5.08,,,
+OLiMPiC,407,YOLO11n + Divisi,38.07,40.83,80.14,80.58,
+OLiMPiC,407,Single-branch CNN,56.00,59.16,71.59,71.82,
+OLiMPiC,407,Divisi (Ours),58.97,63.68,70.85,71.06,

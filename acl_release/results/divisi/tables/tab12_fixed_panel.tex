@@ -1,0 +1,20 @@
+% !TeX root = ../main.tex
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrrrr@{}}
+\toprule
+Pages & Recovery & CNN & Dual & $\Delta$ & W/T/L\\
+\midrule
+0 & None & 60.13 & \textbf{61.97} & +1.84 & 5/0/3 \\
+0 & Source & 61.10 & \textbf{65.84} & +4.74 & 7/0/1 \\
+\midrule
+5 & None & 65.54 & \textbf{66.07} & +0.54 & 4/0/4 \\
+5 & Target & 66.51 & \textbf{67.73} & +1.22 & 6/0/2 \\
+5 & Both & 65.99 & \textbf{71.42} & +5.43 & 8/0/0 \\
+\bottomrule
+\end{tabular*}
+\caption{Fixed-panel Event-F1 with rescaled retrieval.}
+\label{tab:fixed}
+\end{table}

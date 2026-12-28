@@ -1,0 +1,22 @@
+% !TeX root = ../main.tex
+\begin{table*}[!tp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{OLiMPiC (10)} & \multicolumn{3}{c}{OLiMPiC (407)} & \multicolumn{3}{c}{DoReMi (10)} & \multicolumn{3}{c}{Ko\v{z}eluh (10)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(l){11-13}
+Pages & Zeus & CNN & Divisi & Zeus & CNN & Divisi & Zeus & CNN & Divisi & Zeus & CNN & Divisi \\
+\midrule
+0 & 51.38 & 60.52 & \textbf{65.57} & 52.47 & 56.00 & \textbf{58.97} & 51.86 & 57.94 & \textbf{63.26} & 72.29 & 71.85 & \textbf{74.06} \\
+1 & 53.38 & 64.12 & \textbf{67.72} & 53.66 & 56.52 & \textbf{58.74} & 56.36 & 60.03 & \textbf{60.33} & \textbf{72.96} & 52.33 & 49.58 \\
+5 & 53.76 & 65.68 & \textbf{70.66} & 53.77 & 59.16 & \textbf{63.68} & 51.90 & 55.30 & \textbf{61.15} & \textbf{73.11} & 71.18 & 72.81 \\
+10 & 53.32 & 69.25 & \textbf{71.41} & 53.82 & 61.49 & \textbf{64.83} & 54.73 & 58.03 & \textbf{60.23} & 71.87 & 70.97 & \textbf{72.12} \\
+20 & 54.22 & 69.75 & \textbf{73.23} & 53.59 & 61.05 & \textbf{66.57} & 53.18 & \textbf{64.27} & 61.53 & 72.59 & 71.55 & \textbf{73.36} \\
+50 & 54.31 & 72.69 & \textbf{76.64} & 53.52 & 63.52 & \textbf{68.42} & 54.64 & \textbf{65.03} & 64.46 & -- & -- & -- \\
+\bottomrule
+\end{tabular*}
+\caption{Event-F1 across target-label budgets.}
+\label{tab:sweep}
+\end{table*}

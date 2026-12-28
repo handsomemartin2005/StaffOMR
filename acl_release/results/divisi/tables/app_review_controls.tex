@@ -1,0 +1,19 @@
+% !TeX root = ../main.tex
+\begin{table}[!t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrr}
+\toprule
+Control & 0-shot & 5-shot \\
+\midrule
+Divisi & 65.84 & 71.42 \\
+Train without SEI attention & 66.92 & 68.99 \\
+Zero header tokens & 59.98 & 61.98 \\
+Random frozen DINOv2-S & 14.83 & 17.22 \\
+Trainable CNN header encoder & 56.48 & 66.36 \\
+\bottomrule
+\end{tabular}
+\caption{Trained controls with rescaled retrieval on the fixed OLiMPiC panel.}
+\label{tab:review-controls}
+\end{table}
