@@ -28,4 +28,4 @@
 |Koželuh|5|1|3277 / 4520 / 4482|80.72|91.14|11780 / 16572|
 |Koželuh|5|4|3295 / 4492 / 4482|81.03|91.55|11729 / 16572|
 
-[逐页数据](pages.csv) · [汇总](summary.json) · [检查点和输入哈希](protocol.json) · [附录表格](matched_views.tex) · [评测脚本](../../tools/eval_divisi_matched_views.py)
+逐页数据 (`outputs/divisi_matched_views/pages.csv`) · 汇总 (`outputs/divisi_matched_views/summary.json`) · 检查点和输入哈希 (`outputs/divisi_matched_views/protocol.json`) · 附录表格 (`outputs/divisi_matched_views/matched_views.tex`) · 评测脚本 (`tools/eval_divisi_matched_views.py`)
