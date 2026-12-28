@@ -1,22 +1,22 @@
 % !TeX root = ../main.tex
-\begin{table}[!htbp]
+\begin{table}[!ht]
 \centering
 \small
-\setlength{\tabcolsep}{1.6pt}
+\renewcommand{\arraystretch}{1.60}
+\setlength{\tabcolsep}{1.8pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
 \toprule
-& \multicolumn{2}{c}{Fixed (10)} & \multicolumn{2}{c}{Full (407)}\\
-\cmidrule(lr){2-3}\cmidrule(l){4-5}
-Model & 0 & 5 & 0 & 5 \\
+& 0-shot & \multicolumn{3}{c}{5-shot}\\
+\cmidrule(lr){2-2}\cmidrule(l){3-5}
+Configuration & Event & Pitch & Duration & Event \\
 \midrule
-Divisi & 65.84 & 71.42 & 59.26 & 64.08 \\
-\midrule
-w/o MAHS & TBD & TBD & TBD & TBD \\
-w/o SEI & TBD & TBD & TBD & TBD \\
-w/o DPGL & TBD & TBD & TBD & TBD \\
-w/o HVSM & TBD & TBD & TBD & TBD \\
+Divisi & 58.97 & \textbf{74.44} & \textbf{84.11} & \textbf{63.68} \\
+w/o MAHS & \textbf{59.96} & 74.01 & 83.24 & 62.72 \\
+w/o SEI attention & 57.23 & 74.31 & 83.33 & 62.33 \\
+w/o DPGL prior & 54.55 & 67.93 & 82.74 & 57.86 \\
+w/o HVSM retrieval & 52.60 & 67.02 & \textbf{84.11} & 57.08 \\
 \bottomrule
 \end{tabular*}
-\caption{OLiMPiC four-module ablations by target label count. Each row removes one component from the full Divisi configuration. TBD entries await matched runs.}
+\caption{Module ablations on all 407 OLiMPiC pages. All columns report F1.}
 \label{tab:modules}
 \end{table}

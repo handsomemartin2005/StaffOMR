@@ -1,0 +1,27 @@
+% !TeX root = ../main.tex
+\begin{table}[!t]
+\centering
+\small
+\renewcommand{\arraystretch}{1.0}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& Fixed (10) & \multicolumn{3}{c}{Full (407)} \\
+\cmidrule(lr){2-2}\cmidrule(l){3-5}
+Readout & Event & Pitch & Duration & Event \\
+\midrule
+CNN & 65.68 & 71.28 & 81.03 & 59.16 \\
+ConvNeXt-lite & 59.16 & 71.19 & 74.16 & 55.08 \\
+\midrule
+Mean before SEI & 63.87 & 70.52 & 78.90 & 57.58 \\
+Mean after SEI & 67.69 & 72.96 & 81.78 & 60.85 \\
+\midrule
+Dual CNN & 68.27 & \textbf{74.48} & 82.41 & 62.40 \\
+Dual ConvNeXt-lite & 61.91 & 73.53 & 76.85 & 56.50 \\
+Swapped branches & 55.21 & 71.67 & 70.60 & 53.01 \\
+Divisi & \textbf{70.66} & 74.44 & \textbf{84.11} & \textbf{63.68} \\
+\bottomrule
+\end{tabular*}
+\caption{F1 by visual encoder and branch assignment after five-page adaptation on OLiMPiC.}
+\label{tab:branch-swap}
+\end{table}

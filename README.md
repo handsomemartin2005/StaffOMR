@@ -1,3 +1,7 @@
+# Divisi · ACL experiments
+
+[Current results and code](acl_release/results/divisi/README.md) · [Main results](acl_release/results/divisi/main.csv) · [Label budgets](acl_release/results/divisi/budget.csv) · [All 34 tables](acl_release/results/divisi/tables.md)
+
 # Traditional OMR Demo Baseline
 
 This repository contains a compact, reproducible demo for exploring how far traditional image processing can go on dense piano-score OMR before moving to neural-network models.

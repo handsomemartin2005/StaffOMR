@@ -1,0 +1,23 @@
+\begin{table}[!t]
+\centering
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& 10 pages & \multicolumn{3}{c}{407 pages}\\
+\cmidrule(lr){2-2}\cmidrule(l){3-5}
+Readout & Joint & Pitch & Duration & Joint\\
+\midrule
+CNN & 69.56 & 73.22 & 82.27 & 60.79\\
+ConvNeXt-lite & 65.25 & 73.57 & 76.27 & 56.76\\
+Mean before SEI & 65.31 & 73.15 & 82.06 & 60.64\\
+Mean after SEI & 68.76 & 73.65 & 83.32 & 61.98\\
+Dual CNN & 68.63 & 75.33 & 84.16 & 63.94\\
+Dual ConvNeXt-lite & 61.93 & 74.27 & 75.20 & 56.49\\
+Swapped branches & 58.61 & \textbf{75.70} & 71.70 & 55.10\\
+Divisi & \textbf{69.93} & 74.72 & \textbf{85.36} & \textbf{64.30}\\
+\bottomrule
+\end{tabular*}
+\caption{Position-matched pitch--duration accuracy after five-page adaptation.}
+\label{tab:fixed-binding}
+\end{table}

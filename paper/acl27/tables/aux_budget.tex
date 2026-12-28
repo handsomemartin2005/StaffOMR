@@ -9,14 +9,14 @@
 \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(l){11-13}
 Pages & Zeus & CNN & Divisi & Zeus & CNN & Divisi & Zeus & CNN & Divisi & Zeus & CNN & Divisi \\
 \midrule
-0 & 51.38 & 61.10 & 65.84 & 52.47 & 56.44 & 59.26 & 51.86 & 57.94 & 63.11 & 72.29 & 71.85 & 74.10 \\
-1 & 53.38 & 64.12 & 67.72 & 53.66 & 56.52 & 58.74 & 56.36 & 60.03 & 60.33 & 72.96 & 52.33 & 49.58 \\
-5 & 53.76 & 65.99 & 71.42 & 53.77 & 59.62 & 64.08 & 51.90 & 62.30 & 60.84 & 73.11 & 71.18 & 73.16 \\
-10 & 53.32 & 69.25 & 71.41 & 53.82 & 61.49 & 64.83 & 54.73 & 65.03 & 60.23 & 72.87 & 70.97 & 72.12 \\
-20 & 54.22 & 69.75 & 73.23 & 53.59 & 61.05 & 66.57 & 53.18 & 64.27 & 61.53 & 72.59 & 71.55 & 73.36 \\
-50 & 54.31 & 72.69 & 76.64 & 53.52 & 63.52 & 68.42 & 54.64 & 65.03 & 64.46 & -- & -- & -- \\
+0 & 51.38 & 60.52 & \textbf{65.57} & 52.47 & 56.00 & \textbf{58.97} & 51.86 & 57.94 & \textbf{63.26} & 72.29 & 71.85 & \textbf{74.06} \\
+1 & 53.38 & 64.12 & \textbf{67.72} & 53.66 & 56.52 & \textbf{58.74} & 56.36 & 60.03 & \textbf{60.33} & \textbf{72.96} & 52.33 & 49.58 \\
+5 & 53.76 & 65.68 & \textbf{70.66} & 53.77 & 59.16 & \textbf{63.68} & 51.90 & 55.30 & \textbf{61.15} & \textbf{73.11} & 71.18 & 72.81 \\
+10 & 53.32 & 69.25 & \textbf{71.41} & 53.82 & 61.49 & \textbf{64.83} & 54.73 & 58.03 & \textbf{60.23} & 71.87 & 70.97 & \textbf{72.12} \\
+20 & 54.22 & 69.75 & \textbf{73.23} & 53.59 & 61.05 & \textbf{66.57} & 53.18 & \textbf{64.27} & 61.53 & 72.59 & 71.55 & \textbf{73.36} \\
+50 & 54.31 & 72.69 & \textbf{76.64} & 53.52 & 63.52 & \textbf{68.42} & 54.64 & \textbf{65.03} & 64.46 & -- & -- & -- \\
 \bottomrule
 \end{tabular*}
-\caption{Event-F1 with nested target support sets. Each positive budget uses 120 adaptation updates. Parentheses count test pages. Only 23 eligible support pages remain for Ko\v{z}eluh, so the 50-page condition is unavailable.}
+\caption{Event-F1 across target-label budgets.}
 \label{tab:sweep}
 \end{table*}

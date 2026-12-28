@@ -1,0 +1,20 @@
+% !TeX root = ../main.tex
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Fixed (10)} & \multicolumn{2}{c}{Dev (375)} & \multicolumn{2}{c}{Full (407)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Weight & 0 & 5 & 0 & 5 & 0 & 5 \\
+\midrule
+$1$ & \textbf{67.16} & 70.33 & \textbf{55.82} & 59.10 & \textbf{59.55} & 62.45 \\
+$s_{\max}$ & 65.57 & 70.66 & 55.24 & 60.06 & 58.97 & 63.68 \\
+$s_{\max}^2$ & 64.58 & 70.71 & 54.72 & 60.23 & 58.32 & 63.77 \\
+Rescaled & 65.84 & \textbf{71.42} & 55.43 & \textbf{60.43} & 59.27 & \textbf{64.08} \\
+\bottomrule
+\end{tabular*}
+\caption{OLiMPiC Event-F1 with zero and five labeled pages. Divisi uses $s_{\max}$ for both budgets.}
+\label{tab:similarity}
+\end{table}

@@ -1,0 +1,18 @@
+% !TeX root = ../main.tex
+\begin{table*}[!t]
+\centering
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Held-out target & Events & Zeus & SMT & TrOMR & YOLO11n + Divisi & Single-branch CNN & Divisi \\
+\midrule
+OLiMPiC & 1,798 & 0.56 & 0.43 & 2.51 & 41.69 & 60.52 & \textbf{65.57} \\
+DoReMi & 656 & 3.34 & 2.03 & 0.68 & 44.02 & 57.94 & \textbf{63.26} \\
+Ko\v{z}eluh & 4,482 & 2.72 & 0.37 & 5.39 & 51.46 & 71.85 & \textbf{74.06} \\
+GrandStaff-LMX & 884 & 1.29 & 1.16 & 0.25 & 29.63 & 44.44 & \textbf{45.74} \\
+\bottomrule
+\end{tabular*}
+\caption{Leave-one-domain-out Event-F1 on ten pages per dataset or ten excerpts for GrandStaff-LMX.}
+\label{tab:crossdomain}
+\end{table*}

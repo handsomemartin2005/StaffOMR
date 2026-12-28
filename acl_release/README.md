@@ -1,5 +1,7 @@
 # ACL branch release snapshot
 
+**Divisi 最新实验**　[结果与代码入口](results/divisi/README.md) · [主表](results/divisi/main.csv) · [标注预算](results/divisi/budget.csv) · [34 张实验表](results/divisi/tables.md)
+
 这个目录保存当前 ACL 方向的可发布快照，包含最新实验汇总、审计文件、可编辑方法图和导出图。
 
 ## 已包含
@@ -8,7 +10,7 @@
 - `figures/omr/` 中的最新总图、workflow 图和各模块拆分图，保留 `.drawio` 可编辑源文件。
 - 仓库根目录中的最新训练、推理、评测和审计代码，以及对应测试。
 
-### EventNet 视觉分支实验
+### EventNet 早期视觉分支实验
 
 [实验报告](results/eventnet_improvement/README_zh.md) · [离线对照页面](results/eventnet_improvement/compare.html) · [网络、训练与补标公式](results/eventnet_improvement/METHOD_zh.md)
 

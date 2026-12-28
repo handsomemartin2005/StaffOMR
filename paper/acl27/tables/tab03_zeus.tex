@@ -1,23 +1,23 @@
 % !TeX root = ../main.tex
-\begin{table}[!htbp]
+\begin{table}[!t]
 \centering
-\footnotesize
-\setlength{\tabcolsep}{2pt}
-\newcommand{\pendingScore}{\textcolor[gray]{0.44}{\scriptsize TBD}}
+\captionsetup{skip=5pt}
+\small
+\setlength{\tabcolsep}{1.6pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
 \toprule
-\multirow{2}{*}{Model} & \multicolumn{2}{c}{Event-F1 $\uparrow$} & \multicolumn{2}{c}{SER $\downarrow$}\\
+\multirow{2}{*}{Model} & \multicolumn{2}{c}{Event-F1 $\uparrow$} & \multicolumn{2}{c}{LMX SER $\downarrow$}\\
 \cmidrule(lr){2-3}\cmidrule(l){4-5}
  & 0-shot & 5-shot & 0-shot & 5-shot \\
 \midrule
-YOLO & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
-CNN & 56.44 & 59.62 & 71.58 & 71.80 \\
-Zeus & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
-SMT & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
-TrOMR & \pendingScore & \pendingScore & \pendingScore & \pendingScore \\
-\textbf{Divisi (Ours)} & \textbf{59.26} & \textbf{64.08} & 70.85 & 71.06 \\
+Zeus & 0.77 & 2.04 & 356.60 & 339.83 \\
+SMT & 0.49 & 1.72 & \multicolumn{2}{c}{--} \\
+TrOMR & 2.94 & 5.08 & \multicolumn{2}{c}{--} \\
+YOLO11n + Divisi & 38.07 & 40.83 & 80.14 & 80.58 \\
+Single-branch CNN & 56.00 & 59.16 & 71.59 & 71.82 \\
+\textbf{Divisi (Ours)} & \textbf{58.97} & \textbf{63.68} & \textbf{70.85} & \textbf{71.06} \\
 \bottomrule
 \end{tabular*}
-\caption{Full OLiMPiC test set (407 pages, 95,369 events), including the ten pages in Table~\ref{tab:targets}. External baselines await matched retraining.}
+\caption{Results on all 407 OLiMPiC test pages.}
 \label{tab:zeus}
 \end{table}

@@ -1,0 +1,3336 @@
+{
+ "DoReMi": [
+  {
+   "dataset": "DoReMi",
+   "work": "Bartok - Mikrokosmos 144",
+   "page": "w02_p001",
+   "image": "outputs/doremi_expanded/images/w02_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w02_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "9ad7fc11daf48bc84b13a640fb6ca3f90e59c62b5db9c23a62be8d8c75bf8380",
+   "reference_sha256": "580ddf2adf1696e7f9e2f1403f2b805ecb79a2220a5a3a45a8c99f7017fb9bfc",
+   "id": "DoReMi_test_000",
+   "pixels": "c3d09b6a5714d25c43eabcadbb89b65290aaa652ee6b51c254713087bda99dc6",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_000.npz",
+   "cache_sha256": "a7e41596b5f7d216b9cdebaad9bfe39acb87e215bfdab306ed55f6f7e0953279",
+   "cuts": [
+    [
+     342,
+     923
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Janacek - 1X1905 mvt 2",
+   "page": "w14_p001",
+   "image": "outputs/doremi_expanded/images/w14_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w14_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "e38362419802029e9892ac8e03c79b7035f7b36508c0504108b9b92be7bb7ac7",
+   "reference_sha256": "592b903ad6623783ff044cee3c531b9a5d732a427ba9d67424d841d7edef1c9e",
+   "id": "DoReMi_test_001",
+   "pixels": "2940f8fd329379e4c79601d59d75cba5155bc84fe397452e5a0a911d27e39721",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_001.npz",
+   "cache_sha256": "1c665a5da5fb78115a972714af8e737ee5b35d2b7677c80f004aa5cb72742022",
+   "cuts": [
+    [
+     340,
+     952
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Scriabin - Prelude Op 11 no 14",
+   "page": "w23_p001",
+   "image": "outputs/doremi_expanded/images/w23_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w23_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "f0f04d48c60d2630388f88c459324f49dcb819d47a015a69476d81c9a6cb341a",
+   "reference_sha256": "3dbacf3934ea9ded4c612c44831249b01709f67c096155c6f4e76590cd8ce60f",
+   "id": "DoReMi_test_002",
+   "pixels": "347deeec8bcc4cac3c361f537a5012910880a4d8231cd7a509a21d7e48230628",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_002.npz",
+   "cache_sha256": "4d6ca88460c9051c6b1e9ed637c92da7b386d913567d7adcd5d4133770fea937",
+   "cuts": [
+    [
+     341,
+     915
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Reger - Improvisationen 7",
+   "page": "w18_p001",
+   "image": "outputs/doremi_expanded/images/w18_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w18_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "2703fc99341d065704a74dbcb04f755dd1c36763d343321ba2024ad64d59372a",
+   "reference_sha256": "df4348a5b206d9c0a9a1d2652452d2474ea22cb97b17bd458c91251bb34da50f",
+   "id": "DoReMi_test_003",
+   "pixels": "85fd84f918acc3490a0de2a46fc6dc030244813ae2d94bc39e3fe4374cd7d441",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_003.npz",
+   "cache_sha256": "5fe88e89670de5f0d24fd9248f0110b5c85f4bc46b54a630bfa6b7346e59dcb6",
+   "cuts": [
+    [
+     339,
+     893
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Alkan - Posement",
+   "page": "w00_p001",
+   "image": "outputs/doremi_expanded/images/w00_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w00_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "32fdba139c6b759c081637d178088c38da4349c4aabf7fd242b65ac47ae5519b",
+   "reference_sha256": "5189d6000ce574d7eba6d900040d4332c7f6078e2ad292f9e152b9be72e02f50",
+   "id": "DoReMi_test_004",
+   "pixels": "564b09e5d9e3d432d028e5f673bec0b855f04520fc4759800bd7d60f19a0f4dc",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_004.npz",
+   "cache_sha256": "bb7efed2b05847a0f9a65fa54f35e59614000a8cf6a6fb8607fd82dd466d3157",
+   "cuts": [
+    [
+     355,
+     961
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Reger - Improvisationen 4",
+   "page": "w17_p001",
+   "image": "outputs/doremi_expanded/images/w17_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w17_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "8ccea95752d297916c25aff610e8b46482afbf05ad0f9be393e990562ad7a879",
+   "reference_sha256": "8276675a6f717d21ade5ee6244e02e8917dae1e5898dd86e3f08252e08310f8e",
+   "id": "DoReMi_test_005",
+   "pixels": "5d0a3bcfe115054ae14c1adcf6d3c96ea8bfbcf5527a318b812c084c279592aa",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_005.npz",
+   "cache_sha256": "376585b13f8a5e643296872a41bad48e9597e1bd430215f04c97bcffe2c0183b",
+   "cuts": [
+    [
+     339,
+     940
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Mendelssohn - Songs Without Words 17",
+   "page": "w15_p002",
+   "image": "outputs/doremi_expanded/images/w15_p002.png",
+   "reference": "outputs/doremi_expanded/refs/w15_p002.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "98e353d24f51b4d2ca195cd9a9dc7ad56c54d392a869184e87d0a41ad3631b14",
+   "reference_sha256": "76f8ee13d7e30463a8932ed082cb61ba1f85c31a8ed63bf77e43d30ec409eb9c",
+   "id": "DoReMi_test_006",
+   "pixels": "28036f5d51fb8e1846cb6cecf6e8388a6b468816ff7a799cac8dd1b234129556",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_006.npz",
+   "cache_sha256": "5dc97275bd96cb62d09addf7d98d217d1f028cd8610d51b852d40a572cd6f5ce",
+   "cuts": [
+    [
+     133,
+     674
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Reger - Improvisationen 3",
+   "page": "w16_p001",
+   "image": "outputs/doremi_expanded/images/w16_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w16_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "ee9539448c6268fa035cb979d6bc16b8f26364689e530b522d1a5c463d0d9b37",
+   "reference_sha256": "6b2c2d017de932164cd88a9cf5e1d204ac3c5b89cfebf411ca1caae198d1ce25",
+   "id": "DoReMi_test_007",
+   "pixels": "3c6608b39127da384dc073fbe3abf298f85b0b5737fcaafe6a578d39e3d8c969",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_007.npz",
+   "cache_sha256": "6a64bc4d94967c303eaeb9fe7382c193c51e0c563aaea5e493f246e1e900532b",
+   "cuts": [
+    [
+     343,
+     927
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Reger - Improvisationen 8",
+   "page": "w19_p001",
+   "image": "outputs/doremi_expanded/images/w19_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w19_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "915d9562e1427f7bd465fbebbf458a874932977995968957b2821860d9f54469",
+   "reference_sha256": "89200b831053a5b635457d0a1f93226966a551816b7a27f95c42245bf8470bf5",
+   "id": "DoReMi_test_008",
+   "pixels": "fbdab85e8d7b2ad48071ea2d15e84db2273798fef03dd526d3a8c20cdff82c0a",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_008.npz",
+   "cache_sha256": "834fbe39ebd50c1476ebb0a1ab6d593704ccd782035fe5fc669c072940b589a0",
+   "cuts": [
+    [
+     339,
+     921
+    ]
+   ]
+  },
+  {
+   "dataset": "DoReMi",
+   "work": "Webern - Variations Op 27 III",
+   "page": "w24_p001",
+   "image": "outputs/doremi_expanded/images/w24_p001.png",
+   "reference": "outputs/doremi_expanded/refs/w24_p001.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "8c506d242fc7fa8272f5268cb4811dd3ca6814e18567a054397f21ed7e67f533",
+   "reference_sha256": "07bcdd626c1a642b8947495e8ae8cb6a9c2cffeab29dc4f3a01c535682066402",
+   "id": "DoReMi_test_009",
+   "pixels": "3b876ead1e6db0fb3c287dabe5b0a328af343704cf5cc50da7d2d7b3759411cf",
+   "cache": "outputs/rigor_scale/staff_inputs/DoReMi_test_009.npz",
+   "cache_sha256": "686fbbdf9d9eb3c45fbc8a9a807ce8ec0e753b29755d9f7c50a1022a287ec87e",
+   "cuts": [
+    [
+     343,
+     888
+    ]
+   ]
+  }
+ ],
+ "Kozeluh": [
+  {
+   "dataset": "Kozeluh",
+   "work": "21op17no3",
+   "page": "Kozeluh_10_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_10_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_10.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "65be0f482732f8c363c51dfc2d6f39462bfa78a459b28bc731ebd694436aae86",
+   "reference_sha256": "2e5607c4b7d452d51c0ad4f060c766cc56d90ab9a76e94d3aac9704744dbea21",
+   "id": "Kozeluh_test_000",
+   "pixels": "71dd0d006d2937c00a1f126e5f2de730149e2b435dd805a6fa41ca952b3915c9",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_000.npz",
+   "cache_sha256": "568f5e3aceb8a6f3ec11ae198b22bbd013bbfdf7fb701fd791e2b7ccde9129fb",
+   "cuts": [
+    [
+     0,
+     240
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "17op15no2",
+   "page": "Kozeluh_07_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_07_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_07.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "9f31f7e31e262471ab3807e22535f6db8c9a20dd72123870657feb4f11b8a07d",
+   "reference_sha256": "c8229a8cf5550c4ef0534a68acf57df1ea18ddee0fb67d266f1c4570eafb817f",
+   "id": "Kozeluh_test_001",
+   "pixels": "2bf228817ddfb37f8811ccad37965dbce8bdbe9ab4c46e18944133d0a3d37a7f",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_001.npz",
+   "cache_sha256": "ccb34f00a9feabe77812c3b41fb79a273f7125ca9e9cb23bb0ac0a7e8ce61c98",
+   "cuts": [
+    [
+     0,
+     242
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "17op15no2",
+   "page": "Kozeluh_07_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_07_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_07.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "ece86efc2b15b9989bf51cef3b7fdb25c6023cc69da62e4e916e6989cd1ea685",
+   "reference_sha256": "c8229a8cf5550c4ef0534a68acf57df1ea18ddee0fb67d266f1c4570eafb817f",
+   "id": "Kozeluh_test_002",
+   "pixels": "e0abff9e82b74862f07263eee761788f09bc6c466df30c4bd51797fb3a26eaaa",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_002.npz",
+   "cache_sha256": "6949d4c47962888663deea77314d08ec52def245c48f88c6171113cb285bcf7e",
+   "cuts": [
+    [
+     0,
+     339
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "15op13no3",
+   "page": "Kozeluh_05_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_05_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_05.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "2cf631ba55bc7c6d0efe665b4e7fc8e6befad4058f3055371ab58403933a65c1",
+   "reference_sha256": "91612f53addc56b429ba19603875e72614c36c27e0847ed57a910e3f58c9dace",
+   "id": "Kozeluh_test_003",
+   "pixels": "fe6067b4cc612ca95ec959dc39dac760a52f04909b8b964743a2d3dfc8d64962",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_003.npz",
+   "cache_sha256": "17ab739c9a34ee46cf18252f1d872a61e9634308e720a3561440fe1b79662d63",
+   "cuts": [
+    [
+     0,
+     246
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "15op13no3",
+   "page": "Kozeluh_05_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_05_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_05.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "5846e38a1eee54ae705391a3148ed3fe8a942211ad5bdf161fef7289aba25c8d",
+   "reference_sha256": "91612f53addc56b429ba19603875e72614c36c27e0847ed57a910e3f58c9dace",
+   "id": "Kozeluh_test_004",
+   "pixels": "7de032358ddddcafb923da5953542d2436f2e19d9912eeabc6cfd67ecd720543",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_004.npz",
+   "cache_sha256": "c529de7d5ac54e58c48c7133e80aa2bd3b866b676389fb5e2e5c4f01441369e6",
+   "cuts": [
+    [
+     0,
+     341
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "09op08no1",
+   "page": "Kozeluh_01_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_01_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_01.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "484b40c590deff023144bd7342de7944dd9cc31abd53755fb2c5ed8e7cc05232",
+   "reference_sha256": "dad71b5d52e7f176e1dde1d7e315da7648930bcaba176e178c5452546993159a",
+   "id": "Kozeluh_test_005",
+   "pixels": "0d5e745df29cda21da6066e97d10eb33395dfa9ca2ebade32acf3cf1c4368941",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_005.npz",
+   "cache_sha256": "56a2f072f9bbdb14b48194874884caec285e51d27a6cacbcaa29f858926f3423",
+   "cuts": [
+    [
+     0,
+     228
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "11op10no1",
+   "page": "Kozeluh_03_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_03_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_03.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "29a6074edbc7d198691e6aafd1eb54e3548d724be1bf6d8817ab4bb98fe53a54",
+   "reference_sha256": "bf4e65cb019d0e892171529dddf12fb54c7c791fb2f154a97ce6e3d6eb65cbc0",
+   "id": "Kozeluh_test_006",
+   "pixels": "8c08d32f4256fc333959d56d8b099982fcc6dc57eedea794a9fa72798323e557",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_006.npz",
+   "cache_sha256": "0997149d25fb965b97613e04259498a77befb293ee7ec012908b1dd45b77baea",
+   "cuts": [
+    [
+     0,
+     220
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "19op17no1",
+   "page": "Kozeluh_08_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_08_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_08.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "34fc4d976d0a48b271b678474894af03004831b70a0d99ebdc6c6c4bfc32b831",
+   "reference_sha256": "1424d214cb6118f75ba6b8678e52e8670e681cff6afd2f485ea73a13b4f729cb",
+   "id": "Kozeluh_test_007",
+   "pixels": "12fa3504c0ce9755610e5bd7bf67706a952105e78604e67e2914a402a6e09075",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_007.npz",
+   "cache_sha256": "3f5726d4b8c31d7e7bb4d718aba5f62cc567cab508af75a142bb3de960f578e1",
+   "cuts": [
+    [
+     0,
+     242
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "21op17no3",
+   "page": "Kozeluh_10_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_10_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_10.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "e0d51d786f4bb81553f49ff2c1884549dd705d34a9f2e0e2a07bbbdb0892408e",
+   "reference_sha256": "2e5607c4b7d452d51c0ad4f060c766cc56d90ab9a76e94d3aac9704744dbea21",
+   "id": "Kozeluh_test_008",
+   "pixels": "889103c78ee074ddd498fa7dad9c6cbc346bfde5dd841d018f9c9f731724588f",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_008.npz",
+   "cache_sha256": "38061e60a5de4ec7e390c811162529d7561771757905f6718b754474069a5d03",
+   "cuts": [
+    [
+     0,
+     240
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "17op15no2",
+   "page": "Kozeluh_07_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_07_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_07.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "cafc81eee723c6e54736c414d22e32d6acaa74b784567c184f51198d8e733b91",
+   "reference_sha256": "c8229a8cf5550c4ef0534a68acf57df1ea18ddee0fb67d266f1c4570eafb817f",
+   "id": "Kozeluh_test_009",
+   "pixels": "def02cdce4401e8a3544b5c32891e7ef762c3bc2835f268a59311937e4870d6d",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_009.npz",
+   "cache_sha256": "7353eee57e7daa2406aea2708bd6f85d25f8e66560df43195755c424e1b63c10",
+   "cuts": [
+    [
+     0,
+     245
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "20op17no2",
+   "page": "Kozeluh_09_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_09_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_09.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "5e0e168f49204bb11961f0b42decca1362e960367c48cdc7b13845b5ebed9013",
+   "reference_sha256": "85ecd33a0fe5a4493917bc123e3be2d06f5d3724c8ef6171313050cc739dde5f",
+   "id": "Kozeluh_test_010",
+   "pixels": "fd6e865406e3dd53485cc27dada2198cbb160dbaf6a5a967cf83b6271cbd1e81",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_010.npz",
+   "cache_sha256": "16df42df5659bb154acebc8a25cd8bf4964562ecea70a5e79d3a025e01c09245",
+   "cuts": [
+    [
+     0,
+     238
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "09op08no1",
+   "page": "Kozeluh_01_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_01_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_01.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "cb2618de642d57a2d872a3da427627491f80ce3e4a5918fcb01bf91a6a505120",
+   "reference_sha256": "dad71b5d52e7f176e1dde1d7e315da7648930bcaba176e178c5452546993159a",
+   "id": "Kozeluh_test_011",
+   "pixels": "ca2806a768a202d3752b7441b8aaac5fb8d6d51422650466f726a6ab5dbc8251",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_011.npz",
+   "cache_sha256": "44ba82ac936be28cd448a563870f44f9e3cad82f3b198ae4e885ce8cc23adfd7",
+   "cuts": [
+    [
+     0,
+     228
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "20op17no2",
+   "page": "Kozeluh_09_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_09_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_09.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "48120133505047322b45ed9e59ce6d19d871591655f2d6674ba870d1abb6307a",
+   "reference_sha256": "85ecd33a0fe5a4493917bc123e3be2d06f5d3724c8ef6171313050cc739dde5f",
+   "id": "Kozeluh_test_012",
+   "pixels": "a6c9046e7ac2d523874ec10b36ea99dc3c37939eb0ace013618dacefeedfe06b",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_012.npz",
+   "cache_sha256": "03f0ac7ce075deca0fdc6a4a346b8134e3a966b69104295e1a5ae3b89a2d39aa",
+   "cuts": [
+    [
+     0,
+     454
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "17op15no2",
+   "page": "Kozeluh_07_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_07_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_07.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "06f3cff43e3363b9743650cf6ac94b3a26b292bd426b5a4343882e6555241334",
+   "reference_sha256": "c8229a8cf5550c4ef0534a68acf57df1ea18ddee0fb67d266f1c4570eafb817f",
+   "id": "Kozeluh_test_013",
+   "pixels": "a6f83339edc6f1a8ebb3a181fda84dffa402cd2a67c2ba10f1fd43a797f78881",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_013.npz",
+   "cache_sha256": "caf516b49c5147158dd405a4c3c37d43b71aff424b8f19df3602e01e7143079a",
+   "cuts": [
+    [
+     0,
+     243
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "11op10no1",
+   "page": "Kozeluh_03_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_03_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_03.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "1954c184e587c002f84c7236d546b55b3f4465848831be0bdcfc3ed19146dfa4",
+   "reference_sha256": "bf4e65cb019d0e892171529dddf12fb54c7c791fb2f154a97ce6e3d6eb65cbc0",
+   "id": "Kozeluh_test_014",
+   "pixels": "a48b7a9c051b3d8dbc95b0a91578e078125bbcb43f273c020b954b2a45f37856",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_014.npz",
+   "cache_sha256": "4fb064dd709c9cd772e488fb94cd7efca3eceb55e6f1828d485e9d17b1f45921",
+   "cuts": [
+    [
+     0,
+     221
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "19op17no1",
+   "page": "Kozeluh_08_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_08_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_08.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "bf91606e333487aa1ebb200537f6d5e3611ea54337411e67b4bad28304c9c0a6",
+   "reference_sha256": "1424d214cb6118f75ba6b8678e52e8670e681cff6afd2f485ea73a13b4f729cb",
+   "id": "Kozeluh_test_015",
+   "pixels": "8d6698ece6a9ce9afdf4053cca89205c2f3c9b715ee3c386872d713080f94fa9",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_015.npz",
+   "cache_sha256": "82ed8a7db353bbf1d7e238b09ee57dd766b19fb1dfb780da3fe50f4d712e213e",
+   "cuts": [
+    [
+     0,
+     237
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "10op08no2",
+   "page": "Kozeluh_02_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_02_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_02.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "50992d5c2f77b01b7011775456829ca69299ad9779326ecb421307b5c129a853",
+   "reference_sha256": "c66136f34ed6f69b1e6f7122e06c1d3453940f3e7660f8d33e9c222c23fe5035",
+   "id": "Kozeluh_test_016",
+   "pixels": "93e74f3fab994f3af965c6b83056c24021e0ba9e16f9f1b9da644bb30e96dcd3",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_016.npz",
+   "cache_sha256": "48cb3f470c6ca338d5642f75caa7586444bf074612a34630bff51cf1d1ccac67",
+   "cuts": [
+    [
+     0,
+     400
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "15op13no3",
+   "page": "Kozeluh_05_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_05_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_05.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "9ab4cd0025ca87e822888c1ef1c183faf14c732f855608939f2cb68d0eb97f8e",
+   "reference_sha256": "91612f53addc56b429ba19603875e72614c36c27e0847ed57a910e3f58c9dace",
+   "id": "Kozeluh_test_017",
+   "pixels": "c2407b652128e8272a49157207cb3602a75cbd5f3c7e755a24a93946cbd521ff",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_017.npz",
+   "cache_sha256": "5251fb0c4e9c7f23b11d0ac28cc6092c4a2abbf9e909a346417e598b989fbeb2",
+   "cuts": [
+    [
+     0,
+     246
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "09op08no1",
+   "page": "Kozeluh_01_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_01_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_01.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "df55671fad8d2c72b3c4ee71d7ed25558266ff0449f74b2e4e659d60103c3eb1",
+   "reference_sha256": "dad71b5d52e7f176e1dde1d7e315da7648930bcaba176e178c5452546993159a",
+   "id": "Kozeluh_test_018",
+   "pixels": "2adfe6395ee1972521d35302b9a991ed5d7484bfc3e4cf1c9c71038a5826c6b9",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_018.npz",
+   "cache_sha256": "bd8da8a66ce316a721132be136791e0764e8b05b98a35b755266c75d7dbe1576",
+   "cuts": [
+    [
+     0,
+     228
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "15op13no3",
+   "page": "Kozeluh_05_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_05_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_05.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "0c75b605ddc6671805de4541e22ca7a61839b4f572b23ac5ee5ba6d74eed32b6",
+   "reference_sha256": "91612f53addc56b429ba19603875e72614c36c27e0847ed57a910e3f58c9dace",
+   "id": "Kozeluh_test_019",
+   "pixels": "d44b8dbae7f25dc0d690187203ef95d681ec1b61f1dc59a85360903258dbd8cc",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_019.npz",
+   "cache_sha256": "9bec935d9f5ce38024ecbd40fafdedfd6d8a73cc2e7ff2fc0aeb3f5a5c2d815c",
+   "cuts": [
+    [
+     0,
+     246
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "14op13no2",
+   "page": "Kozeluh_04_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_04_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_04.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "9b7e3c155d14fd1503fa1da92abef69577e9730e2c378bab88904c361e2d2618",
+   "reference_sha256": "310338322eb47fba4c11277c95f7c3ab0d941e177656d0006af3d5d224b32140",
+   "id": "Kozeluh_test_020",
+   "pixels": "a820c9b78e35d8377a31dd793a7fb5b390c75a1d267e354b38b6e98d3a006088",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_020.npz",
+   "cache_sha256": "48bfa7633c512deea7ed70e64e18f248a060cccf6eb55dac04b60e3078070e55",
+   "cuts": [
+    [
+     0,
+     236
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "10op08no2",
+   "page": "Kozeluh_02_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_02_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_02.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "b42ef2c99f1b5f0395d46725790f4b7662a0a7cbb33908cd81b56f8d0a342c42",
+   "reference_sha256": "c66136f34ed6f69b1e6f7122e06c1d3453940f3e7660f8d33e9c222c23fe5035",
+   "id": "Kozeluh_test_021",
+   "pixels": "b55f857540bb6768763f0ccfb91182ec7dd88b5f426ae2cea47c1fc3caf9c8e7",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_021.npz",
+   "cache_sha256": "dd1b4d68744fbfaef238325090bf79e06fcb73948965cf1621fb14feb0dca360",
+   "cuts": [
+    [
+     0,
+     250
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "16op15no1",
+   "page": "Kozeluh_06_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_06_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_06.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "089d7d8ec91788f5ca4917174c1b32f28033009b26dc88a4922bc13d325ab697",
+   "reference_sha256": "9ded4dc94f6ba01f4c36bee46478c8907d6c71678a0465caa3756e053760c097",
+   "id": "Kozeluh_test_022",
+   "pixels": "4fac4b9674600d2016adb617f4d460f1611ef9b46d1687641894a59e36a66735",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_022.npz",
+   "cache_sha256": "7b14334e831a810c1d99efcbc33adaa7a20a46e0706b3aab2411eee10d50615b",
+   "cuts": [
+    [
+     0,
+     244
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "16op15no1",
+   "page": "Kozeluh_06_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_06_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_06.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "037f69fa90384dd99ad880370978e12ef287b04a6e331ec02e0c492202eaeaa4",
+   "reference_sha256": "9ded4dc94f6ba01f4c36bee46478c8907d6c71678a0465caa3756e053760c097",
+   "id": "Kozeluh_test_023",
+   "pixels": "dcf89f798d1629be629e7bd3ae8f846192a02fd10934d1387759f042d9c589e7",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_023.npz",
+   "cache_sha256": "162103ff38d87d755f64cbbc64f5dd482015248c4643affa1334dbb6a70cedc5",
+   "cuts": [
+    [
+     0,
+     231
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "14op13no2",
+   "page": "Kozeluh_04_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_04_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_04.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "2261ee83105d3ad7ca01fbf6ffaa458675d44666ed34236da4e3644a5aeac045",
+   "reference_sha256": "310338322eb47fba4c11277c95f7c3ab0d941e177656d0006af3d5d224b32140",
+   "id": "Kozeluh_test_024",
+   "pixels": "f71fcd0a5145411fe724baf5f5d4f37dbf42935ed87079b68d9938d01598b9eb",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_024.npz",
+   "cache_sha256": "785cfdabff57f5e1ca920be52b8cf1485fcca5844a647caecd93ccdb6dcaed94",
+   "cuts": [
+    [
+     0,
+     466
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "10op08no2",
+   "page": "Kozeluh_02_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_02_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_02.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "1afb09e4d930ee7ad470fd1d25d3837334beedd593a2ca485ffcd5decec6be34",
+   "reference_sha256": "c66136f34ed6f69b1e6f7122e06c1d3453940f3e7660f8d33e9c222c23fe5035",
+   "id": "Kozeluh_test_025",
+   "pixels": "d5ce728240638d3b053e45cbd1c0637c07b8d7fdc28e00533913fc4068295ba5",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_025.npz",
+   "cache_sha256": "3c48663747abea5a372768dfd473f995b9e112d0937cd10f4742ac734fffe9f5",
+   "cuts": [
+    [
+     0,
+     252
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "11op10no1",
+   "page": "Kozeluh_03_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_03_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_03.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "10978ee5423e78ba7ed1df44353d701c90b5893da83785bb9019cce1549dafa5",
+   "reference_sha256": "bf4e65cb019d0e892171529dddf12fb54c7c791fb2f154a97ce6e3d6eb65cbc0",
+   "id": "Kozeluh_test_026",
+   "pixels": "7d4f3994d3e5cb9e9c0995f5a41bf0a91096ee96172d12e3905c44658c000340",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_026.npz",
+   "cache_sha256": "1c8c2e63532545bd3ae1fd2b48eaec9d226814141d9bb7cf2edf90d19252f975",
+   "cuts": [
+    [
+     0,
+     221
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "14op13no2",
+   "page": "Kozeluh_04_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_04_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_04.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "efe01b77bc110367c117526a58c2acd0d11c7606376cf323f250b1733676ab33",
+   "reference_sha256": "310338322eb47fba4c11277c95f7c3ab0d941e177656d0006af3d5d224b32140",
+   "id": "Kozeluh_test_027",
+   "pixels": "949265fa423778609769ec65765d48066b7e1a69ca31a0070c7fc25f4d7d4ca5",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_027.npz",
+   "cache_sha256": "b36e8db8eeebca5ec66fe8f198303fff9553868a4cb038c07ef32742fbf73632",
+   "cuts": [
+    [
+     0,
+     236
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "14op13no2",
+   "page": "Kozeluh_04_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_04_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_04.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "75ce9b8859ab6076cabb7626cda2c9135f709315cbec31ea7e46f9dbcc4bfe14",
+   "reference_sha256": "310338322eb47fba4c11277c95f7c3ab0d941e177656d0006af3d5d224b32140",
+   "id": "Kozeluh_test_028",
+   "pixels": "f04de1f638222ffa08667dfb5cf5265b62a02725f09f99283ce273f95df29454",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_028.npz",
+   "cache_sha256": "1f77e310c2fedb723be944da8f0ca4fbc2ef1a54e6c88a81e44df5cd2bb3a810",
+   "cuts": [
+    [
+     0,
+     345
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "09op08no1",
+   "page": "Kozeluh_01_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_01_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_01.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "bd736e13b735c810e18b6613943b6e166830bf997507c5dc62675a01b7f98c45",
+   "reference_sha256": "dad71b5d52e7f176e1dde1d7e315da7648930bcaba176e178c5452546993159a",
+   "id": "Kozeluh_test_029",
+   "pixels": "6a31ffc46722a2ff63fc469a8104fde4a0c640abe4d805550ecf509939524aaf",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_029.npz",
+   "cache_sha256": "62d69581692fb911b22d349ec2c82833c7c0677fbe7401b90d77499895d9841f",
+   "cuts": [
+    [
+     0,
+     504
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "19op17no1",
+   "page": "Kozeluh_08_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_08_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_08.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "4675d961d085eb5935b6845bf4307c02217a53613655e5994663520594a50e3e",
+   "reference_sha256": "1424d214cb6118f75ba6b8678e52e8670e681cff6afd2f485ea73a13b4f729cb",
+   "id": "Kozeluh_test_030",
+   "pixels": "d7fb931f5043c3e8338705add3b2458d493851226e40328bca064a85d0caef97",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_030.npz",
+   "cache_sha256": "e39b303e38ce4b66891b5a74707954317e754797ff5523a896351056d930b355",
+   "cuts": [
+    [
+     0,
+     337
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "16op15no1",
+   "page": "Kozeluh_06_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_06_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_06.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "dc26b70727fd4d52066b510546ed938ebe36c1699ea1d78f09d06cdfad977f6e",
+   "reference_sha256": "9ded4dc94f6ba01f4c36bee46478c8907d6c71678a0465caa3756e053760c097",
+   "id": "Kozeluh_test_031",
+   "pixels": "e37820d086fdff3e878babd78962e979671f858f70d4916b17fdc749f06913e6",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_031.npz",
+   "cache_sha256": "54aabdff5479b811e4971e69157df3f4022ce410bba1e0a9c6ff3a3c58a14708",
+   "cuts": [
+    [
+     0,
+     477
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "20op17no2",
+   "page": "Kozeluh_09_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_09_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_09.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "054d9c1915e7a8aafc86764148cfca515be6a5d842a3010b206a925f32b34022",
+   "reference_sha256": "85ecd33a0fe5a4493917bc123e3be2d06f5d3724c8ef6171313050cc739dde5f",
+   "id": "Kozeluh_test_032",
+   "pixels": "24cd20b524fcc03d9bc12e70cd5afea50c581646516cc7fee43414982392193b",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_032.npz",
+   "cache_sha256": "47e091d462d909bf9fc48961af3d619d0f736cb30ebf4b79f99b99e5c35aa871",
+   "cuts": [
+    [
+     0,
+     239
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "20op17no2",
+   "page": "Kozeluh_09_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_09_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_09.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "7361ef82241058b5117a87866f2df9a00e696065be9c78005234f9f9a3b80ea8",
+   "reference_sha256": "85ecd33a0fe5a4493917bc123e3be2d06f5d3724c8ef6171313050cc739dde5f",
+   "id": "Kozeluh_test_033",
+   "pixels": "73ee3008bfd0ed30405c7b5c2ce69b4e59609c7c052da01c4045cb02925bf3fb",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_033.npz",
+   "cache_sha256": "39154202ddb2c60860389476b76f87d0a8aaa7cabf6c4a161a36ed83ff03a3c2",
+   "cuts": [
+    [
+     0,
+     347
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "15op13no3",
+   "page": "Kozeluh_05_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_05_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_05.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "5cc82b23aacb7da27c1e332106601ec38ccfb02133010230c3e120b5b95e2588",
+   "reference_sha256": "91612f53addc56b429ba19603875e72614c36c27e0847ed57a910e3f58c9dace",
+   "id": "Kozeluh_test_034",
+   "pixels": "932ce1cee1242af12df466017136790d2b67a46da653d20f07f63c573fac2bad",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_034.npz",
+   "cache_sha256": "faee0fc68c9096f650e1d48a3ed89834dcc9ca367c2ba1004eefbd4848cca184",
+   "cuts": [
+    [
+     0,
+     246
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "17op15no2",
+   "page": "Kozeluh_07_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_07_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_07.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "41d7d60d1e774d637fb720a0095d4d10b6345820847be39c6e94ecaa31b7ec4e",
+   "reference_sha256": "c8229a8cf5550c4ef0534a68acf57df1ea18ddee0fb67d266f1c4570eafb817f",
+   "id": "Kozeluh_test_035",
+   "pixels": "b145f56e726d10409e801d7d92efb38c0573397173752e2401e6515916938718",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_035.npz",
+   "cache_sha256": "e3d6b70d5b8d8dacfda751be63bd9367b415fab4ccada0c8377dcaf7ce6281d1",
+   "cuts": [
+    [
+     0,
+     242
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "19op17no1",
+   "page": "Kozeluh_08_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_08_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_08.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "71876c38c93f9d204b2110de35a372169aff00fd6e41c4054192e907a499a186",
+   "reference_sha256": "1424d214cb6118f75ba6b8678e52e8670e681cff6afd2f485ea73a13b4f729cb",
+   "id": "Kozeluh_test_036",
+   "pixels": "2aa2b44767d86568df5a3e6b679057df612a5336093596b4515b5283d557af28",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_036.npz",
+   "cache_sha256": "b7460d7fbe0da5c6987136e12a9aa89dc5b8ae99237704cefb1ba6b942f4dca1",
+   "cuts": [
+    [
+     0,
+     237
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "21op17no3",
+   "page": "Kozeluh_10_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_10_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_10.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "8d2b397e7026e81fd86fbc1c1c29ec0d2ce1635cfbf720afc715565e19d7b4fc",
+   "reference_sha256": "2e5607c4b7d452d51c0ad4f060c766cc56d90ab9a76e94d3aac9704744dbea21",
+   "id": "Kozeluh_test_037",
+   "pixels": "147bfbf0895fa91c68825b596503ed593bb2809a366fa611512bf436696a1b15",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_037.npz",
+   "cache_sha256": "5bdcf7a9a0c087541661a2d129d9c97129503bca3b429cdcda6aabff5dada21a",
+   "cuts": [
+    [
+     0,
+     240
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "21op17no3",
+   "page": "Kozeluh_10_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_10_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_10.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "0295aede27e44ecb558652af0ed13ff3c72eef6cbea8b292ce8c959c47d9e6a9",
+   "reference_sha256": "2e5607c4b7d452d51c0ad4f060c766cc56d90ab9a76e94d3aac9704744dbea21",
+   "id": "Kozeluh_test_038",
+   "pixels": "7f153c438b94a56b7cee23f87ebcafb4f5d7d24bd5a59bb9df346205b093fd9f",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_038.npz",
+   "cache_sha256": "ac142cc377a512cb486db4b8223d334b9ed057372f9baa49f3db0419caaf784d",
+   "cuts": [
+    [
+     0,
+     456
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "10op08no2",
+   "page": "Kozeluh_02_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_02_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_02.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "3c4124488f263eea195ac4fe2c0f6c6f7a2f2557871394db9778132a347e5f0a",
+   "reference_sha256": "c66136f34ed6f69b1e6f7122e06c1d3453940f3e7660f8d33e9c222c23fe5035",
+   "id": "Kozeluh_test_039",
+   "pixels": "21071d2470c08692b26dc25ca3a9c44f621f99a9e8e3f49e82d3fe657ca5e066",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_039.npz",
+   "cache_sha256": "2255046e7efe78d9a59a779a9679afcf9ce10f15dbe9e1d33ca71cb852a92a79",
+   "cuts": [
+    [
+     0,
+     351
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "21op17no3",
+   "page": "Kozeluh_10_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_10_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_10.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "d7ae820e6c0d22ad19e61737981fbf5cd4c0c70b325d51d16c983997a33501a7",
+   "reference_sha256": "2e5607c4b7d452d51c0ad4f060c766cc56d90ab9a76e94d3aac9704744dbea21",
+   "id": "Kozeluh_test_040",
+   "pixels": "8bb35b70e466e2cbcabb4977277a9d7d45497b6f197089205cbb9f7b2704aac5",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_040.npz",
+   "cache_sha256": "75b0ee7734004c31e2895f81a85e2115e2f2929ef81616821501ab371d9014e7",
+   "cuts": [
+    [
+     0,
+     240
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "20op17no2",
+   "page": "Kozeluh_09_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_09_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_09.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "a5dee64659ea0f6c503a822e22c709b081b8f0233f0590938f94fad1cedb0daf",
+   "reference_sha256": "85ecd33a0fe5a4493917bc123e3be2d06f5d3724c8ef6171313050cc739dde5f",
+   "id": "Kozeluh_test_041",
+   "pixels": "6e53e860857d58cc6e2046359062d3054b7846ea0642425108d8cdceb895eb99",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_041.npz",
+   "cache_sha256": "0837931a18aa528e218df16f4c8ec40fa6f42170b1f4317434b0fb5de0672abd",
+   "cuts": [
+    [
+     0,
+     239
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "09op08no1",
+   "page": "Kozeluh_01_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_01_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_01.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "f17eeb26551edc069c658d449c7897e9c8ad7c1430d76f7deb2cfbd1b1baad0e",
+   "reference_sha256": "dad71b5d52e7f176e1dde1d7e315da7648930bcaba176e178c5452546993159a",
+   "id": "Kozeluh_test_042",
+   "pixels": "3d80789ebcef58be82db7fd843fe8869b9725ec135c7b2b1e26aecb0d27cc868",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_042.npz",
+   "cache_sha256": "13c99ef6154167350b0c1f50fd83fccbc68c488822c29d1c4a0c54aaa4b8d2ff",
+   "cuts": [
+    [
+     0,
+     227
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "10op08no2",
+   "page": "Kozeluh_02_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_02_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_02.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "6d14065a00f1937090df18be277066382409589b9f810de3d675090d31e94746",
+   "reference_sha256": "c66136f34ed6f69b1e6f7122e06c1d3453940f3e7660f8d33e9c222c23fe5035",
+   "id": "Kozeluh_test_043",
+   "pixels": "227d716354c4efa647b910aa57287246eedb0988d3fec287104fd7e00f873467",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_043.npz",
+   "cache_sha256": "bf1183bf71c0b2455f6b5a2293f21a233452ec5c97e1c7f17adfd0be1b327b04",
+   "cuts": [
+    [
+     0,
+     250
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "16op15no1",
+   "page": "Kozeluh_06_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_06_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_06.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "d9550aa15f99ab3a7be97d42937789c9c38285138b7be8b3f18cffa0c88f592d",
+   "reference_sha256": "9ded4dc94f6ba01f4c36bee46478c8907d6c71678a0465caa3756e053760c097",
+   "id": "Kozeluh_test_044",
+   "pixels": "789e86fef034483d5053ddae332e5a9fcb38d1207fbe523985851054cf983e30",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_044.npz",
+   "cache_sha256": "8cce7c4883ae10358f662c29fdcbb2c6b4bbfe199e05cdb832d54e8cbb3610f0",
+   "cuts": [
+    [
+     0,
+     231
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "11op10no1",
+   "page": "Kozeluh_03_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_03_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_03.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "681c64c2d2bc06307be1877b8a3ad789532c9ad19ea7785afac9b652714d5db8",
+   "reference_sha256": "bf4e65cb019d0e892171529dddf12fb54c7c791fb2f154a97ce6e3d6eb65cbc0",
+   "id": "Kozeluh_test_045",
+   "pixels": "7092b798bf6a14922766bfd0497ee5d15c01ea8755f6b6260ed7251150c1ce93",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_045.npz",
+   "cache_sha256": "b64ba7df66772a4da4976e2e17537db6c9fe558f4cc2a44e71d8f5721b28d35b",
+   "cuts": [
+    [
+     0,
+     220
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "14op13no2",
+   "page": "Kozeluh_04_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_04_p1_s2.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_04.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "25e72c824312251a00171d15c6da32ee0d2e5dde5ed94415f0702462871a67ab",
+   "reference_sha256": "310338322eb47fba4c11277c95f7c3ab0d941e177656d0006af3d5d224b32140",
+   "id": "Kozeluh_test_046",
+   "pixels": "a7fad5d28f4eac3c68bcb85bdc59e8d909b28d206bceb642617e92238fa3c64f",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_046.npz",
+   "cache_sha256": "69cc7c537b14ea4bad8674516c8ef47a646c2249213f01fc2782d264b7166991",
+   "cuts": [
+    [
+     0,
+     236
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "19op17no1",
+   "page": "Kozeluh_08_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_08_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_08.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "f4f5557450cefcb120eee75bf0248dbd1623826888ce70fcbc78114c190897ec",
+   "reference_sha256": "1424d214cb6118f75ba6b8678e52e8670e681cff6afd2f485ea73a13b4f729cb",
+   "id": "Kozeluh_test_047",
+   "pixels": "89f781cda64bb658ec80b9d4ac90ade588b05ada744f601caf3d6444420230b0",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_047.npz",
+   "cache_sha256": "229a596f8783bab0b9517d07bd7ed48c8e84d1c81a5893312b7f176b831767b2",
+   "cuts": [
+    [
+     0,
+     465
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "11op10no1",
+   "page": "Kozeluh_03_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_03_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_03.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "bc49e6cb5bfa55fb41d9fd48e0b47b2727078b2ae96b3aa05c7350f09c397e81",
+   "reference_sha256": "bf4e65cb019d0e892171529dddf12fb54c7c791fb2f154a97ce6e3d6eb65cbc0",
+   "id": "Kozeluh_test_048",
+   "pixels": "90421661a79dd861ab38abb1b9c5645f049186bb2dc2f7181d5c389e2abd7fd2",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_048.npz",
+   "cache_sha256": "17ae2889184ffe20cebe6c31dafec6fe4eb4c696e0fcc75ad2f56151c5606a99",
+   "cuts": [
+    [
+     0,
+     544
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "15op13no3",
+   "page": "Kozeluh_05_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_05_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_05.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "823f47f6b3ce13786093efc1108e282eb64d005b28082771a865ff7e06cbf417",
+   "reference_sha256": "91612f53addc56b429ba19603875e72614c36c27e0847ed57a910e3f58c9dace",
+   "id": "Kozeluh_test_049",
+   "pixels": "75f540f501300db4f51d145a62f60ac076d54d14ed6b7437732a30c2201aecff",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_049.npz",
+   "cache_sha256": "4caf6b54515716bd38c2b59264080e78ef02bd01032fb86562822859565aca1f",
+   "cuts": [
+    [
+     0,
+     430
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "19op17no1",
+   "page": "Kozeluh_08_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_08_p1_s3.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_08.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "5258ce78a24c0f8995d0e4e958e1b7d90f79fa2a863153e6c28e6373d1fa22fa",
+   "reference_sha256": "1424d214cb6118f75ba6b8678e52e8670e681cff6afd2f485ea73a13b4f729cb",
+   "id": "Kozeluh_test_050",
+   "pixels": "66210cbe7945de7bfdbe3da1df42b2f55467962cc9fb3b56ff340b80a3cb1baf",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_050.npz",
+   "cache_sha256": "62918682cea6b517d6480bf8a7d52092b596c8117391603b4764b7e999b1c080",
+   "cuts": [
+    [
+     0,
+     237
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "21op17no3",
+   "page": "Kozeluh_10_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_10_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_10.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "c079558235b92e9d2997490e26c153477b79412dd1857909d924bcb95c519383",
+   "reference_sha256": "2e5607c4b7d452d51c0ad4f060c766cc56d90ab9a76e94d3aac9704744dbea21",
+   "id": "Kozeluh_test_051",
+   "pixels": "b8e782b04b9cccba739420611223bef03a137f07f7198bc3a38ca90ef4b7002d",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_051.npz",
+   "cache_sha256": "5310bb5bd19f943285c34544ac231ad44801ecd476c7d1d527668a56cc427e5a",
+   "cuts": [
+    [
+     0,
+     339
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "14op13no2",
+   "page": "Kozeluh_04_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_04_p1_s4.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_04.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "14c1fdda8546b5fbb36e381f3ec4bf224e18dd01d9d80d07fce15f7eb5ca9104",
+   "reference_sha256": "310338322eb47fba4c11277c95f7c3ab0d941e177656d0006af3d5d224b32140",
+   "id": "Kozeluh_test_052",
+   "pixels": "88e6df047a9c86a8509e405cff2910e719b61db7b2372d90260f6fc99c028151",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_052.npz",
+   "cache_sha256": "708524ff68e3e2723a00ff0045fc8f6f1c5278bdaa5c024ca75292d2a22068a0",
+   "cuts": [
+    [
+     0,
+     236
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "10op08no2",
+   "page": "Kozeluh_02_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_02_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_02.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "83e2a34d3c8520801a7ae54b597eb15b2235a908e26627be1e01817f55a5b333",
+   "reference_sha256": "c66136f34ed6f69b1e6f7122e06c1d3453940f3e7660f8d33e9c222c23fe5035",
+   "id": "Kozeluh_test_053",
+   "pixels": "bd46a760a41e23747563779961845bf6adb5d65b55f577b06267999a5790700c",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_053.npz",
+   "cache_sha256": "033a82e487a90324006660ab60c86616f85e73567a5e5bf172f66f58f95b6de8",
+   "cuts": [
+    [
+     0,
+     252
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "11op10no1",
+   "page": "Kozeluh_03_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_03_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_03.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "413ac971f50f55e006d89647e0844c021ec4d3dfdf443c84705b302fa6bbaa68",
+   "reference_sha256": "bf4e65cb019d0e892171529dddf12fb54c7c791fb2f154a97ce6e3d6eb65cbc0",
+   "id": "Kozeluh_test_054",
+   "pixels": "9a90c5a58ead7f9e55faeae3781f862331fef431fdbf639ccf1bc915eba653e2",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_054.npz",
+   "cache_sha256": "876cf54f44d2c4226d2deb8db23513feb5a6c63428d9ac1c9df209ef5249db3e",
+   "cuts": [
+    [
+     0,
+     329
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "17op15no2",
+   "page": "Kozeluh_07_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_07_p1_s0.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_07.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "da859791a1f16a3ce761a38401096df2b5438b10945cd103fc3024f635509179",
+   "reference_sha256": "c8229a8cf5550c4ef0534a68acf57df1ea18ddee0fb67d266f1c4570eafb817f",
+   "id": "Kozeluh_test_055",
+   "pixels": "cf24ed18939c97b131875013050d4b051b09e83cdb2e1c3e1ef728902fd409a1",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_055.npz",
+   "cache_sha256": "f69543aaf4e199a6c995f223bf87b699e15c25cf015701e0ad93f5d69da8e337",
+   "cuts": [
+    [
+     0,
+     444
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "16op15no1",
+   "page": "Kozeluh_06_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_06_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_06.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "db0194a47869e9dbbff74a6986c360d0a7bff1c6b13070e66681521376699c49",
+   "reference_sha256": "9ded4dc94f6ba01f4c36bee46478c8907d6c71678a0465caa3756e053760c097",
+   "id": "Kozeluh_test_056",
+   "pixels": "ff10fbc44ed191cd0d8bbd79959da3d7396c5dd94dcd5c9d4caa95f8fdb22355",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_056.npz",
+   "cache_sha256": "a1c82a80cb15dae8bf46406d3c95123ec6d24a98554891b2799553798f197aa5",
+   "cuts": [
+    [
+     0,
+     334
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "09op08no1",
+   "page": "Kozeluh_01_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_01_p1_s5.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_01.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "85d8780500bbdc8411b76d6a9a82d4ee5c2748809b8ffc4e6aebf4f91408e8ee",
+   "reference_sha256": "dad71b5d52e7f176e1dde1d7e315da7648930bcaba176e178c5452546993159a",
+   "id": "Kozeluh_test_057",
+   "pixels": "4662b4e17b632de5321808349daa143d78cd7d34d31d245e465d0134e3669962",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_057.npz",
+   "cache_sha256": "a9351f13ec36283b8f04d1e235cc48ab96afae88baf5cc53993c98f829648651",
+   "cuts": [
+    [
+     0,
+     340
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "16op15no1",
+   "page": "Kozeluh_06_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_06_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_06.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "85cc23921fb7858a8e83bf912427791ac9d9b88d77c5003a29e7587c098b61cc",
+   "reference_sha256": "9ded4dc94f6ba01f4c36bee46478c8907d6c71678a0465caa3756e053760c097",
+   "id": "Kozeluh_test_058",
+   "pixels": "72a21049f10234f11aa610e195b3c5c5a5a344f28c0950cba75b02771e7f6ed1",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_058.npz",
+   "cache_sha256": "8067e6e129b1e2f0b91f4194e86238486ae57b0275901f434a732ce438cf6e79",
+   "cuts": [
+    [
+     0,
+     238
+    ]
+   ]
+  },
+  {
+   "dataset": "Kozeluh",
+   "work": "20op17no2",
+   "page": "Kozeluh_09_p1",
+   "image": "outputs\\five_domain_transfer\\kozeluh\\Kozeluh_09_p1_s1.png",
+   "reference": "data\\external\\zero_shot_new_pages\\Kozeluh_09.page1.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "d1e0b30376d341d33c84ae935cf87797fb61f823cef0e75e09eeb2bde578c321",
+   "reference_sha256": "85ecd33a0fe5a4493917bc123e3be2d06f5d3724c8ef6171313050cc739dde5f",
+   "id": "Kozeluh_test_059",
+   "pixels": "5cb30f30c844f90e0f4f2fe1851486f888c0374c4010c5059d3edc08a4c2f337",
+   "cache": "outputs/rigor_scale/staff_inputs/Kozeluh_test_059.npz",
+   "cache_sha256": "63d896f80aeadc0b0301016e13be7e9d1cb3ed20c939ad775b7f8515fa1d5576",
+   "cuts": [
+    [
+     0,
+     238
+    ]
+   ]
+  }
+ ],
+ "Debussy": [
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b52000863t",
+   "page": "12148_btv1b52000863t_f25",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b52000863t_f25_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b52000863t_f25_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "06aef9f908cca42c80bca57d66d2c0ad3ac8916c4ac2819bf2f4de0c998a96a9",
+   "reference_sha256": "23454bdf68c23614752d55d878ecc89a37393f3e58f4f76e51c4c2a687c56eb1",
+   "id": "Debussy_test_000",
+   "pixels": "1b35995f421ec85c81df81e3fbceda1ef5f5853143cb3feae6758e1f216d2e3b",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_000.npz",
+   "cache_sha256": "044b2d15a00f5e88e3b2f66e67bfdc28ea1dad1e10d7a463dbf1ff9c819ba3e5",
+   "cuts": [
+    [
+     0,
+     500
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10076394j",
+   "page": "12148_btv1b10076394j_f5",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_05.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_05.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "8a45ae4894edb225b78f08a24420a5faffb18f0468922653680edcd2fe28b1bd",
+   "reference_sha256": "cb95b47e481d7ff6ffaf5cf4680801bd70c96fdb2b2da6b93a0066881fb8643b",
+   "id": "Debussy_test_001",
+   "pixels": "9470ed45fe2a36b3aeca81a9d2033ed3ba8a1d41d47523775fa02744fd8709f1",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_001.npz",
+   "cache_sha256": "761b05d76bfd82ebd6d4b322f0ba5bb1edd52e95640db1b8b388cb0801a7f194",
+   "cuts": [
+    [
+     0,
+     840
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b100762337",
+   "page": "12148_btv1b100762337_f16",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "2232d29c2fa6e8184c4387b262d3bcb1a8e3b94fdbd694458a41fdedb0676afe",
+   "reference_sha256": "e553c0d6429cc8114e7be57450cd2866d210962ae58e6be76392b53b5bcd6f97",
+   "id": "Debussy_test_002",
+   "pixels": "1f11e9e0162cdd553939ff691fb3e6177104b4e637489b520ef659ad740bd295",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_002.npz",
+   "cache_sha256": "3597507932bd0caef3e79db7c695d350f40d2faec49b0572e73ae2b2643674df",
+   "cuts": [
+    [
+     0,
+     577
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b100762337",
+   "page": "12148_btv1b100762337_f16",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "56e9a59ae9b7d6830ffaca0a34a7c233bcd9b8cf40a762a13e9011625875f7ee",
+   "reference_sha256": "7063e4a26fe95fef93b9c8d664ebd3356d5bf6bfb3c26446b65fcae43880f735",
+   "id": "Debussy_test_003",
+   "pixels": "f115d81b1c6faf3aaf27746a718076f7df88fa1b49ca4f5a1d2d629037526833",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_003.npz",
+   "cache_sha256": "7e83aaed4a30824bc3f7fef6e96d23be1cfa452e1f444fdb14aaf0b2b8fef013",
+   "cuts": [
+    [
+     0,
+     610
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55000830z",
+   "page": "12148_btv1b55000830z_f4",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55000830z_f4_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55000830z_f4_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "c2a018f778f0c679b57afc2acc2f913872fb554f6553574c41e9811fc3f59d8e",
+   "reference_sha256": "ea67b492e8f209f29bd73c610acd12cf3778a33d48a7e60a6f2d3e90246fed99",
+   "id": "Debussy_test_004",
+   "pixels": "28c52b8559b9d060ee788247c4f9542629c10621a279be4fb746652a3eabbdc9",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_004.npz",
+   "cache_sha256": "885cce794bd685d756a2a15a723c4968ac44b9ddaaa29f76a32c8890e71371ee",
+   "cuts": [
+    [
+     0,
+     754
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55007986h",
+   "page": "12148_btv1b55007986h_f12",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "eaad462d562b7cc39089327b02a5a0f8297a372c9551adfed3f56d0d89b0126b",
+   "reference_sha256": "816c0b809e6cc426d7cd03fc69a18461530e0445813d0769cb42d419da061283",
+   "id": "Debussy_test_005",
+   "pixels": "2761c429f3ba4db7fe916b82bbee78767736c5753aa213744f9cc0260e041c91",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_005.npz",
+   "cache_sha256": "f8385c667eec09a305fe88fe7e49bebceef7fd2844e9c6a2cba92f02c7a5c2f6",
+   "cuts": [
+    [
+     0,
+     973
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b52501032t",
+   "page": "12148_btv1b52501032t_f7",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b52501032t_f7_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b52501032t_f7_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "2f181aaed119d5c7f93aa2a0705353bf24ca9f440a1ee471f4e95b0f28ea4b5b",
+   "reference_sha256": "ac88d696ce2a8599af417c5440388871a39cab5802bae38479e3c4208ad0e9ed",
+   "id": "Debussy_test_006",
+   "pixels": "43cc80b0bf40efd81232d0f46ca2c76bcde0052dbac8c11db08d3a8887cbda6a",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_006.npz",
+   "cache_sha256": "bdaf855da41f64248bd9176eef6f24b26b5000a6ecc87d7774937e1789b8ea1e",
+   "cuts": [
+    [
+     0,
+     1147
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b108622096",
+   "page": "12148_btv1b108622096_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_05.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_05.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "7d956a6ab11bf648d3bf878927a2a5203f5bb514625c849f1423fff70f5d2fd9",
+   "reference_sha256": "cff807e864a6954775f937b1493e1343a7dce86cd8e8ffcff148f5bbe49a5256",
+   "id": "Debussy_test_007",
+   "pixels": "f159720a2f3eb15fc92c8694db8c1148d4a22d4f968748023baa1e1de5280962",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_007.npz",
+   "cache_sha256": "30c3ce8c02177a29cc503b3ed96b6ef098350c634f5297452d06cd3f8de40bc7",
+   "cuts": [
+    [
+     0,
+     652
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55007986h",
+   "page": "12148_btv1b55007986h_f12",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_04.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_04.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "1b33ca574f42afd2235b5c980697258e296aa2d804f2d756c0e6596e9dc33720",
+   "reference_sha256": "30d774d336e5142446e51865fe2ef6bafc5c4eb4414afaac95e5db925ddec409",
+   "id": "Debussy_test_008",
+   "pixels": "674bf49cc051faac481dd18c2226b8748f07f7f3bbe180350ce700e83d79c41e",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_008.npz",
+   "cache_sha256": "84a29ea8b927867dbf582d0b08bff5cdc1c348be903c2d0f2fb22c29b5e0c87f",
+   "cuts": [
+    [
+     0,
+     1041
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b108622096",
+   "page": "12148_btv1b108622096_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "e5e8d3095a50e76240ffae87c73c2365b5a94c3518e2adc293bd05ec691cde6f",
+   "reference_sha256": "80597449ff73acb79b291750c1aee5a9e07146eb022eb42da028c60a8de807e9",
+   "id": "Debussy_test_009",
+   "pixels": "d4283372621116a8bd2d376e53d10124bf22b1627026089d708fc5fac26132e4",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_009.npz",
+   "cache_sha256": "9a7d325017caceaef018d7d7e45969c8aa6baa5dc763a6d16bfcc2074498f895",
+   "cuts": [
+    [
+     0,
+     648
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10865956m",
+   "page": "12148_btv1b10865956m_f4",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f4_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f4_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "cd23d48126acf9f0bd11e97fe1d49943ece4807de3f9e391245cee2a30e89dfa",
+   "reference_sha256": "54c6f0894423b8701f9cd077bd0dab6cdfd824752002cfc82f90811b528fe4ea",
+   "id": "Debussy_test_010",
+   "pixels": "18e43409f50a7d8caea81b6835939423062e29eb1030efcc24318b52cecfd57c",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_010.npz",
+   "cache_sha256": "913dfecbb3728f661f4e2fb8cb7320943f5e9f8d0afe11bbba065c1f3b894b40",
+   "cuts": [
+    [
+     0,
+     809
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b108622096",
+   "page": "12148_btv1b108622096_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "5e4bd3118b10e8c0db24b714fac1a8f32a039ac50cdfdd38e67e5ddc164f43ea",
+   "reference_sha256": "fdcfd3c52a86564d1a0ef98218ad5d9c7886a7b2566a7bbc99dfe8623fe3e00d",
+   "id": "Debussy_test_011",
+   "pixels": "5fac0d29ac2f37b43e686531ee44f90d62d06dd1315c6dd3300a7e305561c39e",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_011.npz",
+   "cache_sha256": "734743da72706248ebaef0d8ffe8fafa743897eb0a01a21c2983f0d24789d6aa",
+   "cuts": [
+    [
+     0,
+     671
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b108622096",
+   "page": "12148_btv1b108622096_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_04.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_04.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "07e781729ce72bc52390bdb8ed04fe9a8cd31a313472082d5f38a0b4f8b5b565",
+   "reference_sha256": "163d4b1335aab6e18a4a5472114b12a3fe7179adbe27375221f3827bc9527aba",
+   "id": "Debussy_test_012",
+   "pixels": "e243989fa96ad1de35ab28d732762cb4d8066d3259ec26bfd6fb2f82efea41e8",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_012.npz",
+   "cache_sha256": "14a4fe5dceb05c7687a706312d7f959a54703178083e9d77b8f5a76e59055ccd",
+   "cuts": [
+    [
+     0,
+     621
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10865956m",
+   "page": "12148_btv1b10865956m_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f2_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f2_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "082990e35b82f90f38cfa221c27dd7ffac82ee548b750ff4a3185b46ac454d10",
+   "reference_sha256": "eda00bcf3bd6d5cdfc456229c9f25e46c3ebf576729b6eb740dc81fbd4f1cb4d",
+   "id": "Debussy_test_013",
+   "pixels": "47829a27b1c12a0679cb316a9babb069e3bfaaf47654078c08193cff6c4fd46f",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_013.npz",
+   "cache_sha256": "5b2c9587f17d3532bc4904aa440f973f42d29120b52ab810089f773f0db9958f",
+   "cuts": [
+    [
+     0,
+     747
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b108622096",
+   "page": "12148_btv1b108622096_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_06.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_06.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "43fda4bb5592b0201a76e29f10a9f68d2838387b290724e7058be695f9d2639b",
+   "reference_sha256": "c624ba78355d590e879e20868d8a9e0a8ec79ea7273e265d1dc032681ebfc2dd",
+   "id": "Debussy_test_014",
+   "pixels": "c58bcd1aeb085767fad7a83e4ae1b261c2b47870472d2d233969fd53d98e0264",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_014.npz",
+   "cache_sha256": "a74affda2bf260ea30410ba8233b8cc23b27afd4bf095418effaf88bae42178b",
+   "cuts": [
+    [
+     0,
+     652
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10076394j",
+   "page": "12148_btv1b10076394j_f5",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_04.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_04.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "8cd23ecb8cd7ac1f665a2028c8ee8e2aebd2a92479d6a67193d88928de1f54d5",
+   "reference_sha256": "454831af022824aa1d8a40b180cf8953d9bb9ec1716f47de6afb33bfb4c5ef26",
+   "id": "Debussy_test_015",
+   "pixels": "a4cfd3b434cf42e73d570f5bcf9883eb7d9369b10b7a31adb12122cdaa0d0c61",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_015.npz",
+   "cache_sha256": "a03a1541cce7ae4dbb6916b5d27841ce0325dd5c112f7da2cd05cc6b5e3ea93e",
+   "cuts": [
+    [
+     0,
+     780
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55007986h",
+   "page": "12148_btv1b55007986h_f12",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "1ad29c2cb6c1a00c4aefcd66ae7a440e96016825215170a9631cfb6b83c1981a",
+   "reference_sha256": "b3ef090f537a2d0930bbcaeef65c59305fa0db88476d8a108a18f81aa42eca74",
+   "id": "Debussy_test_016",
+   "pixels": "a736e17e7ce83f717d07d461186190d591e7372cf77a2178b7fd1e959788e9c0",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_016.npz",
+   "cache_sha256": "4ff3543e6dcda2d7aba6d3893e86e604b78076f12048bab91003084c83f490ff",
+   "cuts": [
+    [
+     0,
+     979
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b108622096",
+   "page": "12148_btv1b108622096_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "b9e18588128b2251cd17f6d4ee76ea8645d7be0305484777793322cfcfa2ebd4",
+   "reference_sha256": "02bb626acd9b3abf81ca501ac25993b8235825409ab48ed5c59516680ce52e7c",
+   "id": "Debussy_test_017",
+   "pixels": "be1966ceffdd288b42dcd7cbad4526b5a478fbfa503aad939e36295b2ab5a3d5",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_017.npz",
+   "cache_sha256": "1b2852fd5962ffad7b0ac4326214e8eace0508809fa1f6f9cbcb94b4f1d06370",
+   "cuts": [
+    [
+     0,
+     588
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55000830z",
+   "page": "12148_btv1b55000830z_f4",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55000830z_f4_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55000830z_f4_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "81b1f10a3c828b45c55b490864ecec74bee95d253b5e54af7011bcb8c7962b05",
+   "reference_sha256": "552d5dda628b08522585337009f5d74bae79ffbb4622d6c564292bb1e8e7d7de",
+   "id": "Debussy_test_018",
+   "pixels": "e1798e11e10f38f64e516a303bad744845971bbd5e6a14164a8a05b65c0753a4",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_018.npz",
+   "cache_sha256": "561891633837b50121bd29cc20d7758722f4c46d731a08087dbbe7d86b2e6026",
+   "cuts": [
+    [
+     0,
+     911
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10865956m",
+   "page": "12148_btv1b10865956m_f4",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f4_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f4_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "f9e3f73f1f64b99270cdae21f2a2f815fd81df25df7b71cd0cc194cca2f1b371",
+   "reference_sha256": "e1751561af1c3d927e20cb2d12dd353459605713e7ec16c1000616fb948d86ef",
+   "id": "Debussy_test_019",
+   "pixels": "89e7c291fc53617deef93e83f0020b3d1d4ccdc4933764a7d85b8b80b81cbe44",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_019.npz",
+   "cache_sha256": "72e9af8f4f314ccaac32ced266c95a522cead6f8f20a329893f9ec8880b56e36",
+   "cuts": [
+    [
+     0,
+     923
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55007986h",
+   "page": "12148_btv1b55007986h_f12",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_05.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_05.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "9ce85de8ea73044da9b9e57142bc2bd79739a1e7e2813801cacf0b5f0576b05b",
+   "reference_sha256": "22b811d635c4b3fb3400fa2d551484e2a82e02f10faf2a9b1f888b6dd04d320e",
+   "id": "Debussy_test_020",
+   "pixels": "c5daeb89cf4d4def1f911c880431340f5293044bf5fafe184c6a7b541cb4ceca",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_020.npz",
+   "cache_sha256": "65eda08229abf8a65b8449b20f98245390675743f9d20e9ab5bfa301ac4a6ee3",
+   "cuts": [
+    [
+     0,
+     1112
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10865956m",
+   "page": "12148_btv1b10865956m_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f2_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f2_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "604fb2f12384b384852153b2ba8ad17e4c70173d1a392ffe1d231c2c427928b0",
+   "reference_sha256": "db3f9d1c93b390957d5f15c2a0214feba7bcaa7371873f8e5a18934b167bf7f5",
+   "id": "Debussy_test_021",
+   "pixels": "aaadd6554c0ec0a9a86dcaf39c074e4e5abe23a46a4a7e38e3f25e721e8726b7",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_021.npz",
+   "cache_sha256": "f9f7e4171dff1979d0a334bb7e3093570f862df1ad122e4b06fa8d1670b82552",
+   "cuts": [
+    [
+     0,
+     753
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10865956m",
+   "page": "12148_btv1b10865956m_f4",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f4_system_04.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f4_system_04.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "f2c1a963fae22b323ff6423888bc438d02e8d3c8ff3d9efa5c25bb9bafbb5932",
+   "reference_sha256": "475a0eac89d06bf3bfcd948666f30c6ae650724d24d55b05c475c6d3d7b0dc91",
+   "id": "Debussy_test_022",
+   "pixels": "40d1916f0355300e37a3b6b202b6f304fd80162a46cef29ac6ad5fafe615fa57",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_022.npz",
+   "cache_sha256": "c1b588db8856b6750def25524b9aca16c0b49c0533e408af32710c4cc1e422cb",
+   "cuts": [
+    [
+     0,
+     821
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b100762337",
+   "page": "12148_btv1b100762337_f16",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_05.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_05.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "267ae715fd7d53b9ac0d7a2b9b06bc9b1ec4a376b74dbb4f187f0b597c1003ea",
+   "reference_sha256": "7ffece63b76d0b0b0c51584f703dc04ad9144fd253719e09216d105697f3f079",
+   "id": "Debussy_test_023",
+   "pixels": "3154fbde53c2f8bc16b7af8f1e49b6a9b2b19ffccd138a0988a5481241b6369c",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_023.npz",
+   "cache_sha256": "a20d8fb368133f2e20ec0120a21b1907c76003cf0c7934a71b33c4d46c033df9",
+   "cuts": [
+    [
+     0,
+     626
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55002573h",
+   "page": "12148_btv1b55002573h_f9",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55002573h_f9_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55002573h_f9_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "1c64b747d5300227d14643eb43d9cf16522772ef74155a4dd5f0bd676453a845",
+   "reference_sha256": "4dc16bd738c6155ecc36b6afd372f1a948aa2f09080b1f069c63c48ca0c92af5",
+   "id": "Debussy_test_024",
+   "pixels": "7624ac4adf8b2b0fe446dc5ab22c416498775388296bb67018c1c31e90425850",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_024.npz",
+   "cache_sha256": "c803862c5600e5acc84f3b160a927641a2177ea256832e83edcae65d468d2371",
+   "cuts": [
+    [
+     0,
+     518
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10076394j",
+   "page": "12148_btv1b10076394j_f5",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "95acf705226a3a372fd5ae0b5fc63e08051e5996a42204d1f66b5a74f1abf140",
+   "reference_sha256": "ca4ffacbdc5cc2c075c397ddbe909afdde629400613043a364a6c9d0e266f819",
+   "id": "Debussy_test_025",
+   "pixels": "fd180e19ccf1d7c851cf544414137250f1f9ef8b11105c45081b70d8f3d3ddc9",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_025.npz",
+   "cache_sha256": "957955905cd0f8a5a5c59d716bb37152a122b2a2c2fc173f21eb8f3fb2d70a4b",
+   "cuts": [
+    [
+     0,
+     829
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55007986h",
+   "page": "12148_btv1b55007986h_f12",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55007986h_f12_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "a09bdb85ef8a586fbb7741cf5c76a2380cf79e9406c66cd94538043a6559a296",
+   "reference_sha256": "b45df912bd4207ff7bbf89d24cf0a5edd842c886cfe7c338d3190f49ce3f63a3",
+   "id": "Debussy_test_026",
+   "pixels": "1371e1a4027b52d15a2d21f0ef65ab9a43818230e022e2480873efe038825326",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_026.npz",
+   "cache_sha256": "8befcdbac0dca5ce6a57dfe785fd901a624f7cfcee9a3670c4743145663639f1",
+   "cuts": [
+    [
+     0,
+     1145
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10076394j",
+   "page": "12148_btv1b10076394j_f5",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "06bf02a270bf3b783d1fd5ea158bbc113d297e5441db6c868669f09bfd3e7d6a",
+   "reference_sha256": "9a7fcc8974a528b336825991115587d5d167d1b90b3310db19c0c1cafde14ea4",
+   "id": "Debussy_test_027",
+   "pixels": "233fe52323ff6024794830522b3bf7ed83ae52565ebabf65b463fd651fa327e5",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_027.npz",
+   "cache_sha256": "fa55d6abea4bb48a473cf9c611422f6be2bc164037aceb6a674ba4b63ebff37b",
+   "cuts": [
+    [
+     0,
+     816
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10865956m",
+   "page": "12148_btv1b10865956m_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f2_system_04.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f2_system_04.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "1963ff2e54db7e37a215b1ca226881c399ebc46b81fcfc3df25356a6cfe936d6",
+   "reference_sha256": "50f86755674894e2dff1efc67c6db530eaf4067bf79ec4dd64dfb2db270e1345",
+   "id": "Debussy_test_028",
+   "pixels": "ce7e51a3d8443a0a84d08d2d7ebda79021a4f48b3b57e05e737431bcae0e9ace",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_028.npz",
+   "cache_sha256": "230708bfa6f62537be1f96e2449bc95c7745d7ae48c64c471e7d1de09961f827",
+   "cuts": [
+    [
+     0,
+     867
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55002573h",
+   "page": "12148_btv1b55002573h_f9",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55002573h_f9_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55002573h_f9_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "fb1fa091a13f492bfd043f58b6261e90be161fafb6f0d9c9b9303a7afd3599c5",
+   "reference_sha256": "3b4997a9d18d2999c37d39c329d1844412b61842f5005485864b1786d1bf4324",
+   "id": "Debussy_test_029",
+   "pixels": "7d6b74a719cfc86fd606d3b3826f352070a260e3e3ad53279e4b10bdc8466662",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_029.npz",
+   "cache_sha256": "4ce416ba13acd84216f7a679a047272f160bd0030c52a621d84169abba77c724",
+   "cuts": [
+    [
+     0,
+     470
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10076394j",
+   "page": "12148_btv1b10076394j_f5",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_06.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_06.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "505705ad1cb30dd434dde9e2bb950b55763eefd60b8f6619d74e84181190c899",
+   "reference_sha256": "af78d0b226e765cfa5afc83a2d3fac479f19cc0ba1b77c9cbbda18e303bc1c9f",
+   "id": "Debussy_test_030",
+   "pixels": "1411d794b98f320af2936052afd4ea78ac9ef852941cdb304a01946f47e8d734",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_030.npz",
+   "cache_sha256": "9c0dcc0b5822e31ce2f2146f472897deeec729f487d6ea527606b02b721cbeac",
+   "cuts": [
+    [
+     0,
+     846
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b108622096",
+   "page": "12148_btv1b108622096_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_07.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b108622096_f2_system_07.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "29f6097f691e99a4eb03085f37785822baae79a6b010db176e954dcc074d2a20",
+   "reference_sha256": "efcb7cce39db318420e9632c5635b2a01a888cbb45c9b94a0f953a58f03e0448",
+   "id": "Debussy_test_031",
+   "pixels": "1947b08feebad1ed9669224ab11869fbd8cb8bf48c07d7d2916d5cc3d36ee468",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_031.npz",
+   "cache_sha256": "47be31479a5ea91497dde67328e33b762b476b6abb14d50deaabbf3e9e55220e",
+   "cuts": [
+    [
+     0,
+     611
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10076394j",
+   "page": "12148_btv1b10076394j_f5",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10076394j_f5_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "666b067c2bdb8ccbd7c8befede425db6900950a8ca1646f5165c590d7ef9d25a",
+   "reference_sha256": "d8690545aeeb2314339ebcd790130c5aac7c267b67c13f01f4badfce24cac54f",
+   "id": "Debussy_test_032",
+   "pixels": "cadf6cb39420ccda4d9a889853d9c6335b7b19b3820306b8139c98782b0dad33",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_032.npz",
+   "cache_sha256": "b4ed7ff9f95d9c6447a58d63f74427c42443188a79622bc84aa73fd0fe944466",
+   "cuts": [
+    [
+     0,
+     809
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b52501032t",
+   "page": "12148_btv1b52501032t_f7",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b52501032t_f7_system_04.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b52501032t_f7_system_04.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "1094a345c0a0e3e354025f22b6711734300ed0a3135ea2d25d252324ce0fa8b4",
+   "reference_sha256": "f326c31e5693da2a033aabb41d757c9f2da842bb9d174daf0dfcb655fae5d540",
+   "id": "Debussy_test_033",
+   "pixels": "2b3c77b88d1d2b87977fbcc1074b68aa261866e67f51ee70ccbd6a2e4cd64b06",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_033.npz",
+   "cache_sha256": "54820c74483855652853fdcec6a75063e0734c249e94815a5a4c6c7dcf9ad3d7",
+   "cuts": [
+    [
+     0,
+     1234
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b100762337",
+   "page": "12148_btv1b100762337_f16",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "b34b0462fc7faa7dcc3bf9d84f157272895f67c0850141ee0f48f5d5f56d90a1",
+   "reference_sha256": "69ba9e20d56b8ac23964e8175d8d5c06bb69c2c99f19f9805aa5b95c84f010c2",
+   "id": "Debussy_test_034",
+   "pixels": "814e3efb7202bac7f4637ed75f9a219305a585d965caeccaf86e21c3e5917ac1",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_034.npz",
+   "cache_sha256": "5943014f5367ed76911e24601453e5683d990d62ef5b2732a08cc9e382d80b74",
+   "cuts": [
+    [
+     0,
+     643
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55002573h",
+   "page": "12148_btv1b55002573h_f9",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55002573h_f9_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55002573h_f9_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "300c24c00795707539bdb04419cc763d88791a42f0ded73006b4e1b2cd1b216f",
+   "reference_sha256": "de7619ade85a7c2dd0a7e82c58839812e18c8c68bd3180f9ecd0f6c3a4df90cf",
+   "id": "Debussy_test_035",
+   "pixels": "2a91aa00787cb443d53fbbd7b03f0a9d99130af2773e7db5a12275806bf0844c",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_035.npz",
+   "cache_sha256": "f81d3f2d7609dc6f44bfed3929f13c3cbc244269aa236a6532efde1f44cd5efe",
+   "cuts": [
+    [
+     0,
+     561
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10865956m",
+   "page": "12148_btv1b10865956m_f4",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f4_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f4_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "221d3751f6c5e5eb1de5eb34d4a6e645d54986fc987c51e540ec137b864ffb75",
+   "reference_sha256": "cb1cf39df5db331c70094691ded2f3853cfe7702e1ae65499833677042dadc17",
+   "id": "Debussy_test_036",
+   "pixels": "fe9c7429bc62bafe091b95b949c81dbe1b84a57cc915aba39958888cf8a8bfb8",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_036.npz",
+   "cache_sha256": "74005963d07930af30b96ece623257da5251786cc5347b5449f75183f96bb3c7",
+   "cuts": [
+    [
+     0,
+     804
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b52501032t",
+   "page": "12148_btv1b52501032t_f7",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b52501032t_f7_system_03.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b52501032t_f7_system_03.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "d500de6269ec0644072730a56cb065a6e5416b2d1ff4f1c3ed292fcc08d40457",
+   "reference_sha256": "22d8892c9b4f406ad4dd1dc33633aef2fb30ac4c637d2724138246abaa53f710",
+   "id": "Debussy_test_037",
+   "pixels": "d7d472c9c5d23750f002079db5fede7edaf1275385594514d07604e1e01e5362",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_037.npz",
+   "cache_sha256": "04d740ba82409ed771dd463492b7d77c0a4f4d9537bb90bc433475a3bd5198f8",
+   "cuts": [
+    [
+     0,
+     1161
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b100762337",
+   "page": "12148_btv1b100762337_f16",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_04.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b100762337_f16_system_04.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "1d56819a597ff2c8af87bfaf5177cdf49e13b1ef130c464639a28f88d40fa34d",
+   "reference_sha256": "72d1d655f9b5954da0091a5c24e7420633245e1a8b41c5819614194f33adf992",
+   "id": "Debussy_test_038",
+   "pixels": "9606f904be4dbbae626cb4d83133853440bbe85fdc76e3c2317314f926fed23c",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_038.npz",
+   "cache_sha256": "f182472b5fb9a27e6d1336fd16fff102cb366a087fe6eae18d002e8e972a4266",
+   "cuts": [
+    [
+     0,
+     606
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b52501032t",
+   "page": "12148_btv1b52501032t_f7",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b52501032t_f7_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b52501032t_f7_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "25fd22d133db4a538f2286c2a7dcf8e6330e6283fa404dbd38be81ed3659db2f",
+   "reference_sha256": "562a1a2dadc58272f103a13aa3304c4efa23ff0c3e09b9b06cc8db8da6da3041",
+   "id": "Debussy_test_039",
+   "pixels": "5a540afd4d7380121d2d4aa970aa58d736ebc839c95bc7fe5e7dc7509522ecb9",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_039.npz",
+   "cache_sha256": "0455d5dc623c7a398b0fccbc4ea9c10773f916566cf9feca54a447c61d2ba9d5",
+   "cuts": [
+    [
+     0,
+     1161
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55000830z",
+   "page": "12148_btv1b55000830z_f4",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55000830z_f4_system_02.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55000830z_f4_system_02.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "9d915127e9cfb64c7994cbb3cc13b7d0e2acfa85195ffaab78d5ac53bbcc2d14",
+   "reference_sha256": "a7926d3869837e280897406dbebb6174adbc838d87041f2a86150ef13c3aeec2",
+   "id": "Debussy_test_040",
+   "pixels": "fe8a205a8a2f9fcde19a1104cb079ccebfbb448f8387d0797a84ad627614a659",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_040.npz",
+   "cache_sha256": "20086c0be7b55bff4e66c7afccb26370c69cdbebcc33b9a68181cb74a1650fbb",
+   "cuts": [
+    [
+     0,
+     892
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b55000830z",
+   "page": "12148_btv1b55000830z_f4",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b55000830z_f4_system_04.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b55000830z_f4_system_04.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "adcdeb28c2689cf1f05f725b8a8e43884f7c90eb61893ed82e9770dfd09fdf45",
+   "reference_sha256": "7ac6aba52c0b39aaa4e44613c5bd9b2354570890423078909378e69c55369cde",
+   "id": "Debussy_test_041",
+   "pixels": "754c8d3eaaab32f90debd540fa3648fbc65ceb0dfc0d991d35070bb5ab83e1ac",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_041.npz",
+   "cache_sha256": "ff754c67d278cad670eff14246ce41e9d39263c39a1f6068dab6be644ac5f626",
+   "cuts": [
+    [
+     0,
+     765
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b52000863t",
+   "page": "12148_btv1b52000863t_f25",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b52000863t_f25_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b52000863t_f25_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "808c53cf6670239b26dbdb9cdf5a80dac47ebde2eaf3890ab849e8da0026ca49",
+   "reference_sha256": "596b8063acec890dcd3fecb395c1b2bbfc2944cdf2047eeab7c4e634fe8d9bae",
+   "id": "Debussy_test_042",
+   "pixels": "ef87daa3a7c5fd47d7c646b482e170468459d54eaee40be3bc077d794a74ca08",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_042.npz",
+   "cache_sha256": "c7b9104e2d8197ed1813fcbaaad623945d7369fa01042596b3c0f7b479c44d41",
+   "cuts": [
+    [
+     0,
+     538
+    ]
+   ]
+  },
+  {
+   "dataset": "Debussy",
+   "work": "12148_btv1b10865956m",
+   "page": "12148_btv1b10865956m_f2",
+   "image": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f2_system_01.png",
+   "reference": "outputs/ten_per_dataset/source/12148_btv1b10865956m_f2_system_01.musicxml",
+   "test": true,
+   "split": "test",
+   "image_sha256": "c4c2796d0cdc4a06ff4bde40f20b1753c1509fb1498bb68949f3d63aa44959cc",
+   "reference_sha256": "57ff3c9f992e17319cdc91811db2030bc125704315f1d1545b494ca589848860",
+   "id": "Debussy_test_043",
+   "pixels": "e62552207056a0ba8daae05d34b5ea82379d924a10b0c84553d1f71ef253938c",
+   "cache": "outputs/rigor_scale/staff_inputs/Debussy_test_043.npz",
+   "cache_sha256": "b93f4b168ae580eb3bc484c954bd3577f2bd8f33eee3c4e9c649ab11c8e0455e",
+   "cuts": [
+    [
+     0,
+     1023
+    ]
+   ]
+  }
+ ],
+ "MUSCIMA++": [
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-02_N-06_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-02_N-06_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "92a4eee9bb8335d04aab7f6437da227b79101c31589042dd5ceb6da019530b60",
+   "reference_sha256": "c6234a06e1150f566a276544f8d50a465b9bd453b7532d100d6034b7953d4351",
+   "id": "CVC-MUSCIMA_W-02_N-06_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-06",
+   "page": "CVC-MUSCIMA_W-02_N-06_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "d2c6b0a314ff3b2d5b9f59e365f25dceb45608a1a0e1a128dea1a39de6fee39f",
+   "cuts": [
+    [
+     83,
+     666
+    ],
+    [
+     666,
+     1135
+    ],
+    [
+     1135,
+     1717
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-10_N-01_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-10_N-01_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "8c0e0cb72f94e23c4c5b6754078d1de390c3a9faff083b69b3a6e0b974e5715a",
+   "reference_sha256": "41c89a2d152c171256f77fab264f96020e669224886123cfef27e2a42083dfe2",
+   "id": "CVC-MUSCIMA_W-10_N-01_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-01",
+   "page": "CVC-MUSCIMA_W-10_N-01_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "f3be107f0b217a5218750a4daf56d176e5e4663fc098e0f71b4b0b21c6b16bb3",
+   "cuts": [
+    [
+     67,
+     648
+    ],
+    [
+     648,
+     1117
+    ],
+    [
+     1117,
+     1467
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-11_N-12_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-11_N-12_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "0b12ec356f47ee02547334edc0dacf908ec726a2680b8621efc2e082c475c5f7",
+   "reference_sha256": "cff6143a5862cf4908348073ae48cdcf4313e7bd828b23e82974c629ff9e11ee",
+   "id": "CVC-MUSCIMA_W-11_N-12_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-12",
+   "page": "CVC-MUSCIMA_W-11_N-12_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "e3fcef815c9900d261de9f8bdccf6f87fac0f2cfaf3d24b223f48f2533869c6a",
+   "cuts": [
+    [
+     107,
+     688
+    ],
+    [
+     688,
+     1157
+    ],
+    [
+     1157,
+     1626
+    ],
+    [
+     1626,
+     2108
+    ],
+    [
+     2108,
+     2441
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-16_N-06_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-16_N-06_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "7e4654910212a5651ddf8249384f3a5a8d7752e5f2c39069f55ef3cbd2c82084",
+   "reference_sha256": "aa8731ef9c4bb1a68ded7e236cc5faae800a708c7f161af32a927fe2a6ecef40",
+   "id": "CVC-MUSCIMA_W-16_N-06_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-06",
+   "page": "CVC-MUSCIMA_W-16_N-06_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "e60cc057baade97bfbf4491f30b03446df32105499512f8d0f228c1c8747b5c6",
+   "cuts": [
+    [
+     121,
+     702
+    ],
+    [
+     702,
+     1172
+    ],
+    [
+     1172,
+     1754
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-17_N-18_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-17_N-18_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "8119e7bb763e1a0ecc6e8ac06ffc1cbfc443efdba6f75000824dab83558cd999",
+   "reference_sha256": "342a6b0c142278e32f2334b2f7b36ed61664873c7112b587a0a095768ecdc8d5",
+   "id": "CVC-MUSCIMA_W-17_N-18_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-18",
+   "page": "CVC-MUSCIMA_W-17_N-18_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "360d032beeac74b59c834a2bfb1046c193cc74258d4434e5405958fadbf6ba2f",
+   "cuts": [
+    [
+     102,
+     682
+    ],
+    [
+     682,
+     1152
+    ],
+    [
+     1152,
+     1621
+    ],
+    [
+     1621,
+     2225
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-25_N-20_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-25_N-20_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "51c2faeb441befd0512b25a77f0fbcf48d71038ba8833c00f762792fa3ac9f72",
+   "reference_sha256": "5e95bd2f5953b075c7f75e0c07aed4ee3bb212e0eace76c979399b8362391335",
+   "id": "CVC-MUSCIMA_W-25_N-20_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-20",
+   "page": "CVC-MUSCIMA_W-25_N-20_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "e54a7993e3abe0fbbb9ba15b8a266499e5a2c73d7aa91b1c2b5d2c53556a511d",
+   "cuts": [
+    [
+     108,
+     688
+    ],
+    [
+     688,
+     1158
+    ],
+    [
+     1158,
+     1627
+    ],
+    [
+     1627,
+     2109
+    ],
+    [
+     2109,
+     2443
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-30_N-13_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-30_N-13_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "8dd7601e7b6b24055b22ff662ac0b46e4ccf11235459454989d64b5a997fc72c",
+   "reference_sha256": "f1229f8233e5e08e254c5dd5df2de9e37e97c52ca5d14a268fb1a25973c1af98",
+   "id": "CVC-MUSCIMA_W-30_N-13_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-13",
+   "page": "CVC-MUSCIMA_W-30_N-13_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "f0fe8cf09428b002ca45a9f0066e29065a375aeb9dd0062032c327f21fb862ed",
+   "cuts": [
+    [
+     95,
+     676
+    ],
+    [
+     676,
+     1146
+    ],
+    [
+     1146,
+     1493
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-45_N-01_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-45_N-01_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "9c0bcdbdb515d23821f394858e1d03e424887e4b626fd760b3f61a252f9eee2f",
+   "reference_sha256": "693a02f5a6d66b80ea90d5a6b405897f64b625809604a842994c82e405b6e81c",
+   "id": "CVC-MUSCIMA_W-45_N-01_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-01",
+   "page": "CVC-MUSCIMA_W-45_N-01_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "5eb67e9958a1729b45ce37f85ea3b59b872fa0beaad91d85dfa79e3392605088",
+   "cuts": [
+    [
+     94,
+     675
+    ],
+    [
+     675,
+     1145
+    ],
+    [
+     1145,
+     1492
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-49_N-03_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-49_N-03_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "fdd9da86c23be415754b6e612d2d8a91122c270cfb1f3e6958195c93e966c634",
+   "reference_sha256": "6e19a68a9cf2e24b404a3e95b9010e097d8c1c820123c6aab9694cb75d0aab36",
+   "id": "CVC-MUSCIMA_W-49_N-03_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-03",
+   "page": "CVC-MUSCIMA_W-49_N-03_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "144c6877462ce0525019ee8806c91079dca2b6009b9843b05ef3ef03b962702e",
+   "cuts": [
+    [
+     87,
+     668
+    ],
+    [
+     668,
+     1138
+    ],
+    [
+     1138,
+     1607
+    ],
+    [
+     1607,
+     1954
+    ]
+   ]
+  },
+  {
+   "image": "outputs/ten_per_dataset/source/CVC-MUSCIMA_W-49_N-09_D-ideal.png",
+   "reference": "data/muscima_pp/MUSCIMA-pp_v2.0/v2.0/data/annotations/CVC-MUSCIMA_W-49_N-09_D-ideal.xml",
+   "format": "muscima",
+   "image_sha256": "6f031d7615f557b78aa31720d276f34876b599c984e32bf84a2a29d4def7d3d6",
+   "reference_sha256": "0fdbd9a4be7ace820a15a139ffc5cc74f6e64a99ffea712c6132f5f8badb536a",
+   "id": "CVC-MUSCIMA_W-49_N-09_D-ideal",
+   "dataset": "MUSCIMA++",
+   "work": "N-09",
+   "page": "CVC-MUSCIMA_W-49_N-09_D-ideal",
+   "test": true,
+   "split": "test",
+   "pixels": "a186d898f524d58cc49840293bbf0ace3b8351ccb32afe56df23643e4d5c046e",
+   "cuts": [
+    [
+     89,
+     669
+    ],
+    [
+     669,
+     1139
+    ],
+    [
+     1139,
+     1463
+    ]
+   ]
+  }
+ ],
+ "FP-GrandStaff": [
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0009.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0009.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "b9b03295c8d741c28450ccb292e3f673e1038fce5d05600ba6ff91459a2d5ab7",
+   "reference_sha256": "fb76d8d9ccd3f624f5da7d3dd2f3704d1aa7be3c162be436c7efdaeba9211a44",
+   "page": "test_0009",
+   "id": "test_0009",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     0,
+     532
+    ],
+    [
+     539,
+     1075
+    ],
+    [
+     1131,
+     1716
+    ],
+    [
+     1746,
+     2289
+    ],
+    [
+     2374,
+     2918
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0017.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0017.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "39e0c416d26c7a1394c46ca0ff40e65d3e5da71ad530f89c61ba5cb9dc5b97ed",
+   "reference_sha256": "af13d8ca04c4be79c01e8170275874c14a9884d563a3a96f7febb4511a2535c6",
+   "page": "test_0017",
+   "id": "test_0017",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     41,
+     487
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0019.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0019.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "d67202e899dc0f30d5014929a3c30424ef113f792e04fee57903c291f7e5f0da",
+   "reference_sha256": "deae6c76273a30081ada1383c23c754d184fa38be9b8510bb062f4143062451e",
+   "page": "test_0019",
+   "id": "test_0019",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     21,
+     531
+    ],
+    [
+     550,
+     1054
+    ],
+    [
+     1054,
+     1569
+    ],
+    [
+     1569,
+     2039
+    ],
+    [
+     2039,
+     2495
+    ],
+    [
+     2495,
+     2959
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0038.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0038.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "a393620c58d5ab8217e5e461a7ae3a334a98f6a5f7117ead97c3fb56e6f49fc8",
+   "reference_sha256": "ce0b2c0a25f8e8edf8c886145ddb22999e7e1d6472895868da7b27eeca86e397",
+   "page": "test_0038",
+   "id": "test_0038",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     0,
+     536
+    ],
+    [
+     563,
+     1132
+    ],
+    [
+     1190,
+     1759
+    ],
+    [
+     1790,
+     2336
+    ],
+    [
+     2385,
+     2929
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0039.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0039.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "699c1c5d09bbfe31176129415f0f06c9868cff80486a7bacfb431a6de8cd6c7d",
+   "reference_sha256": "163599c976e4c3eb4b315e90fb454b7c9450f1b27905cbe7fc4201225d44a613",
+   "page": "test_0039",
+   "id": "test_0039",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     0,
+     416
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0079.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0079.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "51673bfa24a70d048cb50030e61b0652b55a655582fd3d815978590da2735baa",
+   "reference_sha256": "06890eac5a60d15f3f72d0f34cd537dd6df912622e20e393785d022f95174de1",
+   "page": "test_0079",
+   "id": "test_0079",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     63,
+     600
+    ],
+    [
+     656,
+     1170
+    ],
+    [
+     1206,
+     1694
+    ],
+    [
+     1816,
+     2303
+    ],
+    [
+     2459,
+     2946
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0085.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0085.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "7faf0acb2e72c4b3f71266dbe2df1ef787f1eb90cb2f4037dd5c61f9dac79d87",
+   "reference_sha256": "f0ee8dbeded8feb1445c696c6437643184b41092325d1f9a7ef5dab0920ccc82",
+   "page": "test_0085",
+   "id": "test_0085",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     0,
+     494
+    ],
+    [
+     505,
+     994
+    ],
+    [
+     1012,
+     1498
+    ],
+    [
+     1498,
+     1985
+    ],
+    [
+     2004,
+     2514
+    ],
+    [
+     2514,
+     2970
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0095.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0095.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "6c1336a95b4eda9161f75cea94df6b2e5473f634028572dea32acdce7fa7ddd6",
+   "reference_sha256": "163eb87cc223a6d27f08c50eb28945f53211a702c216ae0931fb97ac29e8bfde",
+   "page": "test_0095",
+   "id": "test_0095",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     0,
+     320
+    ],
+    [
+     320,
+     518
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0121.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0121.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "a58f91c2918297030e4103c347b270c5698bb9ac5300c98b184d4c857317e393",
+   "reference_sha256": "c4170517c4ae405b851047b8e665809fdcca743fe920b5db69ebbf2026bf2e15",
+   "page": "test_0121",
+   "id": "test_0121",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     0,
+     423
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/fp-grandstaff-test24/test_0127.png",
+   "reference": "data/ijcv_samples/fp-grandstaff-test24/test_0127.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "2b200f972c326b7915d7d27564ee93c595d60312a60d8e2bc384fb663d3f59af",
+   "reference_sha256": "179a9193ff037c1fa8e595a493fe0cc4069751b95a11b46dc5f9f07c33ff4f2d",
+   "page": "test_0127",
+   "id": "test_0127",
+   "dataset": "FP-GrandStaff",
+   "cuts": [
+    [
+     0,
+     450
+    ]
+   ]
+  }
+ ],
+ "Polish Scores": [
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0003.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0003.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "381fe7d8f8918b3852cdb97db1d31120dd113dde05b8292b71c323997ad37dcc",
+   "reference_sha256": "76010d4ee9730c132e64cab38f7204926f9a13e60a5595d7f9712dd9f64d535a",
+   "page": "test_0003",
+   "id": "test_0003",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     331,
+     668
+    ],
+    [
+     668,
+     1000
+    ],
+    [
+     1000,
+     1339
+    ],
+    [
+     1339,
+     1672
+    ],
+    [
+     1683,
+     2028
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0004.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0004.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "da5874c011592216347a4e527788745d0d19760a7bc716e21644bbc9aa5ea64c",
+   "reference_sha256": "46e2a92f7fb379d7c60dc0d14aa2998704dc722c34568d543fb37415d16b68c3",
+   "page": "test_0004",
+   "id": "test_0004",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     1,
+     372
+    ],
+    [
+     372,
+     706
+    ],
+    [
+     715,
+     1032
+    ],
+    [
+     1032,
+     1310
+    ],
+    [
+     1344,
+     1602
+    ],
+    [
+     1602,
+     1857
+    ],
+    [
+     1857,
+     2048
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0006.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0006.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "a343ce609323884e5fd9bd7e785539d4b33dcf12243d0803059ae2b521ceb854",
+   "reference_sha256": "f5e3747d60495437361bb2300b7ddfe2a81aa94f3481bc63449abf99e91bdbe9",
+   "page": "test_0006",
+   "id": "test_0006",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     75,
+     355
+    ],
+    [
+     359,
+     527
+    ],
+    [
+     527,
+     794
+    ],
+    [
+     794,
+     1079
+    ],
+    [
+     1079,
+     1347
+    ],
+    [
+     1347,
+     1620
+    ],
+    [
+     1620,
+     1898
+    ],
+    [
+     1898,
+     2052
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0007.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0007.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "58d3626a2c15b9d446c462068d111140c943750435e036265d2b8cc1dc36c922",
+   "reference_sha256": "f1f951b2af310ac0c711e2b46882742f099a00fa693f1aa74ac8ef56badc13b7",
+   "page": "test_0007",
+   "id": "test_0007",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     16,
+     372
+    ],
+    [
+     554,
+     988
+    ],
+    [
+     1077,
+     1497
+    ],
+    [
+     1600,
+     2005
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0009.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0009.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "e0ffca9741290aae445929ad3512f9b28e4808f52635b82588cbe70f93e6e049",
+   "reference_sha256": "6b3472e3f89927a7e71d6ab4098a7d8fc4e491fc5c046fc5965cc0e64269b178",
+   "page": "test_0009",
+   "id": "test_0009",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     63,
+     403
+    ],
+    [
+     429,
+     588
+    ],
+    [
+     588,
+     888
+    ],
+    [
+     888,
+     1211
+    ],
+    [
+     1211,
+     1506
+    ],
+    [
+     1506,
+     1707
+    ],
+    [
+     1707,
+     2025
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0012.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0012.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "c35cfdc2e7040fc4c4363adfc5537fdf953f42afb4719789caeba3663a4bb8c0",
+   "reference_sha256": "ee81837a780ded75717f544bc1931bd4d95108270808d9f16af0a7d17b09645e",
+   "page": "test_0012",
+   "id": "test_0012",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     37,
+     412
+    ],
+    [
+     421,
+     792
+    ],
+    [
+     824,
+     1193
+    ],
+    [
+     1224,
+     1582
+    ],
+    [
+     1624,
+     1993
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0013.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0013.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "8ffd8c800a76b487acae3a6de7e35b8456a19d92eaae5a256ad57a25eb48f685",
+   "reference_sha256": "e94061a532d2a8a52e4a6a223f2055c66edd3edeaf3f2708090ce5fba90ba891",
+   "page": "test_0013",
+   "id": "test_0013",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     47,
+     344
+    ],
+    [
+     344,
+     625
+    ],
+    [
+     625,
+     902
+    ],
+    [
+     902,
+     1182
+    ],
+    [
+     1182,
+     1458
+    ],
+    [
+     1458,
+     1727
+    ],
+    [
+     1727,
+     2021
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0014.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0014.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "717ecfc01539b9fff2cb6dbdebec815ee0bc9a0b79e8e13b10ea302a79bf2796",
+   "reference_sha256": "ed2e65f91714e715978ea9f7f291769dd47f0c875c2256d60f59816f63271472",
+   "page": "test_0014",
+   "id": "test_0014",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     3,
+     181
+    ],
+    [
+     181,
+     447
+    ],
+    [
+     447,
+     686
+    ],
+    [
+     686,
+     863
+    ],
+    [
+     882,
+     1163
+    ],
+    [
+     1163,
+     1458
+    ],
+    [
+     1458,
+     1739
+    ],
+    [
+     1739,
+     2025
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0017.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0017.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "5a074a45360467d48e8517c6932acebd3ccafacd4c8dda0a63f7e977aa1f200b",
+   "reference_sha256": "78e555c8559cd0f6e2224ae628905689d814e004aa1cd309f164baa0cb74e7a0",
+   "page": "test_0017",
+   "id": "test_0017",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     24,
+     326
+    ],
+    [
+     326,
+     616
+    ],
+    [
+     616,
+     902
+    ],
+    [
+     902,
+     1185
+    ],
+    [
+     1185,
+     1465
+    ],
+    [
+     1465,
+     1746
+    ],
+    [
+     1746,
+     2041
+    ]
+   ]
+  },
+  {
+   "image": "data/ijcv_samples/polish-scores-test24/test_0023.png",
+   "reference": "data/ijcv_samples/polish-scores-test24/test_0023.ekern.txt",
+   "format": "ekern",
+   "image_sha256": "cbcf1de005f0b086fea8ef9775ea76ad52a8cdb5cb7fdc1f01724487125565a7",
+   "reference_sha256": "d38ee395a1248b81c2a5dec8c7e31474fd7ea9bdcc5bc4b6fa68523dad8b876c",
+   "page": "test_0023",
+   "id": "test_0023",
+   "dataset": "Polish Scores",
+   "cuts": [
+    [
+     15,
+     398
+    ],
+    [
+     425,
+     809
+    ],
+    [
+     838,
+     1219
+    ],
+    [
+     1253,
+     1636
+    ],
+    [
+     1663,
+     2046
+    ]
+   ]
+  }
+ ]
+}

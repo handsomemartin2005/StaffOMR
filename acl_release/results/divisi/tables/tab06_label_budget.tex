@@ -1,0 +1,20 @@
+% !TeX root = ../main.tex
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Fixed} & \multicolumn{2}{c}{Full}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Pages & Sys. & Target & Mix & Target & Mix \\
+\midrule
+1 & 4 & 55.03 & \textbf{62.26} & 45.78 & \textbf{54.62} \\
+5 & 14 & 63.02 & \textbf{66.07} & 55.68 & \textbf{59.26} \\
+10 & 34 & 65.52 & \textbf{65.68} & 59.75 & \textbf{60.29} \\
+20 & 70 & 67.00 & \textbf{67.13} & \textbf{62.02} & 61.90 \\
+\bottomrule
+\end{tabular*}
+\caption{Event-F1 across target-label budgets and support settings.}
+\label{tab:budget}
+\end{table}

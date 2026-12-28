@@ -1,0 +1,29 @@
+% !TeX root = ../main.tex
+\begin{table*}[!tp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+\multirow{2}{*}{Dataset} & \multirow{2}{*}{Model}
+ & \multicolumn{2}{c}{Event-F1 $\uparrow$} & \multicolumn{2}{c}{LMX SER $\downarrow$}
+ & Params $\downarrow$ \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+ & & 0-shot & 5-shot & 0-shot & 5-shot & (M) \\
+\midrule
+\multirow{2}{*}{\textbf{OLiMPiC}} & Single-branch CNN & 61.10 & 65.99 & 72.40 & 72.06 & \textbf{0.357} \\
+ & Divisi & \textbf{65.57} & \textbf{70.66} & \textbf{72.07} & \textbf{71.60} & 0.393 \\
+\midrule
+\multirow{2}{*}{\textbf{DoReMi}} & Single-branch CNN & 57.94 & 55.30 & 66.37 & \textbf{64.84} & \textbf{0.357} \\
+ & Divisi & \textbf{63.26} & \textbf{61.15} & \textbf{66.03} & 65.62 & 0.393 \\
+\midrule
+\multirow{2}{*}{\textbf{Ko\v{z}eluh}} & Single-branch CNN & 71.85 & 71.18 & 71.22 & 71.77 & \textbf{0.357} \\
+ & Divisi & \textbf{74.06} & \textbf{72.81} & \textbf{70.51} & \textbf{71.08} & 0.393 \\
+\midrule
+\multirow{2}{*}{OLiMPiC (407)} & Single-branch CNN & 56.44 & 59.62 & 71.58 & 71.80 & \textbf{0.357} \\
+ & Divisi & \textbf{58.97} & \textbf{63.68} & \textbf{70.85} & \textbf{71.06} & 0.393 \\
+\bottomrule
+\end{tabular*}
+\caption{Single- and dual-branch results across target datasets.}
+\label{tab:readout-targets}
+\end{table*}

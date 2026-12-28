@@ -1,0 +1,25 @@
+\begin{table}[!t]
+\centering
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{10 pages} & \multicolumn{2}{c}{407 pages}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Readout & Repeat & Simul. & Repeat & Simul.\\
+\midrule
+CNN & \textbf{66.84} & \textbf{67.51} & 61.66 & 60.99\\
+ConvNeXt-lite & 63.11 & 62.26 & 56.67 & 56.22\\
+Mean before SEI & 62.60 & 64.01 & 61.70 & 60.36\\
+Mean after SEI & 65.55 & 65.18 & 62.82 & 60.84\\
+Dual CNN & \textbf{66.84} & 64.59 & 64.33 & 62.24\\
+Dual ConvNeXt-lite & 56.81 & 56.03 & 55.88 & 54.27\\
+Swapped branches & 57.84 & 52.14 & 54.43 & 52.93\\
+Divisi & 66.07 & 64.40 & \textbf{65.26} & \textbf{63.33}\\
+\midrule
+Matched notes & 778 & 514 & 41,690 & 25,271\\
+\bottomrule
+\end{tabular*}
+\caption{Joint accuracy on repeated-pitch and simultaneous-note subsets.}
+\label{tab:binding-groups}
+\end{table}

@@ -1,0 +1,19 @@
+{
+ "driver": "8b0248e087534dd580036f2320d04530eb920976362b781d11ab95ad4efd43d3",
+ "panels": "20e042262fc543c5d86c79638678a6ca248268ab77b572a8fe4aa59d8106d579",
+ "weights": {
+  "grammar": "51a6614946171dcaeab6f1c1a0482d0e8d9d73527726b205f2deac14fc400466",
+  "grammar_modern": "30751564117405346599d59aa4b4f35a188f0fa667aef2bdc8d7527bb7f30749",
+  "shared": "255a327ffe24a7c04441508418b15b437e8f7d33d7e56b39abcf0df9c2092f86",
+  "late_mean": "9f589bc81f0b72ac9310cf87ef5b5863983d03702bbc2f3f45050657e9dde403",
+  "swap": "b0e860f982197d239189a25e9351c536e1be829a5150120df5744ee17b1aa536",
+  "cnn_cnn": "a9ea5fa91cf74018fa38b22f3a443ba35453012dd88587b94d7d294826b5251b",
+  "modern_modern": "b893029908fc830d3e658cb67850323585bd9cd7511df1bacbf06b597c6f1e2c",
+  "dual": "57ace430fd8cb03d459c53270b2bd67adad03de756a7624deb779275605b5227"
+ },
+ "manifest": "4494c3f8efd9d91278b98053d97ee9a67a978cd3d8f37a7d25541c8515a3785e",
+ "centers": "RT-DETR-L five-page single-view, source-validation threshold 0.35",
+ "threshold": 0.35,
+ "support_pages": 5,
+ "attention": "all retained candidates per tile"
+}

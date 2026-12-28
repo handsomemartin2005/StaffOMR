@@ -1,0 +1,580 @@
+[
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6115317/p1-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6115317/p1-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "a0f205e32acfa04ceae6ed81131dc44da4944ba3b242bcf833fc069400ecbc71",
+    "reference_sha256": "742fa57650b687a95cb61a83574d3833c50e88571f77eebcd9870047d884b252",
+    "id": "i030",
+    "page": "samples_6115317_p1",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6115317_p1\\p1-s1.json",
+    "document": "6115317",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6115317/p1-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6115317/p1-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "6fdeab48367b45342abb7c5edac4aadcbc7cb73dfde003230d72c8d57dae8a41",
+    "reference_sha256": "b5377c5dcd162cd588511d20e82911ad27a4447e340f53e0a24872c6d325c274",
+    "id": "i031",
+    "page": "samples_6115317_p1",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6115317_p1\\p1-s2.json",
+    "document": "6115317",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6115317/p1-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6115317/p1-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "ca0ee187439b13e97c00c039b7f1699aba74dca49821e1477fa261c74a639912",
+    "reference_sha256": "35cce8aac9a285b464a61571586e0da90bee3daf94df3f2739a4b6a96d93776b",
+    "id": "i032",
+    "page": "samples_6115317_p1",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6115317_p1\\p1-s3.json",
+    "document": "6115317",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6209605/p2-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6209605/p2-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "1016ca226b65d07805cd6d20db06bcfd0f02c6db45f98dfd17c24a8671e17178",
+    "reference_sha256": "ba26e9c7f62071a23b5c8b697063b3391b8defdc0d85aab7d0a355b09ead8ea6",
+    "id": "i033",
+    "page": "samples_6209605_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6209605_p2\\p2-s1.json",
+    "document": "6209605",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6209605/p2-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6209605/p2-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "ced278435a9a7f26ba5b9f2ca0931763667cd71e757ed9d782ae69485f10b1b2",
+    "reference_sha256": "9817820398e221f13f3d0b5b8f18743c2943c5ad39d552b4b72b349e66b4897b",
+    "id": "i034",
+    "page": "samples_6209605_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6209605_p2\\p2-s2.json",
+    "document": "6209605",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6209605/p2-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6209605/p2-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "e336edf54ef8dcc615e682abb3b737bd04c192960ca699c6429685484652ad5e",
+    "reference_sha256": "93ecd1a09c5f4043768d785f162425b25a2e21ce5d76576c3bb05ca0985e117c",
+    "id": "i035",
+    "page": "samples_6209605_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6209605_p2\\p2-s3.json",
+    "document": "6209605",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6209605/p2-s4.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6209605/p2-s4.musicxml",
+    "format": "xml",
+    "image_sha256": "a81b61384e06323bb00b7530ae58632408ceaec073ebb2357183b84fce33761c",
+    "reference_sha256": "fa62af1d1dde453064825fcaeaf52c579915e14676528323c22b2450d539c4a0",
+    "id": "i036",
+    "page": "samples_6209605_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6209605_p2\\p2-s4.json",
+    "document": "6209605",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6209607/p1-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6209607/p1-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "cfab1329742e4ece8b9da41b485231647223d98b9e6ef66419d62d65b2444c51",
+    "reference_sha256": "15054d829155f133de458bb72cab2852c2798cb8707a40614d0e0cb527f5d913",
+    "id": "i037",
+    "page": "samples_6209607_p1",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6209607_p1\\p1-s1.json",
+    "document": "6209607",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6209607/p1-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6209607/p1-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "f0f6208a3abca0abba9d943b4b3a6c6de369b1244d0d0663832bd08e38494659",
+    "reference_sha256": "28700dbc775143880ebd28695d3197b479ce863f5a763ce92e54386dae28a354",
+    "id": "i038",
+    "page": "samples_6209607_p1",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6209607_p1\\p1-s2.json",
+    "document": "6209607",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6209607/p1-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6209607/p1-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "b0ee18a73dcc50c49d6e54af598eba179499e2af6ba3d58df3dc1ca25c174dc3",
+    "reference_sha256": "544d9327590d229bad37a1dcb95228120c74b8e8808ec7e0716a1c01952c1775",
+    "id": "i039",
+    "page": "samples_6209607_p1",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6209607_p1\\p1-s3.json",
+    "document": "6209607",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6302395/p8-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6302395/p8-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "624c7b1dcaf412add28fb46c0121ddc705d672dad4261832f3ccfca2956373f0",
+    "reference_sha256": "1abacb5fe76ab73e1b1bce54740737748f23bb9bdb3593437f92cb8adf87811c",
+    "id": "i040",
+    "page": "samples_6302395_p8",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6302395_p8\\p8-s1.json",
+    "document": "6302395",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6302395/p8-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6302395/p8-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "b6b64ed1b7f26f0708bb6cc6d73a8aab0baba45a4d695cf6663a14efdee45ac3",
+    "reference_sha256": "eca2e524ebd2f28ade68ded5e962cc21c4cd1c112220baa1238079e7ba86033b",
+    "id": "i041",
+    "page": "samples_6302395_p8",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6302395_p8\\p8-s2.json",
+    "document": "6302395",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6302395/p8-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6302395/p8-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "d113b22a149ecff2fe09d3eda5e10b9b2f8e42d03a364770e48ea97f4260ff65",
+    "reference_sha256": "a730791e1b94535dcba93715b3761a044b7009a83d95683f10cb8218c52fad36",
+    "id": "i042",
+    "page": "samples_6302395_p8",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6302395_p8\\p8-s3.json",
+    "document": "6302395",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "ab0ce207d28b582824b363f54600dd7109a1a06a47cc39563ce275b032848ac3",
+    "reference_sha256": "90321230ded4ef358f155bd38f9da06ef6c1b385ad6cf0f91067776647defb7a",
+    "id": "i043",
+    "page": "samples_6378373_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6378373_p2\\p2-s1.json",
+    "document": "6378373",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "a3b6e22a92acbc567854566f62df60ac4d25bdf8c78d54c7ee0cb3cfb9d55fa7",
+    "reference_sha256": "2afcaf10aeda4edf57e9de46a67620a4f2dc94e701db27a02628f2c8535c7b40",
+    "id": "i044",
+    "page": "samples_6378373_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6378373_p2\\p2-s2.json",
+    "document": "6378373",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "675222385933b210ba1edba320e6807e4082d031cc97eff2006c6f879df6f1c2",
+    "reference_sha256": "65d94248520b1267e2238b45838d71ca27a22ad7014e29e76df7415caf565f94",
+    "id": "i045",
+    "page": "samples_6378373_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6378373_p2\\p2-s3.json",
+    "document": "6378373",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s4.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6378373/p2-s4.musicxml",
+    "format": "xml",
+    "image_sha256": "2573bd023f958655a83a6b35560f9074889e5497290a739c93b6072a224a4b69",
+    "reference_sha256": "ffae95ad2ade3e6c71d7bd59ff1dec103c4290cfdb730c85762c35f3d6019dcf",
+    "id": "i046",
+    "page": "samples_6378373_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6378373_p2\\p2-s4.json",
+    "document": "6378373",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "a1c064058dda1a3c8683f7beb222fbc780b89e3aee6a64550cca0961d3b8d4bc",
+    "reference_sha256": "4b2eb2dcaf887b7de1c64afc3e02215289e8771570bb7a0a0c5a26746cfc0c4a",
+    "id": "i047",
+    "page": "samples_6447342_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6447342_p2\\p2-s1.json",
+    "document": "6447342",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "2c8704c94d74d10e0185203c81957922c752a5937abf0f3b2bd90c6d4527219a",
+    "reference_sha256": "1af01cc0c3de7ba92de06b3dbadac1977b2ab9bdcae180340462fbc0cc8a7387",
+    "id": "i048",
+    "page": "samples_6447342_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6447342_p2\\p2-s2.json",
+    "document": "6447342",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "683c454398d34c349db765b92ee784b35b5a7e1977cd825557dc185442f6efea",
+    "reference_sha256": "a2a21ad91b838ff0f7add39705433c7c57ec4c5372362d51ea6c7d2be697c4e0",
+    "id": "i049",
+    "page": "samples_6447342_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6447342_p2\\p2-s3.json",
+    "document": "6447342",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s4.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6447342/p2-s4.musicxml",
+    "format": "xml",
+    "image_sha256": "3be5ea553d8bc027ee23a9b64bfa4f950d5f82e0f10d66563238025838d8eafa",
+    "reference_sha256": "5d313c79bfbc432473b4744d74b27d3f2a628d61e23b96a0d95d90a461d2c9fa",
+    "id": "i050",
+    "page": "samples_6447342_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6447342_p2\\p2-s4.json",
+    "document": "6447342",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p13-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p13-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "afbe5a057e08b8e826a2fde077b35c396a9931edaa962bab274fd074b4a30cbd",
+    "reference_sha256": "9cdf0f0d925f046d31d7f0c24aeaf9ac1d3f9a7ffcc1822a2e724574229f94cc",
+    "id": "i051",
+    "page": "samples_6482032_p13",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p13\\p13-s1.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p13-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p13-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "2037086802ecb99a9be5b580c55113316c8aa6e3f3e11a520dfb9fbf54fbd243",
+    "reference_sha256": "efc335f460b4fec855dc884a12841b9c3ca14b31b86f25a6ac59b436e4ebbe3e",
+    "id": "i052",
+    "page": "samples_6482032_p13",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p13\\p13-s2.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p13-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p13-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "bbf70a62bbca720008cb321cd8e94ca3abbaa66c3134da5be303af3c1d3d8250",
+    "reference_sha256": "494fe642e69d82a978d2d02db70fec031505e83e9ad6925fe37c23e5b369feab",
+    "id": "i053",
+    "page": "samples_6482032_p13",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p13\\p13-s3.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p32-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p32-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "b18c82e9333b507517ea7c2902465d6dce120d12ba3cb17cd39c8e1127314712",
+    "reference_sha256": "88363a4fe5ccf83efca7a6e61bf7f7e5cdd31235954c477e7eed92227bd461c9",
+    "id": "i054",
+    "page": "samples_6482032_p32",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p32\\p32-s1.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p32-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p32-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "9a8976491682315945f7e8c44cf41919ea6f5d49a0c457f65a479bc21d9eeffc",
+    "reference_sha256": "256dc71c7f41b1f6b82eb9102e1f160a7430b3a54784019716c5ae2c97575e84",
+    "id": "i055",
+    "page": "samples_6482032_p32",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p32\\p32-s2.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p32-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p32-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "4ad448abe17702d683c1668792af34355eba4f95a2592b11020b6bf107c0ded3",
+    "reference_sha256": "57e801b73816ffebefd2c529c4e64a8408e01af23414c740d4807e9af258182e",
+    "id": "i056",
+    "page": "samples_6482032_p32",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p32\\p32-s3.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p34-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p34-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "121689f508ca3269f9fe2f1e688b82d7d67138fd44b4e3972a3d0d751e178764",
+    "reference_sha256": "ce6c4528b19b79cebbf61edc022664cee27a8c8b5046d9e37190b4576ca68b72",
+    "id": "i057",
+    "page": "samples_6482032_p34",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p34\\p34-s1.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p34-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p34-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "aa665af9916720ba4ff03399cdf35bbc225e036a74af01a3bcb7a22277ff6f3a",
+    "reference_sha256": "e291e57415d16a250b9ea411949386b20994e411f7d84426be4a6b6f735f8ddd",
+    "id": "i058",
+    "page": "samples_6482032_p34",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p34\\p34-s2.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p34-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/6482032/p34-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "581c1dbf9d6c301d1f996d5e5e54de157285fb6ae27f4e326174b91e7b0932e5",
+    "reference_sha256": "6560af3696be60df4dda663119f6536593e5b92a7edf729614a8c5c12eb3945c",
+    "id": "i059",
+    "page": "samples_6482032_p34",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_6482032_p34\\p34-s3.json",
+    "document": "6482032",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/7086632/p2-s1.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/7086632/p2-s1.musicxml",
+    "format": "xml",
+    "image_sha256": "8a7c3df287e14802920c5b88758e9b1f4e91e613c027d55d105270396724df98",
+    "reference_sha256": "30fa35c97c1cb5253f404546d00524b8a6a68c6374714378f5802e3d134bc8c8",
+    "id": "i060",
+    "page": "samples_7086632_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_7086632_p2\\p2-s1.json",
+    "document": "7086632",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/7086632/p2-s2.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/7086632/p2-s2.musicxml",
+    "format": "xml",
+    "image_sha256": "f642c682714a5333ebfd42582ad644c0183e136a6fd5b7b5f4cad4a8e9eaccf6",
+    "reference_sha256": "6f0dd3e38138c44bcf98fc29735a4785fcfa06fd00261a1467846ce17c728f12",
+    "id": "i061",
+    "page": "samples_7086632_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_7086632_p2\\p2-s2.json",
+    "document": "7086632",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/7086632/p2-s3.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/7086632/p2-s3.musicxml",
+    "format": "xml",
+    "image_sha256": "3c367d39dfb9520518adb7ff533e5fe661d2f6c58b06edc43f868883c3a832a0",
+    "reference_sha256": "043b8e15a24192d47d1bcae4181a038444e0d82896fa97e8de5edb6c8916fabf",
+    "id": "i062",
+    "page": "samples_7086632_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_7086632_p2\\p2-s3.json",
+    "document": "7086632",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  },
+  {
+    "image": ".local-tools/olimpic-1.0-synthetic/samples/7086632/p2-s4.png",
+    "reference": ".local-tools/olimpic-1.0-synthetic/samples/7086632/p2-s4.musicxml",
+    "format": "xml",
+    "image_sha256": "4ca463183c7eaa8becab492298d5a4a0dc6a8908a88d96f68c3663eefc9ebfa4",
+    "reference_sha256": "a37dcf84e7e0a338ff98858d06bee3ef3f31dd64ee830374b69563050bb8174b",
+    "id": "i063",
+    "page": "samples_7086632_p2",
+    "dataset": "OLiMPiC",
+    "unit": "source page, distributed systems",
+    "cache": "outputs\\staff_query_ten\\selective_base\\predictions\\OLiMPiC\\samples_7086632_p2\\p2-s4.json",
+    "document": "7086632",
+    "models": [
+      "SMT"
+    ],
+    "smoke": false
+  }
+]

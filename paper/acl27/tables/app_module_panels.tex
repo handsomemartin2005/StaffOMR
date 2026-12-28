@@ -1,0 +1,45 @@
+% !TeX root = ../main.tex
+\begin{table*}[!tp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{0-shot} & \multicolumn{3}{c}{5-shot} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Panel (pages) & Configuration & Pitch & Duration & Event & Pitch & Duration & Event \\
+\midrule
+Fixed (10) & Divisi & 74.37 & 87.13 & 65.57 & \textbf{77.10} & 90.55 & \textbf{70.66} \\
+ & w/o MAHS & \textbf{76.48} & 89.04 & \textbf{68.01} & 76.59 & 89.23 & 68.36 \\
+ & w/o SEI attention & 71.73 & \textbf{89.27} & 64.08 & 75.63 & \textbf{91.48} & 68.85 \\
+ & w/o DPGL prior & 65.89 & 87.61 & 59.05 & 72.30 & 88.73 & 65.92 \\
+ & w/o HVSM retrieval & 67.55 & 86.80 & 59.30 & 70.93 & 90.55 & 65.19 \\
+\midrule
+Additional (50) & Divisi & \textbf{69.48} & 78.79 & 56.41 & \textbf{74.63} & \textbf{80.94} & \textbf{61.51} \\
+ & w/o MAHS & 69.41 & \textbf{80.59} & \textbf{57.50} & 74.43 & 80.20 & 60.93 \\
+ & w/o SEI attention & 66.85 & 79.23 & 53.93 & 73.80 & 80.69 & 60.30 \\
+ & w/o DPGL prior & 62.02 & 79.82 & 51.17 & 66.94 & 79.90 & 55.13 \\
+ & w/o HVSM retrieval & 61.88 & 78.73 & 49.67 & 66.04 & \textbf{80.94} & 54.28 \\
+\midrule
+New works (116) & Divisi & 70.31 & 81.19 & 58.16 & \textbf{76.02} & \textbf{82.69} & \textbf{64.05} \\
+ & w/o MAHS & \textbf{70.82} & \textbf{82.71} & \textbf{59.18} & 75.42 & 81.95 & 63.02 \\
+ & w/o SEI attention & 67.69 & 81.44 & 55.27 & 75.14 & 81.34 & 61.26 \\
+ & w/o DPGL prior & 64.72 & 81.45 & 53.36 & 68.35 & 81.01 & 56.77 \\
+ & w/o HVSM retrieval & 63.43 & 81.18 & 51.96 & 68.85 & \textbf{82.69} & 57.31 \\
+\midrule
+Remaining (231) & Divisi & 70.15 & 83.39 & 59.92 & 73.30 & \textbf{85.62} & \textbf{63.77} \\
+ & w/o MAHS & \textbf{70.49} & \textbf{85.09} & \textbf{60.81} & 72.90 & 84.65 & 62.80 \\
+ & w/o SEI attention & 69.62 & 83.98 & 59.10 & \textbf{73.87} & 84.99 & 63.31 \\
+ & w/o DPGL prior & 64.94 & 84.02 & 56.03 & 67.76 & 84.38 & 58.98 \\
+ & w/o HVSM retrieval & 62.89 & 83.36 & 53.55 & 65.97 & \textbf{85.62} & 57.38 \\
+\midrule
+Full (407) & Divisi & 70.19 & 82.10 & 58.97 & \textbf{74.44} & \textbf{84.11} & \textbf{63.68} \\
+ & w/o MAHS & \textbf{70.56} & \textbf{83.76} & \textbf{59.96} & 74.01 & 83.24 & 62.72 \\
+ & w/o SEI attention & 68.65 & 82.59 & 57.23 & 74.31 & 83.33 & 62.33 \\
+ & w/o DPGL prior & 64.49 & 82.67 & 54.55 & 67.93 & 82.74 & 57.86 \\
+ & w/o HVSM retrieval & 63.02 & 82.07 & 52.60 & 67.02 & \textbf{84.11} & 57.08 \\
+\bottomrule
+\end{tabular*}
+\caption{Module ablations on four disjoint OLiMPiC subsets and the full test set. Each column reports F1. Bold marks the best score within each panel and label budget.}
+\label{tab:app-module-panels}
+\end{table*}

@@ -1,0 +1,638 @@
+{
+  "dual": [
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1762,
+        "matches": 1103,
+        "pitch_matches": 1277,
+        "duration_matches": 1541,
+        "event_f1": 61.96629213483146,
+        "pitch_f1": 71.74157303370787,
+        "duration_f1": 86.57303370786516
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 13118,
+        "matches": 7044,
+        "pitch_matches": 8759,
+        "duration_matches": 10179,
+        "event_f1": 53.98942285582893,
+        "pitch_f1": 67.13420709741703,
+        "duration_f1": 78.01793515750747
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 30703,
+        "matches": 16958,
+        "pitch_matches": 20936,
+        "duration_matches": 24880,
+        "event_f1": 54.78009464894287,
+        "pitch_f1": 67.63038457189928,
+        "duration_f1": 80.37084295705264
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 48987,
+        "matches": 28069,
+        "pitch_matches": 33336,
+        "duration_matches": 40326,
+        "event_f1": 57.06705160004879,
+        "pitch_f1": 67.77538323913309,
+        "duration_f1": 81.98674419550278
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 94570,
+        "matches": 53174,
+        "pitch_matches": 64308,
+        "duration_matches": 76926,
+        "event_f1": 55.990607510832426,
+        "pitch_f1": 67.71437145609906,
+        "duration_f1": 81.00074234359452
+      }
+    },
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1769,
+        "matches": 1124,
+        "pitch_matches": 1284,
+        "duration_matches": 1558,
+        "event_f1": 63.02214746285394,
+        "pitch_f1": 71.9932716568545,
+        "duration_f1": 87.35632183908046
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 13070,
+        "matches": 6977,
+        "pitch_matches": 8884,
+        "duration_matches": 10091,
+        "event_f1": 53.57444521231667,
+        "pitch_f1": 68.21776856331107,
+        "duration_f1": 77.48598633187437
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 30681,
+        "matches": 16910,
+        "pitch_matches": 21280,
+        "duration_matches": 24448,
+        "event_f1": 54.644455575124006,
+        "pitch_f1": 68.76605645408864,
+        "duration_f1": 79.00340921943416
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 48956,
+        "matches": 27842,
+        "pitch_matches": 33271,
+        "duration_matches": 40428,
+        "event_f1": 56.62338190581751,
+        "pitch_f1": 67.66455496690088,
+        "duration_f1": 82.22003030272217
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 94476,
+        "matches": 52853,
+        "pitch_matches": 64719,
+        "duration_matches": 76525,
+        "event_f1": 55.680160130632885,
+        "pitch_f1": 68.18088440569939,
+        "duration_f1": 80.61839922041665
+      }
+    }
+  ],
+  "duration_resnet_sr": [
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 2248,
+        "matches": 1232,
+        "pitch_matches": 1390,
+        "duration_matches": 1647,
+        "event_f1": 60.89965397923876,
+        "pitch_f1": 68.70983687592684,
+        "duration_f1": 81.41374196737519
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 16299,
+        "matches": 7574,
+        "pitch_matches": 9396,
+        "duration_matches": 10856,
+        "event_f1": 51.74380871050384,
+        "pitch_f1": 64.19128949615713,
+        "duration_f1": 74.16567036720751
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 38941,
+        "matches": 18400,
+        "pitch_matches": 22587,
+        "duration_matches": 26444,
+        "event_f1": 52.45826859203718,
+        "pitch_f1": 64.3953756895839,
+        "duration_f1": 75.39165514390386
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 60875,
+        "matches": 29808,
+        "pitch_matches": 35321,
+        "duration_matches": 42746,
+        "event_f1": 54.068565209504804,
+        "pitch_f1": 64.06856520950481,
+        "duration_f1": 77.53673136223472
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 118363,
+        "matches": 57014,
+        "pitch_matches": 68694,
+        "duration_matches": 81693,
+        "event_f1": 53.35092545805027,
+        "pitch_f1": 64.28050081410365,
+        "duration_f1": 76.44433215428667
+      }
+    },
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 2043,
+        "matches": 1164,
+        "pitch_matches": 1315,
+        "duration_matches": 1647,
+        "event_f1": 60.60921634990888,
+        "pitch_f1": 68.47175214787816,
+        "duration_f1": 85.75891694871127
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 14529,
+        "matches": 7156,
+        "pitch_matches": 9050,
+        "duration_matches": 10485,
+        "event_f1": 52.03417560443556,
+        "pitch_f1": 65.80621705144519,
+        "duration_f1": 76.24068351208871
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 34607,
+        "matches": 17285,
+        "pitch_matches": 21853,
+        "duration_matches": 25475,
+        "event_f1": 52.52442378108999,
+        "pitch_f1": 66.4053360074145,
+        "duration_f1": 77.41161098196514
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 55677,
+        "matches": 28105,
+        "pitch_matches": 33953,
+        "duration_matches": 42144,
+        "event_f1": 53.50174182863452,
+        "pitch_f1": 64.63421598675068,
+        "duration_f1": 80.22691363195065
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 106856,
+        "matches": 53710,
+        "pitch_matches": 66171,
+        "duration_matches": 79751,
+        "event_f1": 53.119050562492276,
+        "pitch_f1": 65.44294721226356,
+        "duration_f1": 78.87353195697861
+      }
+    }
+  ],
+  "duration_convnext_sr": [
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1790,
+        "matches": 1089,
+        "pitch_matches": 1327,
+        "duration_matches": 1499,
+        "event_f1": 60.702341137123746,
+        "pitch_f1": 73.96878483835006,
+        "duration_f1": 83.55629877369007
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 13404,
+        "matches": 6882,
+        "pitch_matches": 8936,
+        "duration_matches": 10128,
+        "event_f1": 52.17589082638362,
+        "pitch_f1": 67.74829416224412,
+        "duration_f1": 76.78544351781653
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 31554,
+        "matches": 16769,
+        "pitch_matches": 21657,
+        "duration_matches": 24657,
+        "event_f1": 53.43509017908355,
+        "pitch_f1": 69.01089796698744,
+        "duration_f1": 78.57051813141291
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 49699,
+        "matches": 26939,
+        "pitch_matches": 33899,
+        "duration_matches": 39597,
+        "event_f1": 54.37608493803238,
+        "pitch_f1": 68.42477090145735,
+        "duration_f1": 79.92612328933026
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 96447,
+        "matches": 51679,
+        "pitch_matches": 65819,
+        "duration_matches": 75881,
+        "event_f1": 53.88393043333194,
+        "pitch_f1": 68.62722609167119,
+        "duration_f1": 79.11853025816407
+      }
+    },
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1777,
+        "matches": 1115,
+        "pitch_matches": 1284,
+        "duration_matches": 1559,
+        "event_f1": 62.37762237762238,
+        "pitch_f1": 71.83216783216783,
+        "duration_f1": 87.21678321678321
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 13035,
+        "matches": 6850,
+        "pitch_matches": 8982,
+        "duration_matches": 9810,
+        "event_f1": 52.67002422052209,
+        "pitch_f1": 69.06308869324516,
+        "duration_f1": 75.42962592749221
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 30713,
+        "matches": 16901,
+        "pitch_matches": 21814,
+        "duration_matches": 23929,
+        "event_f1": 54.58714855546405,
+        "pitch_f1": 70.45524280154385,
+        "duration_f1": 77.28630718795924
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 48991,
+        "matches": 27188,
+        "pitch_matches": 33732,
+        "duration_matches": 39479,
+        "event_f1": 55.27364397820607,
+        "pitch_f1": 68.57770187850696,
+        "duration_f1": 80.26144588110921
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 94516,
+        "matches": 52054,
+        "pitch_matches": 65812,
+        "duration_matches": 74777,
+        "event_f1": 54.82686889433078,
+        "pitch_f1": 69.31774495089132,
+        "duration_f1": 78.76030228822708
+      }
+    }
+  ],
+  "pitch_resnet_sr": [
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1837,
+        "matches": 1123,
+        "pitch_matches": 1295,
+        "duration_matches": 1559,
+        "event_f1": 61.788170563961486,
+        "pitch_f1": 71.25171939477303,
+        "duration_f1": 85.77716643741402
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 13716,
+        "matches": 7394,
+        "pitch_matches": 9319,
+        "duration_matches": 10371,
+        "event_f1": 55.4023677506369,
+        "pitch_f1": 69.82616514311404,
+        "duration_f1": 77.70867675708077
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 32540,
+        "matches": 17759,
+        "pitch_matches": 22347,
+        "duration_matches": 25107,
+        "event_f1": 55.714509803921565,
+        "pitch_f1": 70.10823529411765,
+        "duration_f1": 78.76705882352941
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 50852,
+        "matches": 28620,
+        "pitch_matches": 34668,
+        "duration_matches": 40522,
+        "event_f1": 57.104661951175714,
+        "pitch_f1": 69.17206221255624,
+        "duration_f1": 80.85237985973244
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 98945,
+        "matches": 54896,
+        "pitch_matches": 67629,
+        "duration_matches": 77559,
+        "event_f1": 56.50236215609786,
+        "pitch_f1": 69.607954136089,
+        "duration_f1": 79.82852496474779
+      }
+    },
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1749,
+        "matches": 1094,
+        "pitch_matches": 1292,
+        "duration_matches": 1539,
+        "event_f1": 61.68593177332957,
+        "pitch_f1": 72.8502960248097,
+        "duration_f1": 86.77755850014097
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 12706,
+        "matches": 7221,
+        "pitch_matches": 9150,
+        "duration_matches": 10027,
+        "event_f1": 56.23393816680944,
+        "pitch_f1": 71.25613269994548,
+        "duration_f1": 78.08581886145939
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 29896,
+        "matches": 17235,
+        "pitch_matches": 21915,
+        "duration_matches": 23795,
+        "event_f1": 56.410172487153474,
+        "pitch_f1": 71.72781723562335,
+        "duration_f1": 77.88105914312834
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 47789,
+        "matches": 28441,
+        "pitch_matches": 34419,
+        "duration_matches": 39753,
+        "event_f1": 58.536233972050134,
+        "pitch_f1": 70.83993660855785,
+        "duration_f1": 81.81818181818181
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 92140,
+        "matches": 53991,
+        "pitch_matches": 66776,
+        "duration_matches": 75114,
+        "event_f1": 57.587635793481915,
+        "pitch_f1": 71.22431456623416,
+        "duration_f1": 80.1177543477913
+      }
+    }
+  ],
+  "local_patch_sr": [
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1885,
+        "matches": 1176,
+        "pitch_matches": 1392,
+        "duration_matches": 1529,
+        "event_f1": 63.86098289437958,
+        "pitch_f1": 75.59055118110236,
+        "duration_f1": 83.03013847407006
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 14405,
+        "matches": 7042,
+        "pitch_matches": 9193,
+        "duration_matches": 10065,
+        "event_f1": 51.43712793542968,
+        "pitch_f1": 67.14875278477777,
+        "duration_f1": 73.51813301194258
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 34278,
+        "matches": 17512,
+        "pitch_matches": 22519,
+        "duration_matches": 25145,
+        "event_f1": 53.481553872465184,
+        "pitch_f1": 68.77290495968727,
+        "duration_f1": 76.79269484485707
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 52756,
+        "matches": 28201,
+        "pitch_matches": 35020,
+        "duration_matches": 40190,
+        "event_f1": 55.21974525410951,
+        "pitch_f1": 68.57187613201359,
+        "duration_f1": 78.6951371143811
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 103324,
+        "matches": 53931,
+        "pitch_matches": 68124,
+        "duration_matches": 76929,
+        "event_f1": 54.28575742477088,
+        "pitch_f1": 68.57211879633404,
+        "duration_f1": 77.43503797315456
+      }
+    },
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1796,
+        "matches": 1094,
+        "pitch_matches": 1298,
+        "duration_matches": 1553,
+        "event_f1": 60.87924318308291,
+        "pitch_f1": 72.23149693934334,
+        "duration_f1": 86.42181413466889
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 13331,
+        "matches": 6833,
+        "pitch_matches": 9056,
+        "duration_matches": 9727,
+        "event_f1": 51.9481506823279,
+        "pitch_f1": 68.84859543087391,
+        "duration_f1": 73.94989926635496
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 31240,
+        "matches": 16389,
+        "pitch_matches": 21573,
+        "duration_matches": 23612,
+        "event_f1": 52.48678943154523,
+        "pitch_f1": 69.0888710968775,
+        "duration_f1": 75.61889511609287
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 49389,
+        "matches": 27274,
+        "pitch_matches": 33998,
+        "duration_matches": 39058,
+        "event_f1": 55.22505922611214,
+        "pitch_f1": 68.83997813189706,
+        "duration_f1": 79.08558932512605
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 95756,
+        "matches": 51590,
+        "pitch_matches": 65925,
+        "duration_matches": 73950,
+        "event_f1": 53.985611510791365,
+        "pitch_f1": 68.98626553302812,
+        "duration_f1": 77.3839110529758
+      }
+    }
+  ],
+  "stem_patch_sr": [
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1887,
+        "matches": 1201,
+        "pitch_matches": 1332,
+        "duration_matches": 1637,
+        "event_f1": 65.1831750339213,
+        "pitch_f1": 72.29308005427409,
+        "duration_f1": 88.84667571234735
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 14009,
+        "matches": 7486,
+        "pitch_matches": 9119,
+        "duration_matches": 10741,
+        "event_f1": 55.482675560496574,
+        "pitch_f1": 67.58569575690198,
+        "duration_f1": 79.60718917917362
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 33720,
+        "matches": 18882,
+        "pitch_matches": 22737,
+        "duration_matches": 26525,
+        "event_f1": 58.16109656553211,
+        "pitch_f1": 70.03542276297551,
+        "duration_f1": 81.70337286308332
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 51904,
+        "matches": 30002,
+        "pitch_matches": 34738,
+        "duration_matches": 42606,
+        "event_f1": 59.24039135542853,
+        "pitch_f1": 68.5918510400932,
+        "duration_f1": 84.12759529662648
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 101520,
+        "matches": 57571,
+        "pitch_matches": 67926,
+        "duration_matches": 81509,
+        "event_f1": 58.48066677163275,
+        "pitch_f1": 68.99928386044928,
+        "duration_f1": 82.79690587082061
+      }
+    },
+    {
+      "main": {
+        "reference": 1798,
+        "predicted": 1752,
+        "matches": 1097,
+        "pitch_matches": 1239,
+        "duration_matches": 1590,
+        "event_f1": 61.80281690140845,
+        "pitch_f1": 69.80281690140845,
+        "duration_f1": 89.5774647887324
+      },
+      "extra": {
+        "reference": 12976,
+        "predicted": 12935,
+        "matches": 7206,
+        "pitch_matches": 8992,
+        "duration_matches": 10211,
+        "event_f1": 55.62116475628112,
+        "pitch_f1": 69.40681563814596,
+        "duration_f1": 78.81594689514105
+      },
+      "new42": {
+        "reference": 31210,
+        "predicted": 30321,
+        "matches": 17555,
+        "pitch_matches": 21541,
+        "duration_matches": 24658,
+        "event_f1": 57.06066860606849,
+        "pitch_f1": 70.01673952966797,
+        "duration_f1": 80.14821797142903
+      },
+      "other": {
+        "reference": 49385,
+        "predicted": 48297,
+        "matches": 28478,
+        "pitch_matches": 33402,
+        "duration_matches": 40771,
+        "event_f1": 58.307569460084764,
+        "pitch_f1": 68.38926311910076,
+        "duration_f1": 83.4769967854876
+      },
+      "full": {
+        "reference": 95369,
+        "predicted": 93305,
+        "matches": 54336,
+        "pitch_matches": 65174,
+        "duration_matches": 77230,
+        "event_f1": 57.59776121776186,
+        "pitch_f1": 69.0863606008247,
+        "duration_f1": 81.86607587690938
+      }
+    }
+  ]
+}

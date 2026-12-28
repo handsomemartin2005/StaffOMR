@@ -1,0 +1,40 @@
+% !TeX root = ../main.tex
+\begin{table*}[!tp]
+\centering
+\captionsetup{skip=5pt}
+\small
+\renewcommand{\arraystretch}{1}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+\multirow{2}{*}{Dataset} & \multirow{2}{*}{Model}
+ & \multicolumn{2}{c}{Event-F1 $\uparrow$} & \multicolumn{2}{c}{LMX SER $\downarrow$}
+ & Params $\downarrow$ \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+ & & 0-shot & 5-shot & 0-shot & 5-shot & (M) \\
+\midrule
+\multirow{6}{*}{\textbf{OLiMPiC}} & Zeus & 0.56 & 1.89 & 432.56 & 411.90 & 6.081 \\
+ & SMT & 0.43 & 2.06 & \multicolumn{2}{c}{--} & 11.414 \\
+ & TrOMR & 2.51 & 4.30 & \multicolumn{2}{c}{--} & 21.534 \\
+ & YOLO11n + Divisi & 41.69 & 44.58 & 79.90 & 79.82 & 2.590 \\
+ & Single-branch CNN & 60.52 & 65.68 & 72.45 & 72.06 & \textbf{0.357} \\
+ & \textbf{Divisi (Ours)} & \textbf{65.57} & \textbf{70.66} & \textbf{72.07} & \textbf{71.60} & 0.393 \\
+\midrule
+\multirow{6}{*}{\textbf{DoReMi}} & Zeus & 3.34 & 1.53 & 342.56 & 347.72 & 6.079 \\
+ & SMT & 2.03 & 1.67 & \multicolumn{2}{c}{--} & 11.398 \\
+ & TrOMR & 0.68 & 2.39 & \multicolumn{2}{c}{--} & 21.534 \\
+ & YOLO11n + Divisi & 44.02 & 44.98 & 78.59 & 79.04 & 2.590 \\
+ & Single-branch CNN & 57.94 & 55.30 & 66.37 & \textbf{64.84} & \textbf{0.357} \\
+ & \textbf{Divisi (Ours)} & \textbf{63.26} & \textbf{61.15} & \textbf{66.03} & 65.62 & 0.393 \\
+\midrule
+\multirow{6}{*}{\textbf{Ko\v{z}eluh}} & Zeus & 2.72 & 4.99 & 348.81 & 321.15 & 6.082 \\
+ & SMT & 0.37 & 1.91 & \multicolumn{2}{c}{--} & 11.468 \\
+ & TrOMR & 5.39 & 10.97 & \multicolumn{2}{c}{--} & 21.534 \\
+ & YOLO11n + Divisi & 51.46 & 51.56 & 78.67 & 78.67 & 2.590 \\
+ & Single-branch CNN & 71.85 & 71.18 & 71.22 & 71.77 & \textbf{0.357} \\
+ & \textbf{Divisi (Ours)} & \textbf{74.06} & \textbf{72.81} & \textbf{70.51} & \textbf{71.08} & 0.393 \\
+\bottomrule
+\end{tabular*}
+\caption{Zero-shot and five-page results on ten fixed test pages per dataset.}
+\label{tab:targets}
+\end{table*}

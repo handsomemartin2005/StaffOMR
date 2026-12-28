@@ -170,8 +170,11 @@ def run(arms=ARMS, jobs=None, out=DEST / "eval", builder=build):
         for arm in arms:
             folder = stage(arm, k, long)
             r = verify(folder, arm, ids, steps, stage(arm, 0)) if k else src[arm]
-            assert all(r[key] == anchor[key] for key in
-                       ("train", "validation", "sample_stream", "batch", "lr", "updates", "locations", "staves"))
+            shared = ("train", "validation", "sample_stream", "batch", "lr", "updates", "locations", "staves")
+            if arm.endswith("_sr"):
+                # Source-rest ablations add the audited source-only rest labels.
+                shared = tuple(key for key in shared if key != "locations")
+            assert all(r[key] == anchor[key] for key in shared)
             model = builder(arm, SEED)
             state = torch.load(folder / "selected.pt", map_location="cpu", weights_only=True)
             model.load_state_dict(state["model"])

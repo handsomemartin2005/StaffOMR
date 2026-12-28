@@ -16,7 +16,8 @@ import torch
 
 from acl_cohorts import D, OL, ROOT, sha, load
 from acl_transfer import Data
-from evaluate_eventnet_dual import header_memory, with_memory
+from evaluate_eventnet_dual import with_memory
+from divisi_smax import header_memory
 from eventnet_dual import DualEventNet
 from eventnet_packed import PackedDualEventNet
 from run_eventnet_dual import DEST, SEED, stage
