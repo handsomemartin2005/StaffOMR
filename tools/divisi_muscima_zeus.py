@@ -19,7 +19,8 @@ def labels():
     from staff_query_hand import read_page,attrs_to_event,CLEF_BASES
     from staff_query_evaluate import score_xml
     from staff_query_lmx import staff_query_parts,piano_part,linearize_piano
-    from acl_rescore import Linearizer,xml_events,token,lmx_to_xml
+    from app.linearization.Linearizer import Linearizer
+    from acl_rescore import xml_events,token,lmx_to_xml
     from xml.etree import ElementTree as ET
     import cv2
     result=[]

@@ -1,20 +1,2 @@
-# Preserve byte-level protocol hashes across Windows and Unix checkouts.
-outputs/** -text whitespace=cr-at-eol
-tools/eval_divisi_smax_ablations.py text eol=lf
-tools/run_divisi_module_recheck.py text eol=lf
-tools/score_divisi_binding.py text eol=lf
-tools/acl_ol_shift_consensus.py text eol=crlf
-tools/acl_rescore.py text eol=crlf
-tools/acl_transfer.py text eol=crlf
-tools/divisi_smax.py text eol=crlf
-tools/eval_divisi_matched_views.py text eol=lf
-tools/evaluate_eventnet_dual.py text eol=lf
-tools/eventnet_dual_control.py text eol=lf
-tools/staff_query_model.py text eol=lf
-tools/eval_divisi_component_panels.py -text whitespace=cr-at-eol
-tools/eval_divisi_independent_reads.py -text whitespace=cr-at-eol
-tools/eval_divisi_review_controls.py -text whitespace=cr-at-eol
-tools/eval_raw_module_full.py -text whitespace=cr-at-eol
-tools/profile_divisi_inference.py -text whitespace=cr-at-eol
-tools/run_divisi_center_swaps.py -text whitespace=cr-at-eol
-tools/run_divisi_external_folds.py -text whitespace=cr-at-eol
+* text=auto eol=lf
+*.json -text whitespace=cr-at-eol

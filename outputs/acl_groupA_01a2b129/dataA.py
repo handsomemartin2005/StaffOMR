@@ -20,4 +20,3 @@ if __name__=='__main__':
  def stream(pool,n):return sum([rng.sample(pool,len(pool)) for _ in range(n//len(pool)+1)],[])[:n]
  a=stream(ids,4800);b=stream(ids,360);c=stream(target,120)
  save(D/'batches.json',[a[j:j+4] for j in range(0,4800,4)]+[[v]+b[j*3:j*3+3] for j,v in enumerate(c)])
-

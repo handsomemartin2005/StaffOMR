@@ -1,0 +1,2303 @@
+[
+  {
+    "id": "w00_p001",
+    "work": "Alkan - Posement",
+    "page": 1,
+    "box": [
+      162,
+      186,
+      2316,
+      1147
+    ],
+    "image_sha256": "32fdba139c6b759c081637d178088c38da4349c4aabf7fd242b65ac47ae5519b",
+    "reference_sha256": "5189d6000ce574d7eba6d900040d4332c7f6078e2ad292f9e152b9be72e02f50"
+  },
+  {
+    "id": "w00_p023",
+    "work": "Alkan - Posement",
+    "page": 23,
+    "box": [
+      163,
+      169,
+      2316,
+      773
+    ],
+    "image_sha256": "a4d3c5ea2334d10d0841b0c3d54b6c9b7dfff683092b76cb90e86f230e6cb23f",
+    "reference_sha256": "b03782fc767507548daab7b211123c07c6ab2494bb705d3f09d2cf88bcb712e9"
+  },
+  {
+    "id": "w00_p024",
+    "work": "Alkan - Posement",
+    "page": 24,
+    "box": [
+      160,
+      169,
+      2316,
+      775
+    ],
+    "image_sha256": "f7c7920b000978067590521ecef872d43add3920ec4afc260def2ec810f772f2",
+    "reference_sha256": "a4e5bd6d645b953945f0a2db4b7f02730da670c4d75ff5d460084a09b234e14d"
+  },
+  {
+    "id": "w00_p034",
+    "work": "Alkan - Posement",
+    "page": 34,
+    "box": [
+      161,
+      169,
+      2316,
+      835
+    ],
+    "image_sha256": "5980f5524fa4a376eff0cc385d13e1cedee72d4e8011a91771bc18afc58e0b60",
+    "reference_sha256": "322d077cd22184f604752bc87f7ea7325c342afc33de37af2bc1c8548280800c"
+  },
+  {
+    "id": "w00_p061",
+    "work": "Alkan - Posement",
+    "page": 61,
+    "box": [
+      163,
+      169,
+      2316,
+      799
+    ],
+    "image_sha256": "85ca90b998748e820f0ac6aa9c6c3d2cf9bcae7a47e8f04b5f81521f3f7a3e0d",
+    "reference_sha256": "4eb72595da6a14276e058bf6a278fd1ba8363727f12ec97e20a922c547c112a7"
+  },
+  {
+    "id": "w02_p001",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 1,
+    "box": [
+      162,
+      202,
+      2316,
+      1125
+    ],
+    "image_sha256": "9ad7fc11daf48bc84b13a640fb6ca3f90e59c62b5db9c23a62be8d8c75bf8380",
+    "reference_sha256": "580ddf2adf1696e7f9e2f1403f2b805ecb79a2220a5a3a45a8c99f7017fb9bfc"
+  },
+  {
+    "id": "w02_p002",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 2,
+    "box": [
+      160,
+      169,
+      2316,
+      878
+    ],
+    "image_sha256": "d18d4acfbd4687fd3d9cfea83cdb470eff1e133f78d914cc170dddc7c93b196c",
+    "reference_sha256": "20ab0af7dbe49ac7bcee72792ddfcbc20b1301b40308e0e439c730344bbf1c50"
+  },
+  {
+    "id": "w02_p003",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 3,
+    "box": [
+      163,
+      169,
+      2316,
+      882
+    ],
+    "image_sha256": "3903d5b848fcbe16ebcfaf88bde919a15d29ae733e683d33d9d8de4d974d4078",
+    "reference_sha256": "e9b73e81cacca793626ea2182afc101fa76586e26059bd5b7e7e19c1dd859b91"
+  },
+  {
+    "id": "w02_p004",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 4,
+    "box": [
+      160,
+      169,
+      2316,
+      921
+    ],
+    "image_sha256": "0c4c908f6723d3ec637388b2c1ea1ef1c83787f3fd5439ac743cb6d7f550a968",
+    "reference_sha256": "c7cd27fa783fc57163de9177cedf50164ed6f57c5942c433a16cb85c86efeb71"
+  },
+  {
+    "id": "w02_p005",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 5,
+    "box": [
+      163,
+      169,
+      2316,
+      806
+    ],
+    "image_sha256": "f57e33adc573869b56ca93a83384ea824fe86ded0e02896985f1e0b26d325dfa",
+    "reference_sha256": "2e3320da6d76ae36bf989f6d7f3e9d51b5734c8d44720cf3ee65de9988853db4"
+  },
+  {
+    "id": "w02_p006",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 6,
+    "box": [
+      161,
+      169,
+      2316,
+      864
+    ],
+    "image_sha256": "64d94318bc2090da77b83e106e47903cdeb50ee2eca497ebd9fe9f092500d90b",
+    "reference_sha256": "015ae254dc415b9fbc535d32c3e3cefef7b9ffe5862f8154bd16d7374727c242"
+  },
+  {
+    "id": "w02_p007",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 7,
+    "box": [
+      163,
+      169,
+      2316,
+      810
+    ],
+    "image_sha256": "78ee4937bae74384ab90f7844b1901bbf2b9d9014dad97412f873baddc603251",
+    "reference_sha256": "828fbe5db3f1fe3fdd15d400bad430d17f71bd2c4a5a16ef82f5ecffdde90ce3"
+  },
+  {
+    "id": "w02_p008",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 8,
+    "box": [
+      161,
+      157,
+      2316,
+      888
+    ],
+    "image_sha256": "e0410b56084c83490db37498b5f242c4e4e2a5eeaecc92dce440f93860adc51a",
+    "reference_sha256": "370942fd34cfd28711f338932691b1b867dace4f19c2856383223608cb88a46a"
+  },
+  {
+    "id": "w02_p009",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 9,
+    "box": [
+      163,
+      169,
+      2316,
+      896
+    ],
+    "image_sha256": "9969173d65834dc7c68b8ea80f51f66846f0a8ab1aa93a51a813d0144bfc9f2d",
+    "reference_sha256": "6ab702d79964999f38fca18ca718a0588e6ced6e3e72559dd4798f2be0ea08d2"
+  },
+  {
+    "id": "w02_p010",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 10,
+    "box": [
+      163,
+      169,
+      2316,
+      881
+    ],
+    "image_sha256": "acb2ec14a6f614664d4f4c507ddf719dc63c963e9695e45a3e7efc45ff9e6651",
+    "reference_sha256": "2e44636a2c8da9453e91730aadae794228fb5d82406f4a33c3e536c6cf348188"
+  },
+  {
+    "id": "w02_p011",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 11,
+    "box": [
+      163,
+      148,
+      2316,
+      888
+    ],
+    "image_sha256": "d96bc5ec9d94bddc673402bf705f7c49d70b9b36e4ea7382142eaf0a83cdea8e",
+    "reference_sha256": "54f170ebbe2ba1c37e4d45188c751228feb73416d3be5d61d45a01dc9fdd44bf"
+  },
+  {
+    "id": "w02_p012",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 12,
+    "box": [
+      163,
+      169,
+      2475,
+      847
+    ],
+    "image_sha256": "5ead688d3ee84ef5cee362b8ae9c0265b0dbc6ce55789e9e703fec50b70ddffb",
+    "reference_sha256": "bbbdf787170beccd39fbde05a5a63de0aff5edfdae50b36447e81fb643763ea1"
+  },
+  {
+    "id": "w02_p013",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 13,
+    "box": [
+      163,
+      169,
+      2316,
+      987
+    ],
+    "image_sha256": "bdd8390046b4368d4c6cecef537c667e1473c943450ca57c8fc360e2c32c51bd",
+    "reference_sha256": "75941f7dca89ba8c0345c2b08ad57888bdd169d2b5fdd5b6d5206d87cb097330"
+  },
+  {
+    "id": "w02_p014",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 14,
+    "box": [
+      163,
+      169,
+      2316,
+      890
+    ],
+    "image_sha256": "c038dbb71a022e949b8acd4ce0dcf7d5454749d7a11eb21b918602bd6d7fff7f",
+    "reference_sha256": "c055d4bbfc21efd4bfbe2fc4ba224ddfa30d2e7272d37b806ee5ab385e7d76b0"
+  },
+  {
+    "id": "w02_p015",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 15,
+    "box": [
+      163,
+      169,
+      2316,
+      835
+    ],
+    "image_sha256": "52bad40b698efa6f3755d25c70eef4b9424141b98a94f9e6494afd86603b779c",
+    "reference_sha256": "48496be4f21c324d1a78b14c3346c4b4dd8eb43c01bba599eab351f3aadeb06a"
+  },
+  {
+    "id": "w02_p017",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 17,
+    "box": [
+      163,
+      169,
+      2316,
+      841
+    ],
+    "image_sha256": "b7e6524f055a4c9088252e4290def4c1794f4f42c0bcd4f6f372a05f281a4b71",
+    "reference_sha256": "af79cbc6f58dacbc8f6062d770f2223c4f97b0c85e2f59606dbdd17c2d1b577c"
+  },
+  {
+    "id": "w02_p018",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 18,
+    "box": [
+      163,
+      169,
+      2316,
+      928
+    ],
+    "image_sha256": "997cf53621de3f3d13dbfea8afd09e0e6c5069f3ab54c3387ebf344255a455d1",
+    "reference_sha256": "aa76c812dca4c3d8164be348dd5bf1fee2d41395bfcfede42f21e23519d9e00c"
+  },
+  {
+    "id": "w02_p019",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 19,
+    "box": [
+      163,
+      169,
+      2316,
+      874
+    ],
+    "image_sha256": "643b05c2b02325fcbda72e8321f5f46bf71fd7c45a5d45917023f704800adce2",
+    "reference_sha256": "a74a2bbb21641fcc66c3876812d9c5b62c39a5364fe85d1c10b3cda65ef8ad57"
+  },
+  {
+    "id": "w02_p020",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 20,
+    "box": [
+      160,
+      169,
+      2316,
+      831
+    ],
+    "image_sha256": "40c78c7e6d5bb7cc04c78aff5162932ec6459e6be717fcb0081f2d1e35f9521d",
+    "reference_sha256": "869ed38da0c4f2d4cc04605126c0c2f4872d25282ea968a726a05ea58adb4699"
+  },
+  {
+    "id": "w02_p021",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 21,
+    "box": [
+      163,
+      169,
+      2316,
+      829
+    ],
+    "image_sha256": "ace0aab23e4b4ba6cbfbcec30c3ab355066c5f36a94c50c72f8d88dc0ee3f78e",
+    "reference_sha256": "5bc529ec9bfa88fa8d81195eaac2c48bddad168b8ce71990e626fa0e5d22e898"
+  },
+  {
+    "id": "w02_p022",
+    "work": "Bartok - Mikrokosmos 144",
+    "page": 22,
+    "box": [
+      160,
+      169,
+      2316,
+      812
+    ],
+    "image_sha256": "e2602ea2bec73a930d3f198a00df0017a8c54c900ab07a97aff0de7b311fc851",
+    "reference_sha256": "a3015309e649825c8955f51e35d79c7ddff321d598773d4bc13f5bcc8e4d994c"
+  },
+  {
+    "id": "w14_p001",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 1,
+    "box": [
+      162,
+      203,
+      2316,
+      1201
+    ],
+    "image_sha256": "e38362419802029e9892ac8e03c79b7035f7b36508c0504108b9b92be7bb7ac7",
+    "reference_sha256": "592b903ad6623783ff044cee3c531b9a5d732a427ba9d67424d841d7edef1c9e"
+  },
+  {
+    "id": "w14_p002",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 2,
+    "box": [
+      160,
+      169,
+      2316,
+      943
+    ],
+    "image_sha256": "a804e14a20e45a4fbebaadb64058e07e7032b5cfdcb0c5b4344983f8cd2907fc",
+    "reference_sha256": "fed0d6c6b0da42fec9b79220467e090c3d26a1789476e3de672f6da0bf616216"
+  },
+  {
+    "id": "w14_p003",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 3,
+    "box": [
+      163,
+      169,
+      2316,
+      898
+    ],
+    "image_sha256": "2c19ab9c481d37e7551b0fcf1ad8e31fa55ff62eb1abe2a3bdf43f03ffc40721",
+    "reference_sha256": "6e986a0db5b62b49e15de851c86e523f530dfe911f91439c63daaa308485d8fa"
+  },
+  {
+    "id": "w14_p004",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 4,
+    "box": [
+      160,
+      169,
+      2316,
+      901
+    ],
+    "image_sha256": "9cfe24a65b950948ea81d78f80aafd1121c1b757e06eea530b06829e7f28e795",
+    "reference_sha256": "28bf3bbd9fd0299a76842aebfdfef75806f454b9ce03d3005737f852f0b31442"
+  },
+  {
+    "id": "w14_p005",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 5,
+    "box": [
+      163,
+      169,
+      2316,
+      840
+    ],
+    "image_sha256": "ab198fb598516bec2f0880acd9732cc1bcc59aefcf9ef5fa4cdf742fadc3a2f7",
+    "reference_sha256": "f167754c16ec2ce95eac39baada71bafab4081d029753889ebf895add32292d7"
+  },
+  {
+    "id": "w14_p006",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 6,
+    "box": [
+      161,
+      169,
+      2316,
+      837
+    ],
+    "image_sha256": "6f6426112fcb705e1883d27cd19f8877402ebab0724cd6aece907c57fd1e9213",
+    "reference_sha256": "2070e9adfbb0d3d4608e642451d31b443edb7bb0c656347535545a92a597af24"
+  },
+  {
+    "id": "w14_p007",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 7,
+    "box": [
+      163,
+      169,
+      2316,
+      932
+    ],
+    "image_sha256": "e0f59973fc0da89cd999281d4793e462041c5ba5b63c55ddf6a6562f1cb72ecd",
+    "reference_sha256": "1080a6453eece99c51dc933b8036d40a03a7a6f0f655ced8bbf8c7c2da2f6bcf"
+  },
+  {
+    "id": "w14_p008",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 8,
+    "box": [
+      161,
+      169,
+      2316,
+      853
+    ],
+    "image_sha256": "67600839ba41343fb0cb32708cdd2fc4b9b69500c86a1bccf1a1374aa88eb1bb",
+    "reference_sha256": "c337ec27715d78c716ec8856e6db99448aa1e72b93273fad2e440e1ee75cadaf"
+  },
+  {
+    "id": "w14_p009",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 9,
+    "box": [
+      163,
+      169,
+      2316,
+      916
+    ],
+    "image_sha256": "a36d4ab9ea8e53fb9d61362e911172c765d5f4a3d9a572a242a4451d386e2ab6",
+    "reference_sha256": "c3d2c6044b32a848bed396e6142a1e5e799673ebe0ca585a5e9be661e3494398"
+  },
+  {
+    "id": "w14_p010",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 10,
+    "box": [
+      163,
+      169,
+      2316,
+      980
+    ],
+    "image_sha256": "cc29d257df1108486ed1da74df4ac5df22f71e8c9c3794b6fc6a1d9a1df40b70",
+    "reference_sha256": "594e14d28d4cedf0b06171c97cec16bd74fc13c139d139c1de0f8b66d9df0188"
+  },
+  {
+    "id": "w14_p011",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 11,
+    "box": [
+      163,
+      169,
+      2316,
+      861
+    ],
+    "image_sha256": "4012ac5b0aebef68dece1c917e3c18f276345cec587ba87492f8a42852966597",
+    "reference_sha256": "7e2fe873f496e61f9704d840fe7f3f9805b87c6c9deae7b3647816693becab41"
+  },
+  {
+    "id": "w14_p012",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 12,
+    "box": [
+      163,
+      169,
+      2316,
+      942
+    ],
+    "image_sha256": "3f1d0cce67c18d5e09c6fa4977489e71be32e2764a0bb89e8704900fa014b54a",
+    "reference_sha256": "6b639c1642856eb86909c6d52df8e3b557af615e4a7c06a5c83ae2c1bfc5680b"
+  },
+  {
+    "id": "w14_p013",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 13,
+    "box": [
+      163,
+      169,
+      2316,
+      927
+    ],
+    "image_sha256": "97d7f59c10dc18d16f0acb20ee15a89d2a9439bd68733c37f2cb97799cacaac3",
+    "reference_sha256": "2cdc41e40cce66e1af2731b1ee933b0d63d9a9f357400343cae502e6c296e1f0"
+  },
+  {
+    "id": "w14_p014",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 14,
+    "box": [
+      163,
+      169,
+      2316,
+      829
+    ],
+    "image_sha256": "bcbaa26849696fa8f6a24e65a08eecc57b9a6a8534b2e2a2bba0fa4e74d376f1",
+    "reference_sha256": "7a95d511448d478ed74f41b9edaa96b32dda144f62fdc6cb58b757ae9afc601a"
+  },
+  {
+    "id": "w14_p015",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 15,
+    "box": [
+      163,
+      169,
+      2316,
+      871
+    ],
+    "image_sha256": "ac114defebe63f9255a05ec2272aadb6c98718d3374aed95edcfd329eb2d99d4",
+    "reference_sha256": "2ee95265927eb7440eda9693bfee6aa4465b11aa2d13cfa73ce01fa6de0c034e"
+  },
+  {
+    "id": "w14_p016",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 16,
+    "box": [
+      163,
+      169,
+      2316,
+      897
+    ],
+    "image_sha256": "e805fed6638ad551a8c635577f5a91c394334ff3c82643657623f2dfb913226c",
+    "reference_sha256": "f81025988c7418c32e67a4e5129ec982d37e023a1bb048fd140ea6388936b4be"
+  },
+  {
+    "id": "w14_p017",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 17,
+    "box": [
+      163,
+      169,
+      2316,
+      897
+    ],
+    "image_sha256": "e8bd3bdadc6b62672350a99e0d3fb044cbd64d8d777df5281006707ff2b0a4a6",
+    "reference_sha256": "976863e618ecca417aa67654760bcdd06918212c4a7f0fabb97374797e8c74b5"
+  },
+  {
+    "id": "w14_p018",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 18,
+    "box": [
+      163,
+      169,
+      2316,
+      806
+    ],
+    "image_sha256": "d8b788fe5f2e5e4562a99ce52100d651b93184f947e6d9256afdbc5e829c229b",
+    "reference_sha256": "4f65a8a20ff6ac55486ab4834ae9558153a91acc296086c9f9b61bb4c960a19c"
+  },
+  {
+    "id": "w14_p019",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 19,
+    "box": [
+      163,
+      169,
+      2316,
+      829
+    ],
+    "image_sha256": "f699c74a3e934d103ecfba148f47031b8cc6c51a32d2bbc4c200d2059e1a9718",
+    "reference_sha256": "0771b15e7a37fdd779f203dee455a2e7694e7b4febf2d494a15082314f57fab0"
+  },
+  {
+    "id": "w14_p020",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 20,
+    "box": [
+      160,
+      169,
+      2316,
+      826
+    ],
+    "image_sha256": "043abf92b1b2e172baa72d2aa6142705ca69e0b4eeff9721f5a5787147176025",
+    "reference_sha256": "388f87a22a54398c342b2cbea92377b1c1a67abc3789b25655d0e7e0e61ccc5c"
+  },
+  {
+    "id": "w14_p021",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 21,
+    "box": [
+      163,
+      169,
+      2316,
+      773
+    ],
+    "image_sha256": "3ba3a26d3d9ecccd31e96597887daa3a73c3a20ea2dcbca10373ee0163c2f54f",
+    "reference_sha256": "abda04883e783cf887b865270be2c690eefccc2c44bf2f1682469e68a8b3f03a"
+  },
+  {
+    "id": "w14_p023",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 23,
+    "box": [
+      163,
+      169,
+      2316,
+      911
+    ],
+    "image_sha256": "9203e759ec2f17c562206c5eb4b6fb179fc332a9ddc28af832c08f7d778d8904",
+    "reference_sha256": "cd5a658926bd32773615095424e7c4efe458e7226db64b1d09d6c02b3790996b"
+  },
+  {
+    "id": "w14_p024",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 24,
+    "box": [
+      160,
+      169,
+      2316,
+      834
+    ],
+    "image_sha256": "d6e5d9f8b96927cdce6559d43672d7925ac41f79b50819cf47635f6e44c4f063",
+    "reference_sha256": "97af205fcad90b2d7b928d6332b26c2d4677beef35d1f0fe6d0d18c61ea88fd2"
+  },
+  {
+    "id": "w14_p025",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 25,
+    "box": [
+      163,
+      169,
+      2316,
+      829
+    ],
+    "image_sha256": "0732973e080de165913fb10890fc202446ea2ce22700e862aa32bc80d73d2a6a",
+    "reference_sha256": "39c3a4f8da6d1b0fdbf7952fc156eb58d449ac379c55db3418fe7f12b0d9fee4"
+  },
+  {
+    "id": "w14_p026",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 26,
+    "box": [
+      160,
+      169,
+      2316,
+      777
+    ],
+    "image_sha256": "eefa02502a78d2644e890214da74212f90d976803471a1cf2e05f77cdbe983e5",
+    "reference_sha256": "0a09500a0081fbffee278c9472c3928735040be1ed13a0b000955868d027421e"
+  },
+  {
+    "id": "w14_p027",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 27,
+    "box": [
+      163,
+      169,
+      2316,
+      792
+    ],
+    "image_sha256": "ea79200cf1f111279a0d5c752dfd91a2cd76c14b0969c87fb9e072b4b80dee8e",
+    "reference_sha256": "1328dbe916a13fbd78003e27b1c00cdcde65c2038df4b6145a2b484e611d4bb2"
+  },
+  {
+    "id": "w14_p028",
+    "work": "Janacek - 1X1905 mvt 2",
+    "page": 28,
+    "box": [
+      160,
+      169,
+      2316,
+      824
+    ],
+    "image_sha256": "24dd354317780b45231bf23a7f094341b9b0359313aab149f63d52298966d838",
+    "reference_sha256": "efcfc56d0261d9c775b723de5973c28e23083fd03f5e477d194c9a6942f84d49"
+  },
+  {
+    "id": "w15_p002",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 2,
+    "box": [
+      160,
+      168,
+      2316,
+      842
+    ],
+    "image_sha256": "98e353d24f51b4d2ca195cd9a9dc7ad56c54d392a869184e87d0a41ad3631b14",
+    "reference_sha256": "76f8ee13d7e30463a8932ed082cb61ba1f85c31a8ed63bf77e43d30ec409eb9c"
+  },
+  {
+    "id": "w15_p004",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 4,
+    "box": [
+      160,
+      168,
+      2316,
+      810
+    ],
+    "image_sha256": "af66c435dcb26a579b1360437df82d2b18c81be0dd8a9a4c3edab4179f368556",
+    "reference_sha256": "5a018ef17c175ce03a2d6782e91af4eb150febce26dfb3403e491795b89b05ce"
+  },
+  {
+    "id": "w15_p005",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 5,
+    "box": [
+      163,
+      168,
+      2316,
+      829
+    ],
+    "image_sha256": "731efe79381c97a9c8204d08df7cbdd31fe29abfe1647d606eddf45849f315f3",
+    "reference_sha256": "a8b9faeffeddcf90264ee6f74f2dc95b7e28d04908a783e830cea00072ef13a9"
+  },
+  {
+    "id": "w15_p006",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 6,
+    "box": [
+      161,
+      168,
+      2316,
+      808
+    ],
+    "image_sha256": "d3e211b0c6f4e58d6a2368ac20cb146fc68d0355f024072730e16834a978c132",
+    "reference_sha256": "5bfbfd00c8cf91f082c0c2ce1dac05891c51d4c7095b7f2588cd0d36b4c99866"
+  },
+  {
+    "id": "w15_p007",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 7,
+    "box": [
+      163,
+      168,
+      2316,
+      800
+    ],
+    "image_sha256": "216ea0465d74bc456b6356182f02962033008be40308bd0e8caabf108ae70836",
+    "reference_sha256": "75e965d91d7933377b66b04f5de06c8fae85bcb7044e9da1249e4d164478ed16"
+  },
+  {
+    "id": "w15_p010",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 10,
+    "box": [
+      163,
+      168,
+      2316,
+      845
+    ],
+    "image_sha256": "b17fd63273286bb0ce7e4868b71f283deff0b323d41e83d5ed5025ab174f53ad",
+    "reference_sha256": "134efeb6b836508e33938bdf3e07a14c5f76d12c5bb051fa8c86009c53f02175"
+  },
+  {
+    "id": "w15_p011",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 11,
+    "box": [
+      163,
+      168,
+      2316,
+      832
+    ],
+    "image_sha256": "a1a836efa6b6f73cb5cc9cb841f9981ce46c83bd2330b731cae6f29cfb40507a",
+    "reference_sha256": "8236919ce7b552c9b9f180dc3c6499aca3caf919f8b986ac442ef2ac09eaf3b6"
+  },
+  {
+    "id": "w15_p012",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 12,
+    "box": [
+      163,
+      168,
+      2316,
+      820
+    ],
+    "image_sha256": "82f810756487f35b6236dac4bce262d4e2f479c12d1c225970a1c41eea14b5ea",
+    "reference_sha256": "71e51d9dacb728182240f9683b8a9a73deb4fe33d68f77d302853dea3e0f2882"
+  },
+  {
+    "id": "w15_p013",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 13,
+    "box": [
+      163,
+      168,
+      2316,
+      855
+    ],
+    "image_sha256": "49325a7b88acb2e0b2cb92f4a6bd11a30a1c96a328c3e329bd3b138c8db66f9a",
+    "reference_sha256": "50286cdb05835bea7dbeef27de4aa8a5aa26cfa84a09393f76867813dc480af0"
+  },
+  {
+    "id": "w15_p014",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 14,
+    "box": [
+      163,
+      168,
+      2316,
+      898
+    ],
+    "image_sha256": "dccb1e6a578d6daf3ddf14348ba2030b1eaa1caf253bb3d56753e5a76d15aa6d",
+    "reference_sha256": "326cde847e7e49caf43a8da696d521fb840e9efd138fcd415d76a93037657314"
+  },
+  {
+    "id": "w15_p016",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 16,
+    "box": [
+      163,
+      168,
+      2316,
+      825
+    ],
+    "image_sha256": "01f877ce7aea78416d297a99f969ca2322c42bcfdc7423b96b6d87d712927d14",
+    "reference_sha256": "97a8f68803512ee5fd36f7246552f187302dff81a234cdf35c1bc3bac44cc69d"
+  },
+  {
+    "id": "w15_p018",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 18,
+    "box": [
+      163,
+      168,
+      2316,
+      820
+    ],
+    "image_sha256": "d2a35696cabf6704064e6001e1ff9f98498ac4eedc5917aff6e892faecbc0efe",
+    "reference_sha256": "5ff32df2a2d903edff7d36d8fbe7290f7b58e875bf10da3b996fcc3cd51cd0f6"
+  },
+  {
+    "id": "w15_p019",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 19,
+    "box": [
+      163,
+      168,
+      2316,
+      808
+    ],
+    "image_sha256": "c9e7895e9b94d1fd1a316fe5965340a7bae0ae854c13eb2662c0f3a57e2cc0f2",
+    "reference_sha256": "a16ca14cf2b48f915f95c98ad94e42fa29101ea5d6987fdabf9ef3f2fb6b3613"
+  },
+  {
+    "id": "w15_p020",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 20,
+    "box": [
+      160,
+      168,
+      2316,
+      797
+    ],
+    "image_sha256": "6b68e5256e88bc4ebd9e0b902478204f1da41ffa3c6eb068b4faedaa32330544",
+    "reference_sha256": "79c4d98ee6fc6b8aed440b9389485badb7548d006c8d07ff2190ba99463095fa"
+  },
+  {
+    "id": "w15_p021",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 21,
+    "box": [
+      163,
+      168,
+      2316,
+      732
+    ],
+    "image_sha256": "84d50ac645ce27a22ee19053cb2165de4eaad6c21ac19bc26df17fdfd75140f0",
+    "reference_sha256": "3b18d4544427ca368519d60d80996aa5d505083d1ad8ec88e9fa4ea4734a0205"
+  },
+  {
+    "id": "w15_p022",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 22,
+    "box": [
+      160,
+      168,
+      2316,
+      732
+    ],
+    "image_sha256": "f5558ff9a2895286afef39dffcd145fe814dbaf8499eb54c9b8b235f28f7bdea",
+    "reference_sha256": "f9aab21146a4d25d9d10d873ab3d03adc8213df2b332e493ebbb82d02825136b"
+  },
+  {
+    "id": "w15_p023",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 23,
+    "box": [
+      163,
+      168,
+      2316,
+      751
+    ],
+    "image_sha256": "1136209cb1157fd885a3b11002259191c0a64bcc9aadb1ff55c96317aed4c06d",
+    "reference_sha256": "48132e6b074d080ff8479ea30018a80ee6626f3455b9491a6b71fb6a8863d049"
+  },
+  {
+    "id": "w15_p024",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 24,
+    "box": [
+      160,
+      168,
+      2316,
+      786
+    ],
+    "image_sha256": "b0c43f419d679a0260d43ed143509a6b81fa34ccbaa51174dadbcf1d32a89a67",
+    "reference_sha256": "28a5f1b303153a8f7ee51136cb2b8a847625038903578cc26c89e9d3208d8f32"
+  },
+  {
+    "id": "w15_p025",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 25,
+    "box": [
+      163,
+      168,
+      2316,
+      821
+    ],
+    "image_sha256": "768d323b1ca432e1d204822c2b95f09ca1b2ff130906c7b58c8b0d28cb0aad50",
+    "reference_sha256": "93cc10c65dbaad971c9623f28ff81d17b973f8fe9919d87afdc1bf001bd93582"
+  },
+  {
+    "id": "w15_p026",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 26,
+    "box": [
+      160,
+      168,
+      2316,
+      845
+    ],
+    "image_sha256": "921492b68a2178e59ab05c175f41dd44b9bf1f5462b5496a3434c6559dbc46e3",
+    "reference_sha256": "e8f41ea438861d1761f94b9b67a3a5ef798ed013f1f9d9b4e35f4e9d93fe4dd4"
+  },
+  {
+    "id": "w15_p028",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 28,
+    "box": [
+      160,
+      168,
+      2316,
+      828
+    ],
+    "image_sha256": "99814c9633e6f4ab749154fd1720b383ca45ff861e5408329398c0b677314dd4",
+    "reference_sha256": "8bf0c7c934f7939b5db90895a602cb2662c4cd85372b23ed7b48ce04482319b2"
+  },
+  {
+    "id": "w15_p029",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 29,
+    "box": [
+      163,
+      168,
+      2316,
+      848
+    ],
+    "image_sha256": "6ff5f23e61f46f7f6fff8ac7a63a34d55738820fca250f6e12aaec710c303d73",
+    "reference_sha256": "0da2c9907a93c49b1b41bdfeca7496a5aa6618b8ad9ec671a62510a45a9fd063"
+  },
+  {
+    "id": "w15_p031",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 31,
+    "box": [
+      163,
+      168,
+      2316,
+      857
+    ],
+    "image_sha256": "bc89df8b3965cffecdbf77d18501820e7810b36c193880985f1710d62a65f4ca",
+    "reference_sha256": "cb13e0d1fdcb848c89f6f431fd72c64dbf4f22abbd5bcd5c42835e598a32a8bc"
+  },
+  {
+    "id": "w15_p032",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 32,
+    "box": [
+      161,
+      168,
+      2316,
+      872
+    ],
+    "image_sha256": "f19773a48b350cbc29d1025b574cc8ef796eaaedf9354a87c23d1f9a00d12f4a",
+    "reference_sha256": "c766ba0e93ca5106ffea7a1c7dda5fed1c664b48b016f23b34f76b5fc88be141"
+  },
+  {
+    "id": "w15_p033",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 33,
+    "box": [
+      163,
+      168,
+      2316,
+      899
+    ],
+    "image_sha256": "73966a2ecd38614e0e7d990533ebee10445c2df638f128ce45e8709d362e4786",
+    "reference_sha256": "c0947bb1fbadf1eb47f24379380bf4edd0d0a7085d6e463e3140240a422917e0"
+  },
+  {
+    "id": "w15_p034",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 34,
+    "box": [
+      161,
+      168,
+      2316,
+      836
+    ],
+    "image_sha256": "bc391446e3d0a5d2e09b09ca44b1996ade813b5d16c33672c0b5bb0e76704837",
+    "reference_sha256": "161da79ed0ac612c3db86df97c97811114823a1064398bfdc24dc2c73a3f0113"
+  },
+  {
+    "id": "w15_p035",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 35,
+    "box": [
+      163,
+      168,
+      2316,
+      892
+    ],
+    "image_sha256": "13137d34a1fb533fb81da58567804f1c2b954ed636f5c603291c126db70cffb9",
+    "reference_sha256": "aadab3034a9b887f153f4b726418998b967add3477e46b5e7827be9f3512ce13"
+  },
+  {
+    "id": "w15_p036",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 36,
+    "box": [
+      161,
+      168,
+      2316,
+      866
+    ],
+    "image_sha256": "ff17b7b22530461014742131f75b3c5f6d91f57d79dc9f9b7339ed277833436f",
+    "reference_sha256": "b661ccd4f2b58b7a56c7663c0ffcc45cec7cfb4d0bb9c06634b434fd9f863076"
+  },
+  {
+    "id": "w15_p037",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 37,
+    "box": [
+      163,
+      168,
+      2316,
+      868
+    ],
+    "image_sha256": "1134b0eba4284b8691949f148dfb95786e6622ee7ffb9290caa7e8020d491214",
+    "reference_sha256": "f1c99c8daedf77d74aa977478db99396d5d10658fe873627ed75992c5f5d8960"
+  },
+  {
+    "id": "w15_p038",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 38,
+    "box": [
+      161,
+      168,
+      2316,
+      901
+    ],
+    "image_sha256": "94c889de73588f61222fbed4d12856707ade24442c3e6c25b503ec1e30ea5a22",
+    "reference_sha256": "ebfa62178944f2f9f7c362929cc4f5fe22db5b3b7cafca6f1227fc25e870121d"
+  },
+  {
+    "id": "w15_p039",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 39,
+    "box": [
+      163,
+      168,
+      2316,
+      812
+    ],
+    "image_sha256": "6befcdeebda488609b06ef35ed932b5348c11dbb7df756ba5334e874346b7fe4",
+    "reference_sha256": "096eab37e3c835f663b62f24f540063c0aacacbe208134d97979d7f7bff26f74"
+  },
+  {
+    "id": "w15_p040",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 40,
+    "box": [
+      160,
+      168,
+      2316,
+      840
+    ],
+    "image_sha256": "73cef982df63f0bc913edc92278c382e9881da39945b17d087c58ba4c4f02083",
+    "reference_sha256": "69f28254e020c80be6580ebce5be76e0815fef4049cdf8eb456f00ca93777451"
+  },
+  {
+    "id": "w15_p042",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 42,
+    "box": [
+      160,
+      168,
+      2316,
+      847
+    ],
+    "image_sha256": "275454a57700f12a4cd338b5d8d00b3c5ab9d9bae54de6feaf62d2bdbba382e4",
+    "reference_sha256": "aab6d2fb60ed80943c0303904946fba838777eddffc6ee3cc4e34bf145f58249"
+  },
+  {
+    "id": "w15_p043",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 43,
+    "box": [
+      163,
+      168,
+      2316,
+      865
+    ],
+    "image_sha256": "3eae64eb46b4c36af175198cfc070edef150f3872b292d7866471fbd40576991",
+    "reference_sha256": "8865c012e5e995c72b85d559706577190381a899c998b6bd6ba45d9200d66d78"
+  },
+  {
+    "id": "w15_p044",
+    "work": "Mendelssohn - Songs Without Words 17",
+    "page": 44,
+    "box": [
+      160,
+      168,
+      2316,
+      922
+    ],
+    "image_sha256": "5ce0dd18eed02414816ad1b3bb29729022b56785f5ec84df0cb66f9928c0c3e9",
+    "reference_sha256": "5526b404c9b658ed35cf6eb871cea58c0f7a6e6df9abd9b7cdac9fa5ca0609b9"
+  },
+  {
+    "id": "w16_p001",
+    "work": "Reger - Improvisationen 3",
+    "page": 1,
+    "box": [
+      162,
+      202,
+      2316,
+      1185
+    ],
+    "image_sha256": "ee9539448c6268fa035cb979d6bc16b8f26364689e530b522d1a5c463d0d9b37",
+    "reference_sha256": "6b2c2d017de932164cd88a9cf5e1d204ac3c5b89cfebf411ca1caae198d1ce25"
+  },
+  {
+    "id": "w16_p004",
+    "work": "Reger - Improvisationen 3",
+    "page": 4,
+    "box": [
+      160,
+      169,
+      2475,
+      943
+    ],
+    "image_sha256": "faf3624fb01a0d616a4cd492f41d0dd4f71e4e59afdab66c9973b93338d02a37",
+    "reference_sha256": "73372c2d09e4bc85a665a524029233843bcf1c3ae61f286641a0be3882a0ae5c"
+  },
+  {
+    "id": "w16_p005",
+    "work": "Reger - Improvisationen 3",
+    "page": 5,
+    "box": [
+      0,
+      169,
+      2316,
+      862
+    ],
+    "image_sha256": "5f914f89d021e1ffd3cb2313419c64ea8b6a76ba05defe2baf8c8d28dd872898",
+    "reference_sha256": "e08553a9e0aa36e23944382c0d07ad10319496f0a47d1409c3b6069d471b2568"
+  },
+  {
+    "id": "w16_p006",
+    "work": "Reger - Improvisationen 3",
+    "page": 6,
+    "box": [
+      161,
+      169,
+      2316,
+      999
+    ],
+    "image_sha256": "70d66fed2342effc6c9f81c9f238ec1f4a0639e72688d1161b0f464d69924274",
+    "reference_sha256": "82e9da37d4eba144cb276d61d09a70a5965f82bed4a4ba5ed3aa0b98fdc54b94"
+  },
+  {
+    "id": "w16_p007",
+    "work": "Reger - Improvisationen 3",
+    "page": 7,
+    "box": [
+      163,
+      169,
+      2316,
+      913
+    ],
+    "image_sha256": "289285f69519afb470290dc3d7b5e8f0fa4058dbe5c7be2038097785e3fe2573",
+    "reference_sha256": "5ecb9de72c296d59334ab90a03235528dbd27fffbe1b35aa03b3a8babac95613"
+  },
+  {
+    "id": "w16_p008",
+    "work": "Reger - Improvisationen 3",
+    "page": 8,
+    "box": [
+      161,
+      169,
+      2316,
+      885
+    ],
+    "image_sha256": "d52e0f52a7f0abd76724cd6b6912e5123cd2298bfe62d281cfa7534728f14d0d",
+    "reference_sha256": "6dd1cf8241384a362d48324f1ecb15ade0157d5e53b013c136c54def7162ac9f"
+  },
+  {
+    "id": "w17_p001",
+    "work": "Reger - Improvisationen 4",
+    "page": 1,
+    "box": [
+      162,
+      202,
+      2316,
+      1142
+    ],
+    "image_sha256": "8ccea95752d297916c25aff610e8b46482afbf05ad0f9be393e990562ad7a879",
+    "reference_sha256": "8276675a6f717d21ade5ee6244e02e8917dae1e5898dd86e3f08252e08310f8e"
+  },
+  {
+    "id": "w17_p002",
+    "work": "Reger - Improvisationen 4",
+    "page": 2,
+    "box": [
+      160,
+      169,
+      2316,
+      903
+    ],
+    "image_sha256": "13bf774726ad1569a43acf096d68c69d2b30021f00eab356933fc7f7f3f93fdf",
+    "reference_sha256": "fbfc72703b4f09bccef3cb082a50d677d1838221716b42c54b48b897557ca359"
+  },
+  {
+    "id": "w17_p003",
+    "work": "Reger - Improvisationen 4",
+    "page": 3,
+    "box": [
+      163,
+      169,
+      2316,
+      933
+    ],
+    "image_sha256": "4454514d9e4cdbcfe8415329f0987f99f656bdd624b66ec914e8aa42aea0b619",
+    "reference_sha256": "5502431cbaec6ed6b48630d68f46b750336c4486d62125b9fb35433d7b072804"
+  },
+  {
+    "id": "w17_p004",
+    "work": "Reger - Improvisationen 4",
+    "page": 4,
+    "box": [
+      160,
+      167,
+      2316,
+      952
+    ],
+    "image_sha256": "c1051fcc75c4ea587c0019f7379cc8b3c7dae2bcef0bad974809f78748f3473a",
+    "reference_sha256": "eeb39ee7357323dc613ff5fce20235cd31bcbc01f5223b4ee2cc68bf9712f55e"
+  },
+  {
+    "id": "w17_p005",
+    "work": "Reger - Improvisationen 4",
+    "page": 5,
+    "box": [
+      163,
+      168,
+      2316,
+      1165
+    ],
+    "image_sha256": "650f3ada81b0f8d844ea40e1c419ce38beeeff428030bccdcda9ca9c02c2f42f",
+    "reference_sha256": "4597b80064a8871c5d3ba3962cef4f002e24d54b3b01de13e06d116688882d54"
+  },
+  {
+    "id": "w17_p006",
+    "work": "Reger - Improvisationen 4",
+    "page": 6,
+    "box": [
+      161,
+      169,
+      2316,
+      1173
+    ],
+    "image_sha256": "f65bdee1a3addb1d13aae91f5dd1cd127677d149edb82a9b9777901f115bba9b",
+    "reference_sha256": "10c595289934f89f59817ea39b7b550e7fbee035f6a18f840ebc666559244192"
+  },
+  {
+    "id": "w17_p008",
+    "work": "Reger - Improvisationen 4",
+    "page": 8,
+    "box": [
+      161,
+      169,
+      2316,
+      1040
+    ],
+    "image_sha256": "43d5a75a37eb1969eeba212f22543f80feb6d8ca5c3a8a1a8deaf5acbb2b3dac",
+    "reference_sha256": "5be2ff159e2f969d6d817025ba5589d602bb571deae27f90d8ebb06966cae450"
+  },
+  {
+    "id": "w17_p011",
+    "work": "Reger - Improvisationen 4",
+    "page": 11,
+    "box": [
+      163,
+      169,
+      2316,
+      904
+    ],
+    "image_sha256": "595320d563931208590571d1fed4bbb61f86a829e1f9af03268a83b67d227897",
+    "reference_sha256": "6423d4e00ac4ee166cc014879b00791284b4f98f0cd4f140938cbb5a390872c5"
+  },
+  {
+    "id": "w17_p012",
+    "work": "Reger - Improvisationen 4",
+    "page": 12,
+    "box": [
+      163,
+      169,
+      2316,
+      888
+    ],
+    "image_sha256": "17a79a76cac46a4082b187da59f9a5e8ef0558c5336caa8321c9c4a52d7fc3e8",
+    "reference_sha256": "45237f0f1c0dcb236d250ccd9e70456b200524e09637fd88b15ba641e675b1f8"
+  },
+  {
+    "id": "w17_p013",
+    "work": "Reger - Improvisationen 4",
+    "page": 13,
+    "box": [
+      163,
+      169,
+      2316,
+      915
+    ],
+    "image_sha256": "5bbdf8ac49c3a1f81d000a8542b287cc6612208c35d1e00691e7058baa67c97f",
+    "reference_sha256": "8cff4fbf0fc8053bd1710cec59c1de7b97afcf85649c78a785e99616a2905e7b"
+  },
+  {
+    "id": "w17_p014",
+    "work": "Reger - Improvisationen 4",
+    "page": 14,
+    "box": [
+      163,
+      169,
+      2316,
+      926
+    ],
+    "image_sha256": "40df556e0f2892eb43b4ee5c833794fcabdbb1a5f6861f943c51205db99a46dc",
+    "reference_sha256": "2942654b0766be10a3eabf289cabe91a4ce0fecf7ecc513edd592b2b1505d5c4"
+  },
+  {
+    "id": "w17_p015",
+    "work": "Reger - Improvisationen 4",
+    "page": 15,
+    "box": [
+      163,
+      169,
+      2316,
+      931
+    ],
+    "image_sha256": "7f3d3cd04e27a829ece664641d04c2a3203678c2be032887c92b334fd755c671",
+    "reference_sha256": "2e6bd27a7550fffc7cceb6a333c061ee37caa911e3b58720b56945f01eeed2e2"
+  },
+  {
+    "id": "w17_p016",
+    "work": "Reger - Improvisationen 4",
+    "page": 16,
+    "box": [
+      163,
+      169,
+      1411,
+      888
+    ],
+    "image_sha256": "8edef7289b1c092e2928f9ae0006433bb15d69d2dedfe2916ea500d3ecf9692a",
+    "reference_sha256": "75a036f1000a32fe65c299203ff6ad5a427aae996c6158bebd7d55bf7525bb0a"
+  },
+  {
+    "id": "w18_p001",
+    "work": "Reger - Improvisationen 7",
+    "page": 1,
+    "box": [
+      162,
+      202,
+      2316,
+      1095
+    ],
+    "image_sha256": "2703fc99341d065704a74dbcb04f755dd1c36763d343321ba2024ad64d59372a",
+    "reference_sha256": "df4348a5b206d9c0a9a1d2652452d2474ea22cb97b17bd458c91251bb34da50f"
+  },
+  {
+    "id": "w18_p002",
+    "work": "Reger - Improvisationen 7",
+    "page": 2,
+    "box": [
+      160,
+      169,
+      2316,
+      921
+    ],
+    "image_sha256": "281e3ba62a4e4bb511768c1dc5c831de921460cb79a83c0186acd3a788e217d3",
+    "reference_sha256": "b37d4ac04a044ef41419841b89467e58b546c20a05c00165d2278f2d8f935454"
+  },
+  {
+    "id": "w18_p004",
+    "work": "Reger - Improvisationen 7",
+    "page": 4,
+    "box": [
+      160,
+      169,
+      2316,
+      855
+    ],
+    "image_sha256": "97cb8ab22b8de8196d60d80dc4a5157c0c2c863145154bcc498f52f0c88a410e",
+    "reference_sha256": "ce3784376af9b7bf6c0c78d19e1d9537d614436031f28a409173f3d71598de49"
+  },
+  {
+    "id": "w18_p005",
+    "work": "Reger - Improvisationen 7",
+    "page": 5,
+    "box": [
+      163,
+      169,
+      2316,
+      876
+    ],
+    "image_sha256": "b5e0a1bd21fa56bf03a4b549773de88a01a2b635e96cfe32411a0dfa1a0be2b1",
+    "reference_sha256": "96a104956131672a874754d22b9b1679573a6babe2375670532e4677ff47cea8"
+  },
+  {
+    "id": "w18_p006",
+    "work": "Reger - Improvisationen 7",
+    "page": 6,
+    "box": [
+      161,
+      169,
+      2316,
+      806
+    ],
+    "image_sha256": "548110e1b93f6a1d19a815f6d88b50ff453cde829f3aa2213f25f01d8c91a5ff",
+    "reference_sha256": "2298e62e1c1526ef19fe497d1059754decf2933c49f8c897f65295a02e63f5c3"
+  },
+  {
+    "id": "w18_p007",
+    "work": "Reger - Improvisationen 7",
+    "page": 7,
+    "box": [
+      163,
+      169,
+      2316,
+      845
+    ],
+    "image_sha256": "1f3f8715390c974b383660f283c7d8b3bf820fb8a80ee2e9d04bae2877e71847",
+    "reference_sha256": "98f591b953593cf021529b838808a70b34b6aae7baf7a915adb882a2a70af6f2"
+  },
+  {
+    "id": "w18_p008",
+    "work": "Reger - Improvisationen 7",
+    "page": 8,
+    "box": [
+      161,
+      169,
+      2316,
+      917
+    ],
+    "image_sha256": "f9e869c250119cce138d359d7f9341f03224d6046a6c03ed5e2d6037109aef0d",
+    "reference_sha256": "5c6c0ac8ecd7f95f73f4ff78187a4c0ce9f94aeb92d5b50685688d92af58ebe2"
+  },
+  {
+    "id": "w18_p009",
+    "work": "Reger - Improvisationen 7",
+    "page": 9,
+    "box": [
+      163,
+      169,
+      2316,
+      931
+    ],
+    "image_sha256": "4edaea972e24a9cd3d5139c328e06a08dd094e8f5e231d1177848d9d65b202bf",
+    "reference_sha256": "e96f3a6f5f4aa61c0e9a034dc42e7dcf7baeb59d357e20e967aa312bd7f8885a"
+  },
+  {
+    "id": "w18_p010",
+    "work": "Reger - Improvisationen 7",
+    "page": 10,
+    "box": [
+      163,
+      169,
+      2316,
+      975
+    ],
+    "image_sha256": "4a784cb16bdc605ffe7cfe1bd53980109ef1b1e7b8b72c2e06157cad17fa55b1",
+    "reference_sha256": "8f2e6b3d8154b5f4f3bcb14b9cfea14cc6e49ef3d9aa32feb8fca4c95ea069a5"
+  },
+  {
+    "id": "w18_p012",
+    "work": "Reger - Improvisationen 7",
+    "page": 12,
+    "box": [
+      163,
+      169,
+      2316,
+      948
+    ],
+    "image_sha256": "3f6072a00ddced4d13b342a6902a2cd231ae541a8ee874ea1bbd9ac455a59cca",
+    "reference_sha256": "d55a215ae2614a68d0255c4bbd1df482e97f9a1c74e6677d1fdcb98af0f449cf"
+  },
+  {
+    "id": "w18_p013",
+    "work": "Reger - Improvisationen 7",
+    "page": 13,
+    "box": [
+      163,
+      169,
+      2316,
+      887
+    ],
+    "image_sha256": "3add70c2016c770b71d870c363a4a7bcaf63b251ab8bac09bb4f06a9e5643345",
+    "reference_sha256": "a3d95737871dc769fcaebac95fa589ea0f67ff7696fb8a4faad9657a1ac7d58e"
+  },
+  {
+    "id": "w18_p014",
+    "work": "Reger - Improvisationen 7",
+    "page": 14,
+    "box": [
+      163,
+      169,
+      2316,
+      928
+    ],
+    "image_sha256": "623e87ef8d1fa18c425583abb7f1048a2a93f957a2c88a3226ce7e76d128e9ca",
+    "reference_sha256": "cf95a6fa71cb5f27d6623cae14f59a9286d87fe1e096f95fe87ca8e95f165196"
+  },
+  {
+    "id": "w18_p015",
+    "work": "Reger - Improvisationen 7",
+    "page": 15,
+    "box": [
+      163,
+      169,
+      2316,
+      895
+    ],
+    "image_sha256": "6a40745e766677eab4632455fc1e362ef017fdd0ef59446b5ea1c29d30a280a2",
+    "reference_sha256": "07b4d9192f43656e581d84a20fdb3880f45219f52f8d367274ebe45f46c8027b"
+  },
+  {
+    "id": "w18_p016",
+    "work": "Reger - Improvisationen 7",
+    "page": 16,
+    "box": [
+      163,
+      169,
+      2316,
+      882
+    ],
+    "image_sha256": "8255cb11b53f7c6686e73b35b58addaa85d634f8e0dcfef5ae2379e74442ce56",
+    "reference_sha256": "d88f86bc27b791864631315d72f91a67624dbcdbf2c088dec7ba799ce557bfea"
+  },
+  {
+    "id": "w18_p017",
+    "work": "Reger - Improvisationen 7",
+    "page": 17,
+    "box": [
+      163,
+      169,
+      2316,
+      933
+    ],
+    "image_sha256": "5c18ad68dd0132ca4e8cdc38217bf60f91c5ddea0a1ac1aba309f8a718196a97",
+    "reference_sha256": "5c908f3a35fdbefc12a7266aac56fc25c9996b359ba516bd7123f4327500f1ca"
+  },
+  {
+    "id": "w18_p018",
+    "work": "Reger - Improvisationen 7",
+    "page": 18,
+    "box": [
+      163,
+      169,
+      2316,
+      869
+    ],
+    "image_sha256": "2e6c0a44190a0b4a30a096e30def2ed9b03f012d7944e4e35bf0c1eeecfe9390",
+    "reference_sha256": "f5b4a8348ed6cb21c95beaa7d49daf5deebf8a302e4c08c67b8b84f0bbde3062"
+  },
+  {
+    "id": "w18_p019",
+    "work": "Reger - Improvisationen 7",
+    "page": 19,
+    "box": [
+      163,
+      169,
+      2316,
+      883
+    ],
+    "image_sha256": "f0923d3da1b0f41ac6fc33a440162af6d6d76c3b6cbdaedd8e9d7a463408e8e7",
+    "reference_sha256": "3beb175225a83ae23b0d055c1e1b9faa1401f2be8bcfd915f982ceffd0018d96"
+  },
+  {
+    "id": "w18_p020",
+    "work": "Reger - Improvisationen 7",
+    "page": 20,
+    "box": [
+      160,
+      169,
+      2316,
+      893
+    ],
+    "image_sha256": "7bbdc7f30ca4a5343c0be16d0994a721099fb624befb8b05344fccb3f7a62aed",
+    "reference_sha256": "110448a6c8f64d08122a8e723300f378fcc4cd56d743932247dc761c45bce660"
+  },
+  {
+    "id": "w18_p021",
+    "work": "Reger - Improvisationen 7",
+    "page": 21,
+    "box": [
+      163,
+      169,
+      2316,
+      953
+    ],
+    "image_sha256": "852ec9cf23b0b78d24297db0f3e53f7b503a4d995ed64affd5cc87ae179deea6",
+    "reference_sha256": "705e3722f9acaf73943979b4b2559dcb53385097183a02b9c2888afa2db7f917"
+  },
+  {
+    "id": "w18_p022",
+    "work": "Reger - Improvisationen 7",
+    "page": 22,
+    "box": [
+      160,
+      169,
+      2316,
+      919
+    ],
+    "image_sha256": "f9eb0215721d30f846b437e23d9d4a9ba6c147e8faf8330bd0e318ab655e0511",
+    "reference_sha256": "fb95b88e31a07f06b74a605d80afdc20306d89276d09e3eeda9390060e7a324e"
+  },
+  {
+    "id": "w18_p023",
+    "work": "Reger - Improvisationen 7",
+    "page": 23,
+    "box": [
+      163,
+      169,
+      2316,
+      910
+    ],
+    "image_sha256": "89b3523e1cffa0db7a936532650f53f9302e9cea8368141f2ac3d0689a3054db",
+    "reference_sha256": "4167e9b2e4ed0eb2d40567eb7a327951c123c4630a80baddd1db1f3aa22b5df0"
+  },
+  {
+    "id": "w18_p024",
+    "work": "Reger - Improvisationen 7",
+    "page": 24,
+    "box": [
+      160,
+      169,
+      2316,
+      908
+    ],
+    "image_sha256": "82697f20b413fa4515096c1de0a343c2bea2313c815f4c0b944020e87cd05a5e",
+    "reference_sha256": "12d87be8b3a34eaf9d46f2d79dd0ac290ad627fed0029802514a508dc9e0a20b"
+  },
+  {
+    "id": "w18_p025",
+    "work": "Reger - Improvisationen 7",
+    "page": 25,
+    "box": [
+      163,
+      169,
+      2316,
+      857
+    ],
+    "image_sha256": "d13bb6e9ed417ea53f7a1639e4b6e67a7c60f86a3ad09ec1ec4f0a9246e2e6cc",
+    "reference_sha256": "f28e318b81e7f9466cdec1192e9d3f1f1d48fcafa4d53cfd079ab0b5f8e5da43"
+  },
+  {
+    "id": "w18_p026",
+    "work": "Reger - Improvisationen 7",
+    "page": 26,
+    "box": [
+      160,
+      169,
+      2377,
+      893
+    ],
+    "image_sha256": "4d85b8cb1a6ce7559ec7c4535c8e68e51c77848e9ab08707032eddbba6506db5",
+    "reference_sha256": "d624c59725e094a58ddd809e4b5d6127c090876a789c586ea71b83ae0490ae34"
+  },
+  {
+    "id": "w18_p027",
+    "work": "Reger - Improvisationen 7",
+    "page": 27,
+    "box": [
+      163,
+      169,
+      2316,
+      875
+    ],
+    "image_sha256": "e7703a73a002695fe3ad689de143c80d72998632f834650ade6030f33bda32d9",
+    "reference_sha256": "71e36cea2799b98753d6b1a4eef72f97ce376110c750c1930fd32fa0f302a68d"
+  },
+  {
+    "id": "w19_p001",
+    "work": "Reger - Improvisationen 8",
+    "page": 1,
+    "box": [
+      162,
+      202,
+      2316,
+      1123
+    ],
+    "image_sha256": "915d9562e1427f7bd465fbebbf458a874932977995968957b2821860d9f54469",
+    "reference_sha256": "89200b831053a5b635457d0a1f93226966a551816b7a27f95c42245bf8470bf5"
+  },
+  {
+    "id": "w19_p002",
+    "work": "Reger - Improvisationen 8",
+    "page": 2,
+    "box": [
+      160,
+      168,
+      2316,
+      957
+    ],
+    "image_sha256": "a809fc625f732534e8516df946f27020ca14c0f127fd218f53a7f6ffc7cf9920",
+    "reference_sha256": "e5cdbf12bbb22b80c7b629cd92c152543dca5c9f9e5782a1f15800e817e27e38"
+  },
+  {
+    "id": "w19_p003",
+    "work": "Reger - Improvisationen 8",
+    "page": 3,
+    "box": [
+      163,
+      168,
+      2316,
+      921
+    ],
+    "image_sha256": "808cea7049eef548125c51b142591d3e18204812e1bc56db1816a15085211580",
+    "reference_sha256": "69afa2595051661e9e0912fb3fce4bdfde6bd18ae9544dcc4f967c3189f3ca39"
+  },
+  {
+    "id": "w19_p005",
+    "work": "Reger - Improvisationen 8",
+    "page": 5,
+    "box": [
+      163,
+      168,
+      2316,
+      948
+    ],
+    "image_sha256": "7a2bcf44101d9f988b64cfc19070b813198468e4e201181e5651526a89968731",
+    "reference_sha256": "e19289f17d7978a1b45773bc801053c0db0c9405fb127ab7772f81b8248a6ea2"
+  },
+  {
+    "id": "w19_p006",
+    "work": "Reger - Improvisationen 8",
+    "page": 6,
+    "box": [
+      161,
+      168,
+      2316,
+      907
+    ],
+    "image_sha256": "219664a9dbac3db12b7ceb7262c35f05c7d77334b19500f65025712f3f675309",
+    "reference_sha256": "c2dde7d9e3cba51a57672f327faf72cb0cb6a2a064a5918fa2132081e76a4e0a"
+  },
+  {
+    "id": "w19_p007",
+    "work": "Reger - Improvisationen 8",
+    "page": 7,
+    "box": [
+      163,
+      168,
+      2316,
+      884
+    ],
+    "image_sha256": "19704f46121b7d88aa207f74bba4d41e7f88581a9c412aab0d77aa03e3d712bf",
+    "reference_sha256": "c292a4a96f982ab386786db2d7f5cb2f9f95865b009b323abf093f361a7a5196"
+  },
+  {
+    "id": "w19_p008",
+    "work": "Reger - Improvisationen 8",
+    "page": 8,
+    "box": [
+      161,
+      168,
+      2316,
+      964
+    ],
+    "image_sha256": "c0096afa41f862aa3e363fddd641caf29494ca57f6276677cb15e2de3bfb8111",
+    "reference_sha256": "539f47f17bb771ee018cc892104ff81d95b661b1dad346571ad7d572075f7565"
+  },
+  {
+    "id": "w19_p009",
+    "work": "Reger - Improvisationen 8",
+    "page": 9,
+    "box": [
+      163,
+      168,
+      2316,
+      933
+    ],
+    "image_sha256": "75b48cd1b125a6cd39c227cb1a7b2e9ccbce722cf30f8a129f1da2c89013b69d",
+    "reference_sha256": "5b55d6dc13d4c2e72b6741c92adf05d9ec66076f19493bbad8555a62fc41e876"
+  },
+  {
+    "id": "w19_p011",
+    "work": "Reger - Improvisationen 8",
+    "page": 11,
+    "box": [
+      163,
+      168,
+      2316,
+      930
+    ],
+    "image_sha256": "e2bde9a4265c157310744086ac28f8200c30c64da18934bd9efebdf03673669d",
+    "reference_sha256": "cf9eb1a204eee287336e8e8aae277de127a319031a9de60a7c7f5d9d169be1b3"
+  },
+  {
+    "id": "w19_p012",
+    "work": "Reger - Improvisationen 8",
+    "page": 12,
+    "box": [
+      163,
+      128,
+      2316,
+      959
+    ],
+    "image_sha256": "01110e6ce5c94dfef4ced59d13973965608b5807a170c78bd81a771228367284",
+    "reference_sha256": "a5d244a3f4b4ff98bccf893559592189206397d374a191dce61b342410752e9f"
+  },
+  {
+    "id": "w19_p013",
+    "work": "Reger - Improvisationen 8",
+    "page": 13,
+    "box": [
+      163,
+      168,
+      2360,
+      999
+    ],
+    "image_sha256": "63887418c00091603e7185169437e1b0d7cdd0d9e62d844095781d08e1bdbf12",
+    "reference_sha256": "26c432bd08b33b55ffde812f0e2dcc1777ee33dd60c678d3cfeb62d972cb8603"
+  },
+  {
+    "id": "w19_p015",
+    "work": "Reger - Improvisationen 8",
+    "page": 15,
+    "box": [
+      163,
+      168,
+      2358,
+      933
+    ],
+    "image_sha256": "c80a81969fff3442b58d4169a21107df076cc492bcb225f4921817d229669e01",
+    "reference_sha256": "2e95dafa83fbefec093f0a4a84767bb6a87194ae2c119013e90a346312d95868"
+  },
+  {
+    "id": "w19_p020",
+    "work": "Reger - Improvisationen 8",
+    "page": 20,
+    "box": [
+      160,
+      168,
+      2316,
+      1030
+    ],
+    "image_sha256": "ad7ee1c5e9788b3dad4f66c20dcf44a60f246595074d2517cb02f06743c1ab46",
+    "reference_sha256": "f2723441ab17add4bc06c3562bde3be2bf71a31c942ce09e556e8e2ca07c057b"
+  },
+  {
+    "id": "w19_p032",
+    "work": "Reger - Improvisationen 8",
+    "page": 32,
+    "box": [
+      161,
+      168,
+      2316,
+      940
+    ],
+    "image_sha256": "470117a946fa5e88303ece52cbb36f743a5fb746b61d807c701859a2dc6fdca4",
+    "reference_sha256": "a06a4fe21b944fe511fd99e8458d4e343367808837facc330b12bfa8a76c348e"
+  },
+  {
+    "id": "w19_p034",
+    "work": "Reger - Improvisationen 8",
+    "page": 34,
+    "box": [
+      161,
+      168,
+      2316,
+      894
+    ],
+    "image_sha256": "4191c49b76d23c418299f6932351bf9a9771b4072d27c0099ab6d313eed55ea6",
+    "reference_sha256": "1463daa6ea143af5b1645c2b72cbf349b15e397d50b1b2064ce484cfbc04ba92"
+  },
+  {
+    "id": "w19_p035",
+    "work": "Reger - Improvisationen 8",
+    "page": 35,
+    "box": [
+      163,
+      168,
+      2316,
+      920
+    ],
+    "image_sha256": "1673dfc04e71f77f4f893bb6c7a3a61df5155b1e15360ab3d5b74a3336fe2032",
+    "reference_sha256": "31d31b296a98b9f9bb95d3257d62c8c2d9a65fffbfa0909ff7e5e22199b7b86a"
+  },
+  {
+    "id": "w19_p036",
+    "work": "Reger - Improvisationen 8",
+    "page": 36,
+    "box": [
+      161,
+      168,
+      2316,
+      939
+    ],
+    "image_sha256": "e30fc5b061b212aa3d7f5737be93a3543e5223ce5d16951af56e86aaea3a8a9b",
+    "reference_sha256": "85932bd1e6c5571cb0ec0eb32b48803d1352c991ac9f2cd45696db53bc9756cd"
+  },
+  {
+    "id": "w19_p038",
+    "work": "Reger - Improvisationen 8",
+    "page": 38,
+    "box": [
+      161,
+      168,
+      2316,
+      859
+    ],
+    "image_sha256": "3b6a096e69b767b12ec666db8e6524116220368dd7f0764f8ce87d03d8f0ad2a",
+    "reference_sha256": "6de5bf86f99ae26e4fb6ef53264b0c211ae42e91d5d96477ca65655e1e6edff2"
+  },
+  {
+    "id": "w19_p040",
+    "work": "Reger - Improvisationen 8",
+    "page": 40,
+    "box": [
+      160,
+      168,
+      2365,
+      933
+    ],
+    "image_sha256": "03ea1e2f9c6bede19d395a53d04f06392edfac8ed8052f05178b73fe32d1e3ed",
+    "reference_sha256": "6e670d24ca1dc1ad6e621b95d83fc2b8c2c634aa113dd94692a5ba982e1d2a73"
+  },
+  {
+    "id": "w19_p043",
+    "work": "Reger - Improvisationen 8",
+    "page": 43,
+    "box": [
+      163,
+      148,
+      2316,
+      918
+    ],
+    "image_sha256": "664872620b7944d0e9baa71d7e0b4e62d36135d5ab7f9b7cff1f87d488e2f9be",
+    "reference_sha256": "aa895ae3d12987d62f025d3719e6a940129d37f837993aa0b7ce2ed2eea081e9"
+  },
+  {
+    "id": "w19_p044",
+    "work": "Reger - Improvisationen 8",
+    "page": 44,
+    "box": [
+      160,
+      168,
+      2316,
+      999
+    ],
+    "image_sha256": "f41867dec906b5399f096e3b830b8dd165140dd35410aacb4c78f7a4905ddf3f",
+    "reference_sha256": "802178dd59deb5fb464f89be21bec25a9f637150ff05558029decce9c229497a"
+  },
+  {
+    "id": "w19_p045",
+    "work": "Reger - Improvisationen 8",
+    "page": 45,
+    "box": [
+      163,
+      168,
+      2316,
+      938
+    ],
+    "image_sha256": "2b63f82164b6319bc82603ef6237071f57c18a8154d8726d0016b38f97495192",
+    "reference_sha256": "4a7c3db8045a8ae3e6413f6e692ad045d7213a8481e6d2e64c8b4efae9e955dd"
+  },
+  {
+    "id": "w19_p046",
+    "work": "Reger - Improvisationen 8",
+    "page": 46,
+    "box": [
+      160,
+      133,
+      2316,
+      1135
+    ],
+    "image_sha256": "2fa5199f333b575a37e1dfc41bb12fdd413443ebb86507977a41348af873d88f",
+    "reference_sha256": "34d572a550218d6d9194e5a91c46e3bc9459c45d0ffeb3fa34816f718ab832cd"
+  },
+  {
+    "id": "w19_p047",
+    "work": "Reger - Improvisationen 8",
+    "page": 47,
+    "box": [
+      163,
+      168,
+      2315,
+      856
+    ],
+    "image_sha256": "f07de2533ff141f7f9f815342ddce88cc328d8b98d881e62e04d8aedfe5e2fef",
+    "reference_sha256": "68433294699e0a6cdcba5d45d7553ddad2d86333e94af8e541fdc8c79d888089"
+  },
+  {
+    "id": "w23_p001",
+    "work": "Scriabin - Prelude Op 11 no 14",
+    "page": 1,
+    "box": [
+      162,
+      202,
+      2316,
+      1117
+    ],
+    "image_sha256": "f0f04d48c60d2630388f88c459324f49dcb819d47a015a69476d81c9a6cb341a",
+    "reference_sha256": "3dbacf3934ea9ded4c612c44831249b01709f67c096155c6f4e76590cd8ce60f"
+  },
+  {
+    "id": "w23_p003",
+    "work": "Scriabin - Prelude Op 11 no 14",
+    "page": 3,
+    "box": [
+      163,
+      169,
+      2316,
+      827
+    ],
+    "image_sha256": "978841063c5afa47711ccc8890382b670bdc6d4a830850e9c47106c2cea3e0dc",
+    "reference_sha256": "37cb561911024043f86c317123a757d0dbc308cce90c22b98fa4edfb9617b3c9"
+  },
+  {
+    "id": "w23_p015",
+    "work": "Scriabin - Prelude Op 11 no 14",
+    "page": 15,
+    "box": [
+      163,
+      169,
+      2316,
+      820
+    ],
+    "image_sha256": "d2c5d9436bdbde43b7ab45c297ec606d95079a912e5d6fbc30ac50d4160e84e4",
+    "reference_sha256": "9f0734225a8ece76b449b15c1d4443f039a8ebfb5291ba454397aed4e81c9120"
+  },
+  {
+    "id": "w23_p018",
+    "work": "Scriabin - Prelude Op 11 no 14",
+    "page": 18,
+    "box": [
+      163,
+      169,
+      2316,
+      817
+    ],
+    "image_sha256": "c92fd2cef5440c20db8402c44ec28c513c422ffffd67dad5458ba29e8192227f",
+    "reference_sha256": "dc6b06cba9e369557f0847f222e13a6d4b2155ddfa4dd2e81b23ec1d43d224ca"
+  },
+  {
+    "id": "w24_p001",
+    "work": "Webern - Variations Op 27 III",
+    "page": 1,
+    "box": [
+      162,
+      202,
+      2316,
+      1090
+    ],
+    "image_sha256": "8c506d242fc7fa8272f5268cb4811dd3ca6814e18567a054397f21ed7e67f533",
+    "reference_sha256": "07bcdd626c1a642b8947495e8ae8cb6a9c2cffeab29dc4f3a01c535682066402"
+  },
+  {
+    "id": "w24_p002",
+    "work": "Webern - Variations Op 27 III",
+    "page": 2,
+    "box": [
+      160,
+      169,
+      2316,
+      880
+    ],
+    "image_sha256": "2742e64bd223c9055629bacba178c1306c4d1b26543ee6fe5c33d8f392dee0fc",
+    "reference_sha256": "6c9ed7e14bef8e2fc778eb380decbea12d39eff2069f608e9778bd82b58d3336"
+  },
+  {
+    "id": "w24_p003",
+    "work": "Webern - Variations Op 27 III",
+    "page": 3,
+    "box": [
+      163,
+      169,
+      2316,
+      898
+    ],
+    "image_sha256": "c829de169d7bd9c99779914dbc1191fc3c70d16c005ce724839dc5b531696594",
+    "reference_sha256": "f4616019031692433386cea710266fa0b88ec975af4c102af071fcce2b7cb466"
+  },
+  {
+    "id": "w24_p004",
+    "work": "Webern - Variations Op 27 III",
+    "page": 4,
+    "box": [
+      160,
+      169,
+      2316,
+      864
+    ],
+    "image_sha256": "51fe44ed171e08f0afe3bfb0dc0d491302ab07af36d34d99308f5371f7dabdfa",
+    "reference_sha256": "fbf698a1eb0b280519a8b2e3f1bdbd6395fe5792cd96d76a7e51e82b8c3cd753"
+  },
+  {
+    "id": "w24_p007",
+    "work": "Webern - Variations Op 27 III",
+    "page": 7,
+    "box": [
+      163,
+      169,
+      2316,
+      865
+    ],
+    "image_sha256": "1708f8314f6d10c3733ba81fad45c54d712afa70c1a7a8efd5966ec7c488f13e",
+    "reference_sha256": "2d0500a2c6f06aa20212432fd489db359d7a152e3713d13d866ff956913b28ff"
+  },
+  {
+    "id": "w24_p008",
+    "work": "Webern - Variations Op 27 III",
+    "page": 8,
+    "box": [
+      161,
+      169,
+      2316,
+      891
+    ],
+    "image_sha256": "d4fa6268a0d890bc1c21d9d9c7c178c33561fbaefaa84115e7388ed0f6e3c177",
+    "reference_sha256": "32faf78bb3a4013176b936b203fac2b28f6e5b05407cc7b912d267849b8c511b"
+  },
+  {
+    "id": "w24_p009",
+    "work": "Webern - Variations Op 27 III",
+    "page": 9,
+    "box": [
+      163,
+      169,
+      2316,
+      897
+    ],
+    "image_sha256": "73569761a9654d285dac099feb137952dd201be1b79f172bea048de8d79d7313",
+    "reference_sha256": "ddbba324fad2c7b5893d95d92b6c861b4846fe235fc438db339a7ebcb5a8d1de"
+  },
+  {
+    "id": "w24_p010",
+    "work": "Webern - Variations Op 27 III",
+    "page": 10,
+    "box": [
+      163,
+      169,
+      2316,
+      958
+    ],
+    "image_sha256": "93c35870754dc4b0291b95e5c2407b2b6a56d2ed4f1134f770bb466fe7677f46",
+    "reference_sha256": "5b9b58acfa1d3ae7f3fb82e5e5f1737f2137d0df5158a969f377153bb88ac4b2"
+  },
+  {
+    "id": "w24_p011",
+    "work": "Webern - Variations Op 27 III",
+    "page": 11,
+    "box": [
+      163,
+      169,
+      2324,
+      914
+    ],
+    "image_sha256": "9b257cf8a373e0e17f02680590bf0dd41d468da4d29654b19580bd6a206923e7",
+    "reference_sha256": "751be1e44291af12849a7057dd859d08ddd304fafa5e876190634a74f50abcaf"
+  },
+  {
+    "id": "w24_p012",
+    "work": "Webern - Variations Op 27 III",
+    "page": 12,
+    "box": [
+      163,
+      169,
+      2316,
+      833
+    ],
+    "image_sha256": "832ef419f5c59220d648c7cfed7b8d35827c1cb0de5c66c737b6bc8b17580099",
+    "reference_sha256": "86759cc5984a1e4e2335b6ef3dbe024ed5ed4059b5974b011274d6b4c4882ba2"
+  },
+  {
+    "id": "w24_p013",
+    "work": "Webern - Variations Op 27 III",
+    "page": 13,
+    "box": [
+      163,
+      169,
+      2443,
+      886
+    ],
+    "image_sha256": "bfbba9369b7a17dc124e6b56efbb7bf27908c1002bcfe3ee1da0bb410fd662df",
+    "reference_sha256": "5ea67be2b7f0bbfd55df5c0cd15ff4293f8bf0cdd8c8bee1cc90a563fff6f782"
+  },
+  {
+    "id": "w24_p018",
+    "work": "Webern - Variations Op 27 III",
+    "page": 18,
+    "box": [
+      163,
+      169,
+      2316,
+      915
+    ],
+    "image_sha256": "492e3d348bff009f954b5b02d5cf04f6fa86ff331d742c6cfb0c637ac62c94f7",
+    "reference_sha256": "811103e9b147686aa8d922cec00320efff14229de060e0f4a3a85e2e199f38be"
+  },
+  {
+    "id": "w24_p019",
+    "work": "Webern - Variations Op 27 III",
+    "page": 19,
+    "box": [
+      163,
+      169,
+      2316,
+      833
+    ],
+    "image_sha256": "c1fac781306e435825e9a8cac47d5beaece7a48434511b800b8373ba04b5715b",
+    "reference_sha256": "9b14b3a8116d1881d826f09ae16cfb6df116ec08362710b79c3f41c7f5feb0a6"
+  },
+  {
+    "id": "w24_p020",
+    "work": "Webern - Variations Op 27 III",
+    "page": 20,
+    "box": [
+      160,
+      147,
+      2316,
+      844
+    ],
+    "image_sha256": "10b76bde150830613fbedf3e9af42ea31ae4e216429d41f3e7fe5ca777b51232",
+    "reference_sha256": "6c374a45beb289a8e1670ba98c6444484802c30de57e4d02c441f98657c77942"
+  },
+  {
+    "id": "w24_p021",
+    "work": "Webern - Variations Op 27 III",
+    "page": 21,
+    "box": [
+      163,
+      169,
+      2316,
+      899
+    ],
+    "image_sha256": "bedc114c6aed869caca4809ffe80078f890a93c0a02b388f9d3f7570f065c614",
+    "reference_sha256": "8e9875df80b75f2d3cd7446dd0ced971959a187df10d8ee50f8d638ddb795281"
+  },
+  {
+    "id": "w24_p022",
+    "work": "Webern - Variations Op 27 III",
+    "page": 22,
+    "box": [
+      160,
+      169,
+      2316,
+      896
+    ],
+    "image_sha256": "4edb2596544db79bef1889b17adfb697e96ccee7e6670feb1bb3bedfddcffcfd",
+    "reference_sha256": "c18dacff698b00e8b72b2ed787496108eac15478f534fcfc35a6ded4ddbe6382"
+  },
+  {
+    "id": "w24_p023",
+    "work": "Webern - Variations Op 27 III",
+    "page": 23,
+    "box": [
+      163,
+      169,
+      2316,
+      870
+    ],
+    "image_sha256": "5778e8cb345c350d6c5251a863b13626220728d3852ab6af695f54893636874d",
+    "reference_sha256": "53de4063e4a5935c48d9c9c3766a79afdf5b0bffd1a936b1224f79f11ae81f03"
+  }
+]

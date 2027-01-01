@@ -405,10 +405,10 @@ def add_musicxml_direction(measure: ET.Element, event: dict[str, Any]) -> None:
 def semantic_to_musicxml(semantics: dict[str, Any]) -> ET.ElementTree:
     root = ET.Element("score-partwise", {"version": "4.0"})
     work = ET.SubElement(root, "work")
-    add_text(work, "work-title", "OMR V2.1 draft export")
+    add_text(work, "work-title", "MusicXML draft export")
     identification = ET.SubElement(root, "identification")
     encoding = ET.SubElement(identification, "encoding")
-    add_text(encoding, "software", "OMR V2.1 semantic draft exporter")
+    add_text(encoding, "software", "MusicXML semantic draft exporter")
     part_list = ET.SubElement(root, "part-list")
     for part in semantics.get("parts", []):
         score_part = ET.SubElement(part_list, "score-part", {"id": part["id"]})
@@ -507,4 +507,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

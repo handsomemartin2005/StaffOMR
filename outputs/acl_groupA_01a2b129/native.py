@@ -72,7 +72,3 @@ def main():
         print(domain, sum(r["exact"] for r in sub),len(sub), Counter(str(r["kern"].get("error","ok")) for r in sub), flush=True)
 if __name__ == "__main__":
     main()
-
-
-
-

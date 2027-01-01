@@ -1,0 +1,424 @@
+{
+  "dataset": "MSU-Bench",
+  "dataset_revision": "46a26a8628ecfa8e8d5693992cee205cbf48da48",
+  "selection_seed": 20261230,
+  "selection_rule": {
+    "page_units": 10,
+    "unit": "one PDF page from one score",
+    "source_candidates": "questions with an explicit printed measure label",
+    "task_quotas": {
+      "note": 1,
+      "pitch": 5,
+      "rest": 4
+    },
+    "all_candidate_questions_on_selected_pages": true,
+    "chosen_before_model_inference": true,
+    "location_review": "passed"
+  },
+  "parquet_sha256": {
+    "flat/test-00000-of-00001.parquet": "cdc534d307e0b8edb01db7f051e1a2c4cbae3d5f4af1d285e636c7a56490e376",
+    "nested/test-00000-of-00003.parquet": "12ee2cd9c3f462c8543361afde999fb35a02bc7a5147fe46ca43993e59d2c12a",
+    "nested/test-00001-of-00003.parquet": "e6cfb9e572908b0f6c8a28b1503c078629cf3fe5b8d6527d4199f2c280cb54c1",
+    "nested/test-00002-of-00003.parquet": "774ead14fb5bf54ee062a816547c56021a9c08474575c2f0ce045a6b6b9f3902"
+  },
+  "page_units": [
+    {
+      "song_id": "Intermezzo_Op._118_No._2_A_Major_unedited_-_Johannes_Brahms",
+      "page": 5,
+      "pdf_sha256": "d84cd8841fea533965c76badde2aeb1f88bd1269b49a08db350d5d1117ca68e0",
+      "page_sha256": "de9d73c10fa58794454397395a6504eebbf71ca473cc9f282d248249eef0ad4d",
+      "source_parquet": "nested/test-00001-of-00003.parquet",
+      "question_ids": [
+        "q0724"
+      ]
+    },
+    {
+      "song_id": "Allegro_Appassionato_Cello__Piano_Saint-Sans",
+      "page": 2,
+      "pdf_sha256": "2a8c778db55c59a635eb3b81325803673b25bc68cd79713e08ec59f4e6c3d362",
+      "page_sha256": "aee6329229889130dee347a6cbd554f2d931bc85e9a63de7ff726a99700646b1",
+      "source_parquet": "nested/test-00000-of-00003.parquet",
+      "question_ids": [
+        "q0030"
+      ]
+    },
+    {
+      "song_id": "Bach_Fugue_in_G_Minor_BWV_542_Piano_solo",
+      "page": 3,
+      "pdf_sha256": "f1eaf564f7d1c0293317f727b8f0d5a696e53656f19b5c8336d77a520558a813",
+      "page_sha256": "e91f11116dba4e53e176ad6c94d8e280eaf0038d54766ce53e266bcdce8bcb2f",
+      "source_parquet": "nested/test-00000-of-00003.parquet",
+      "question_ids": [
+        "q0052"
+      ]
+    },
+    {
+      "song_id": "Lied_Ohne_Worte_-_Songs_without_words_-_Mendelssohn_-_Op.19_No.4__Felix_Mendelssohn_Felix_Mendelssohn_-_Lied_Ohne_Worte_-_Op.19_No.4_-__Arr._Lee_Toone",
+      "page": 1,
+      "pdf_sha256": "d3ec60863310567b45e3f8649b0b68a64f8aea358d72a2f5e653d4b0476bc27e",
+      "page_sha256": "cf0bec4351234ec29599fa5c83adb13e7a6d8c8cff355e7f7d72a411426ecb14",
+      "source_parquet": "nested/test-00001-of-00003.parquet",
+      "question_ids": [
+        "q0832",
+        "q0833"
+      ]
+    },
+    {
+      "song_id": "Piano_Sonata_No.11_in_A_major-K.331W._A._Mozart",
+      "page": 5,
+      "pdf_sha256": "9f1da0f1a572ba4d5c329b063106dc810c8bcecb2c166c48757b731bc7d2a632",
+      "page_sha256": "9b0690d14dbcee672e20122cc679a77a1172642a6c7cbe311cb20721533c9285",
+      "source_parquet": "nested/test-00002-of-00003.parquet",
+      "question_ids": [
+        "q1216"
+      ]
+    },
+    {
+      "song_id": "Beethoven_-_Sonata_No._23_Op._57_Appassionata",
+      "page": 2,
+      "pdf_sha256": "5b07b04501a350e2f8e51e7827c37516da667147c4ca308f6a1a9bccdd5cf8e0",
+      "page_sha256": "cd83381cfd375b7ddb417accf53ae1e5e83ceec366c252d8d6771a55d9013872",
+      "source_parquet": "nested/test-00000-of-00003.parquet",
+      "question_ids": [
+        "q0088"
+      ]
+    },
+    {
+      "song_id": "Schubert_Franz_-_Schwanengesang_D.957_No.4_-_Stndchen",
+      "page": 1,
+      "pdf_sha256": "733fca98f014499219d71be9ec7b5a617e6d54cf1f6915ae786d679cd8b7e82f",
+      "page_sha256": "b19331fa1628e9a29694024ad24360f31b1ddf1198c7256dad382246b13a4bc6",
+      "source_parquet": "nested/test-00002-of-00003.parquet",
+      "question_ids": [
+        "q1470"
+      ]
+    },
+    {
+      "song_id": "Butterfly_Sommerfugl_Op._43_No._1__Edvard_Grieg_Edward_Grieg",
+      "page": 2,
+      "pdf_sha256": "b5a6b826ee09f5fa3ddf733424fadb2732f8d59f98e331b02348c4542d85c7f4",
+      "page_sha256": "060c044f562a232687c2f892db9555efbb7161ed77d13a74b5292cdb423ef536",
+      "source_parquet": "nested/test-00000-of-00003.parquet",
+      "question_ids": [
+        "q0198"
+      ]
+    },
+    {
+      "song_id": "Frdric_Chopin_Ballade_No.3_in_A-flat_major_Op.47",
+      "page": 1,
+      "pdf_sha256": "9ac36ddc9fd97494c38a0054020c8932e9d4b35f85a74cfb8689d3b1566cde70",
+      "page_sha256": "3c68b083a96e2ff230b7607a6b7f9b423e879c1794a3efc8a82ac687c802be1f",
+      "source_parquet": "nested/test-00000-of-00003.parquet",
+      "question_ids": [
+        "q0462"
+      ]
+    },
+    {
+      "song_id": "Joseph_Haydn_-_String_quartet_-_Op._76_no.5_in_D_major_-_Movement_I",
+      "page": 1,
+      "pdf_sha256": "527fb248769e281a7175a7fbc8796023ae916fa2ab6a77ce1215144ef8efb35a",
+      "page_sha256": "e8956b1ae2bac2d0e38c1ca8e253c682ebf84c88ded4a7de84050df3b8674b5e",
+      "source_parquet": "nested/test-00001-of-00003.parquet",
+      "question_ids": [
+        "q0796"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q0030",
+      "region": "s003_m028",
+      "page": 2,
+      "region_geometry": {
+        "region": "s003_m028",
+        "page": 2,
+        "system": 2,
+        "staves": 3,
+        "staff_x": [
+          [
+            8.6,
+            187.16
+          ],
+          [
+            8.6,
+            187.16
+          ],
+          [
+            8.6,
+            187.16
+          ]
+        ],
+        "system_x": [
+          8.6,
+          187.16
+        ]
+      }
+    },
+    {
+      "id": "q0052",
+      "region": "s005_m030",
+      "page": 3,
+      "region_geometry": {
+        "region": "s005_m030",
+        "page": 3,
+        "system": 1,
+        "staves": 2,
+        "staff_x": [
+          [
+            8.455,
+            415.782
+          ],
+          [
+            8.455,
+            415.782
+          ]
+        ],
+        "system_x": [
+          8.455,
+          415.782
+        ]
+      }
+    },
+    {
+      "id": "q0088",
+      "region": "s008_m027",
+      "page": 2,
+      "region_geometry": {
+        "region": "s008_m027",
+        "page": 2,
+        "system": 4,
+        "staves": 2,
+        "staff_x": [
+          [
+            8.28,
+            277.72
+          ],
+          [
+            8.28,
+            277.72
+          ]
+        ],
+        "system_x": [
+          8.28,
+          277.72
+        ]
+      }
+    },
+    {
+      "id": "q0198",
+      "region": "s017_m027",
+      "page": 2,
+      "region_geometry": {
+        "region": "s017_m027",
+        "page": 2,
+        "system": 2,
+        "staves": 2,
+        "staff_x": [
+          [
+            8.819,
+            406.311
+          ],
+          [
+            8.819,
+            406.311
+          ]
+        ],
+        "system_x": [
+          8.819,
+          406.311
+        ]
+      }
+    },
+    {
+      "id": "q0462",
+      "region": "s039_m020",
+      "page": 1,
+      "region_geometry": {
+        "region": "s039_m020",
+        "page": 1,
+        "system": 4,
+        "staves": 2,
+        "staff_x": [
+          [
+            725.388,
+            967.339
+          ],
+          [
+            725.388,
+            967.339
+          ]
+        ],
+        "system_x": [
+          725.388,
+          967.339
+        ]
+      }
+    },
+    {
+      "id": "q0724",
+      "region": "s061_m110",
+      "page": 5,
+      "region_geometry": {
+        "region": "s061_m110",
+        "page": 5,
+        "system": 4,
+        "staves": 2,
+        "staff_x": [
+          [
+            8.28,
+            211.32
+          ],
+          [
+            8.28,
+            211.32
+          ]
+        ],
+        "system_x": [
+          8.28,
+          211.32
+        ]
+      }
+    },
+    {
+      "id": "q0796",
+      "region": "s067_m014",
+      "page": 1,
+      "region_geometry": {
+        "region": "s067_m014",
+        "page": 1,
+        "system": 3,
+        "staves": 4,
+        "staff_x": [
+          [
+            678.52,
+            870.04
+          ],
+          [
+            678.52,
+            870.04
+          ],
+          [
+            678.52,
+            870.04
+          ],
+          [
+            678.52,
+            870.04
+          ]
+        ],
+        "system_x": [
+          678.52,
+          870.04
+        ]
+      }
+    },
+    {
+      "id": "q0832",
+      "region": "s070_m004",
+      "page": 1,
+      "region_geometry": {
+        "region": "s070_m004",
+        "page": 1,
+        "system": 2,
+        "staves": 2,
+        "staff_x": [
+          [
+            424.516,
+            725.645
+          ],
+          [
+            424.516,
+            725.645
+          ]
+        ],
+        "system_x": [
+          424.516,
+          725.645
+        ]
+      }
+    },
+    {
+      "id": "q0833",
+      "region": "s070_m003",
+      "page": 1,
+      "region_geometry": {
+        "region": "s070_m003",
+        "page": 1,
+        "system": 2,
+        "staves": 2,
+        "staff_x": [
+          [
+            8.548,
+            424.516
+          ],
+          [
+            8.548,
+            424.516
+          ]
+        ],
+        "system_x": [
+          8.548,
+          424.516
+        ]
+      }
+    },
+    {
+      "id": "q1216",
+      "region": "s102_m067",
+      "page": 5,
+      "region_geometry": {
+        "region": "s102_m067",
+        "page": 5,
+        "system": 5,
+        "staves": 2,
+        "staff_x": [
+          [
+            8.2,
+            302.12
+          ],
+          [
+            8.2,
+            302.12
+          ]
+        ],
+        "system_x": [
+          8.2,
+          302.12
+        ]
+      }
+    },
+    {
+      "id": "q1470",
+      "region": "s123_m011",
+      "page": 1,
+      "region_geometry": {
+        "region": "s123_m011",
+        "page": 1,
+        "system": 3,
+        "staves": 3,
+        "staff_x": [
+          [
+            549.913,
+            816.373
+          ],
+          [
+            550.229,
+            816.827
+          ],
+          [
+            550.229,
+            816.827
+          ]
+        ],
+        "system_x": [
+          549.913,
+          816.373
+        ]
+      }
+    }
+  ],
+  "status": "locked",
+  "location_review": {
+    "status": "passed"
+  }
+}

@@ -14,7 +14,7 @@ from eventnet_module_mixed5_rests import parent, OUT as MIX
 from eventnet_source_rest_fit import folder
 from run_divisi_module_recheck import BUILDERS
 from eventnet_dual import DualEventNet
-from report_divisi_ablations import ZERO, verified, FIELDS
+from divisi_metrics import ZERO, verified, FIELDS
 
 OUT=O/'divisi_smax_ablation'
 MODULES=('no_mahs_sr','no_dpgl_sr','sei_off','no_hvsm')

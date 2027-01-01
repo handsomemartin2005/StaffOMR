@@ -1,6 +1,6 @@
 """Opt-in local inference for frozen dual EventNet experiments on printed systems.
 
-Use the original project checkout, local DINOv2 and the corresponding support
+Use the local DINOv2 snapshot and the corresponding support
 caches. A system is one image. Returns normalized coordinates and exact
 durations. Existing files are never replaced. Default protocol is mixed 5-page
 adaptation with one VSM read, independent of the four-view control.
@@ -23,21 +23,23 @@ from eventnet_packed import PackedDualEventNet
 from run_eventnet_dual import DEST, SEED, stage
 from staff_query_data import strips
 from staff_query_evaluate import score_xml
-from summarize_eventnet_dual import index, rows
 
 
 def checkpoint(pages, target_only=False):
-    if pages == 5 and not target_only:
-        cfg = index(rows(DEST/"replay_controls/training.csv", 20), "arm", "shots")["dual", "5"]
-        path = DEST/"replay/models/dual/mixed5/selected.pt"
+    fixed = DEST / "fixed_runs" / OL / f"{SEED}_480" / "dual"
+    if pages in (0, 5) and not target_only and fixed.is_dir():
+        path = fixed / ("mixed5" if pages else "source") / "selected.pt"
+        mode = "fixed_replay" if pages else "fixed_source"
+    elif pages == 5 and not target_only:
+        path = DEST / "replay/models/dual/mixed5/selected.pt"
         mode = "source_replay"
     else:
-        steps = {0:0, 5:120, 50:720}[pages]
-        cfg = index(rows(DEST/"matched/training.csv", 35),
-                    "arm", "shots", "steps")["dual", str(pages), str(steps)]
-        path = stage("dual", pages, long=pages == 50)/"selected.pt"
+        path = stage("dual", pages, long=pages == 50) / "selected.pt"
         mode = "target_only" if pages else "source"
-    if sha(path) != cfg["checkpoint"] or float(cfg["threshold"]) != .25 or int(cfg["seed"]) != SEED:
+    metadata = load(path.with_name("result.json"))
+    record = metadata.get("training", metadata)
+    if (sha(path) != record["checkpoint"] or record["seed"] != SEED
+            or record["threshold"] != .25 or record["arm"] != "dual"):
         raise ValueError(f"Checkpoint drift: {path}")
     return path, mode
 

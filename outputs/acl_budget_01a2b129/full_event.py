@@ -42,4 +42,3 @@ for name,pred in preds.items():
  total,pages=tr.score(data.rows,pred,data.gold,th)
  assert len(pred)==1493 and len(pages)==407 and total['reference']==95369
  save(X/'full_event'/(name+'.json'),dict(total=total,pages=pages));print(name,total)
-

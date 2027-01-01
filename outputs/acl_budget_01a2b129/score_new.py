@@ -26,4 +26,3 @@ for d in [DO,KO]:
   t['capped']=sum(len(s.split())>=700 for s in pred.values())
   assert len(pages)==10 and t['reference']==(656 if d==DO else 4482)
   save(base/'score.json',dict(total=t,errors=errors,pages=pages));print(d,k,t['event_f1'],len(errors),t['capped'])
-

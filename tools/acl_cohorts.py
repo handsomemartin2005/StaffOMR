@@ -8,7 +8,14 @@ O=ROOT/'outputs'; S=O/'rigor_scale'; D=O/'acl_transfer'; T=O/'five_domain_transf
 sys.path.insert(0,str(T))
 OL,GS,DO,KO,MU,DE='OLiMPiC','GrandStaff-LMX','DoReMi','Kozeluh','MUSCIMA++','Debussy'
 PRINT=[OL,GS,DO,KO]; SEEDS=[77141,77142,77143]; SIZES=[120,240,480]; SHOTS=[1,5,10,20,50]
-def load(path):return json.loads(path.read_bytes())
+def load(path):
+    data = json.loads(path.read_bytes())
+    if path == D / "manifest.json":
+        for row in data["rows"].values():
+            for field in ("image", "reference", "cache"):
+                if field in row:
+                    row[field] = row[field].replace(chr(92), "/")
+    return data
 def save(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True)
     tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=1,allow_nan=False),encoding='utf8');tmp.replace(path)

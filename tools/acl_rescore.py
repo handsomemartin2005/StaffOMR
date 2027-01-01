@@ -7,10 +7,9 @@ from acl_cohorts import D,ROOT,O,OL,GS,MU,KO,DE,DO,PRINT,SEEDS,SHOTS,SIZES,load,
 from score_folds import read,token,counts,xml_events,lmx_to_xml
 import numpy as np
 sys.path.insert(0,str(ROOT/'.local-tools/olimpic-icdar24'))
-from app.linearization.Linearizer import Linearizer
 from staff_query_lmx import linearize_staff_query,staff_query_parts
 from rapidfuzz.distance.Levenshtein import distance
-M=load(D/'manifest.json');R=M['rows'];PROTO=load(D/'runs/protocol.json');PH=sha(D/'runs/protocol.json')
+M=load(D/'manifest.json');R=M['rows']
 REVIEW=O/'staff_query_ten/selective_base/reference_consistency_audit.csv'
 EXPECTED={OL:1798,GS:884,MU:1837,DE:4121,KO:4482,DO:656}
 @lru_cache(None)
@@ -21,6 +20,7 @@ def gold(i):
 def truth_seq(i):
     p=(ROOT/R[i]['reference']).with_suffix('.lmx' if R[i]['dataset']==OL else '.lmx.txt');return p.read_text(encoding='utf8').split()
 def seq_from_events(ev):
+    from app.linearization.Linearizer import Linearizer
     from staff_query_evaluate import score_xml
     if not ev:return []
     items=[dict(pitch=p,duration=t,staff=s+1,x=x,y=y,attributes=a) for _,p,t,s,x,y,a in ev]
@@ -67,6 +67,8 @@ def table(path,rows):
     tmp.replace(path)
 
 def check_data():
+    protocol = D / "runs/protocol.json"
+    PROTO = load(protocol)
     assert sha(D/'manifest.json')==PROTO['manifest'] and sha(REVIEW)==M['reviewed'] and sha(O/'ten_per_dataset/manifest.json')==M['frozen']
     for p,h in PROTO['code'].items():assert sha(ROOT/p)==h
     for i,r in R.items():
@@ -88,6 +90,9 @@ def check_data():
                 assert {R[i]['image'] for i in ids}=={'.local-tools/olimpic-1.0-synthetic/'+s+'.png' for s in official if s.rsplit('-s',1)[0] in {R[i]['page'] for i in ids}}
 
 def main():
+    protocol = D / "runs/protocol.json"
+    PROTO = load(protocol)
+    PH = sha(protocol)
     ap=argparse.ArgumentParser();ap.add_argument('--audit',action='store_true');ap.add_argument('--strict',action='store_true');ap.add_argument('--external-only',action='store_true');args=ap.parse_args()
     if args.audit or args.strict:check_data()
     metrics=[];pages=[];errors=[];missing=[];streams={};inventory=[]

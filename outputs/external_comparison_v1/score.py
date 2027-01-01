@@ -118,6 +118,3 @@ def run():
     import pandas as pd
     pd.DataFrame(result).to_csv(D/"per_image.csv",index=False)
 if __name__=="__main__":run()
-
-
-

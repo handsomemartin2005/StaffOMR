@@ -48,4 +48,3 @@ for k in ('0','5'):
     c['matched_wins']=sum(met(v)['f1']>200*zz[i]['matches']/(zz[i]['predicted']+zz[i]['reference']) for i,v in works.items())
     summary[k]=c
     (out/'summary.json').write_text(json.dumps(summary,indent=2))
-

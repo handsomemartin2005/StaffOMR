@@ -43,14 +43,22 @@ def score(rows,pred,gold,threshold):
 class Data:
     def __init__(self):
         self.man=load(D/'manifest.json');self.rows=self.man['rows'];self.cache={};self.review=defaultdict(Counter)
-        assert sha(O/'ten_per_dataset/manifest.json')==self.man['frozen'] and sha(REVIEW)==self.man['reviewed']
-        with REVIEW.open(encoding='utf-8-sig') as fp:
-            for r in csv.DictReader(fp):
-                if r['dataset']==MU:self.review[r['page']][token(r['reviewed'],r['duration'])]+=1
+        assert sha(O / "ten_per_dataset/manifest.json") == self.man["frozen"]
+        if REVIEW.exists():
+            assert sha(REVIEW) == self.man["reviewed"]
+            with REVIEW.open(encoding="utf-8-sig") as fp:
+                for row in csv.DictReader(fp):
+                    if row["dataset"] == MU:
+                        self.review[row["page"]][token(row["reviewed"], row["duration"])] += 1
         self.enc=Headers()
     @lru_cache(None)
     def gold(self,i):
-        r=self.rows[i];return self.review[i] if r['dataset']==MU else read(ROOT/r['reference'])[0]
+        row = self.rows[i]
+        if row["dataset"] == MU:
+            if i not in self.review:
+                raise FileNotFoundError(f"Reviewed MUSCIMA++ labels are required for {i}: {REVIEW}")
+            return self.review[i]
+        return read(ROOT / row["reference"])[0]
     def prepare(self,ids):
         missing=list(dict.fromkeys(i for i in ids if i not in self.cache));pending=[]
         for i in missing:

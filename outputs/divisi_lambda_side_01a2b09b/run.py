@@ -89,4 +89,3 @@ def run():
                         writer=csv.DictWriter(file,fieldnames=list(rows[0]))
                         writer.writeheader();writer.writerows(rows)
 if __name__=='__main__':run()
-

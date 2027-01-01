@@ -89,38 +89,62 @@ class BlockSampling:
         return getattr(self.rng,key)
 
 
-def fit(data,arm,k,ids,protocol):
+class PooledSampling(BlockSampling):
+    """Draw the original three source blocks and one target block."""
+
+    def integers(self, *args, **kwargs):
+        if kwargs.get("size") != BATCH:
+            return self.rng.integers(*args, **kwargs)
+        source, target = self.groups
+        self.picked = np.concatenate([self.rng.choice(block, size=6)
+                                      for block in (source, source, source, target)])
+        self.rng.shuffle(self.picked)
+        return self.picked
+
+
+def fit(data, arm, k, ids, protocol, *, origin=None, folder=None, target=None, seed=SEED):
+    target = target or OL
     name = "mixed"+str(k) if k else "continue"
-    folder = OUT/"models"/arm/name
-    origin = stage(arm,0)/"selected.pt"
+    folder = folder or OUT / "models" / arm / name
+    origin = origin or stage(arm, 0) / "selected.pt"
     marker = folder/"result.json"
     if not marker.exists():
         folder.mkdir(exist_ok=True,parents=True)
         inputs = ids[0]+(ids[k] if k else [])
         entries,memory = data.training(inputs)
         labels = [data.rows[e[0]]["dataset"] for e in entries]
-        domains = (*DOMAINS,OL) if k else DOMAINS
-        groups = [np.where(np.array(labels)==d)[0] for d in domains]
-        assert all(len(g) for g in groups) and len(entries)==sum(map(len,groups))
-        net = build(arm,SEED)
+        if target == OL:
+            domains = (*DOMAINS, target) if k else DOMAINS
+            groups = [np.flatnonzero(np.array(labels) == domain) for domain in domains]
+            expected = {d: BATCH // len(domains) for d in domains}
+        else:
+            # The DoReMi and Kozeluh runs draw three blocks from the pooled source.
+            is_target = np.array(labels) == target
+            groups = [np.flatnonzero(~is_target), np.flatnonzero(is_target)]
+            expected = {"source": 18, target: 6}
+            labels = [target if flag else "source" for flag in is_target]
+        assert all(len(g) for g in groups) and len(entries) == sum(map(len, groups))
+        net = build(arm, seed)
         ck = torch.load(origin,map_location="cpu",weights_only=True)
         net.load_state_dict(ck["model"])
-        assert ck["threshold"]==.25
+        threshold = ck["threshold"]
+        if target == OL:
+            assert threshold == .25
         net.train()
-        torch.manual_seed(SEED+10000)
-        rng = np.random.default_rng(SEED+10000)
+        torch.manual_seed(seed + 10000)
+        rng = np.random.default_rng(seed + 10000)
         opt = torch.optim.AdamW(net.parameters(),lr=LR)
         schedule = torch.optim.lr_scheduler.CosineAnnealingLR(opt,STEPS,eta_min=LR/12)
         digest = hashlib.sha256()
         counts,seen,losses = Counter(),set(),[]
         start=time.monotonic()
         for _ in range(STEPS):
-            gen = BlockSampling(rng,groups)
+            gen = BlockSampling(rng, groups) if target == OL else PooledSampling(rng, groups)
             batch = training_batch(entries,memory,gen,n=BATCH,key_targets=True)
             assert batch[3].numel() and gen.picked is not None
             digest.update(gen.picked.tobytes())
             batch_counts = Counter(labels[j] for j in gen.picked)
-            assert batch_counts=={d:BATCH//len(domains) for d in domains}
+            assert batch_counts == expected
             counts.update(batch_counts)
             seen.update(entries[j][0] for j in gen.picked)
             loss = loss_for(net,batch)
@@ -132,11 +156,11 @@ def fit(data,arm,k,ids,protocol):
             losses.append(float(loss.detach()))
         assert not k or set(ids[k])<=seen
         assert np.isfinite(losses).all()
-        torch.save(dict(model=net.state_dict(),threshold=.25,step=STEPS),folder/"selected.pt")
+        torch.save(dict(model=net.state_dict(),threshold=threshold, step=STEPS),folder/"selected.pt")
         row = dict(arm=arm,mode=name,shots=k,source=len(ids[0]),support=len(inputs)-len(ids[0]),
                    seen_source=len(set(ids[0])&seen),seen_support=len(seen-set(ids[0])),
-                   steps=STEPS,batch=BATCH,lr=LR,seed=SEED,threshold=.25,parameters=sum(p.numel() for p in net.parameters()),
-                   source_tiles=STEPS*BATCH-counts[OL],target_tiles=counts[OL],stream=digest.hexdigest(),
+                   steps=STEPS,batch=BATCH,lr=LR,seed=seed, threshold=threshold,parameters=sum(p.numel() for p in net.parameters()),
+                   source_tiles=STEPS*BATCH-counts[target],target_tiles=counts[target],stream=digest.hexdigest(),
                    checkpoint=sha(folder/"selected.pt"),parent=sha(origin),seconds=time.monotonic()-start)
         save(marker,dict(protocol=protocol,training=row,counts=dict(counts),losses=losses))
     meta = load(marker)

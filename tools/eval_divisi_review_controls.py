@@ -1,47 +1,86 @@
-"""Evaluate newly trained ablations on the frozen ten-page OLiMPiC panel."""
+"""Score the OLiMPiC header controls with their training encoders and direct votes."""
 from pathlib import Path
-import cv2,torch
-import divisi_same_encoder as hom
+from unittest.mock import patch
+
+import cv2
+import torch
+
 import divisi_review_train as review
-from divisi_same_encoder import rp,save,load,sha,SEED
+import divisi_same_encoder as hom
+import divisi_smax
+from divisi_same_encoder import OL, SEED, THRESHOLD, load, rows, rp, save, sha
 from eval_divisi_same_encoder import panels
-from run_eventnet_dual import configure
 from eventnet_rest_eval import tally
-import evaluate_eventnet_dual as inference
-from staff_query_model import predict_strip as original_predict_strip, header
-OUT=hom.OUT/"review_controls/evaluation"
-ARMS=("no_attention","no_header","random_dino","cnn_header")
+from run_eventnet_dual import configure
 
-def raw_header_predict(model,im,mem,*args,**kwargs):
- raw=torch.as_tensor(header(im),device="cuda")[None].float()/255
- return original_predict_strip(model,im,raw,*args,**kwargs)
-def main():
- configure();cv2.setNumThreads(1);torch.set_num_threads(2)
- data=rp.Data()
- for panel,tab,ids,pools in panels(data):
-  if panel!="main":continue
-  for k in (0,5):
-   bank=rp.header_memory(data,pools[k],ids,False)
-   for arm in ARMS:
-    dest=OUT/str(k)/arm
-    predfile=dest/"events.json";record=dest/"result.json"
+# Evaluation with a different feature pipeline must not reuse the legacy cache.
+OUT = hom.OUT / "review_controls/evaluation_smax"
+ARMS = review.ARMS
+
+
+def checkpoint(arm, shots):
+    base = review.BASE / arm
+    if shots == 5:
+        return base / "models" / "mixed5" / arm / "selected.pt"
+    return base / OL / f"{SEED}_480" / arm / "source" / "selected.pt"
+
+
+def evaluate(arm, shots, data, tab, ids, support):
+    path = checkpoint(arm, shots)
+    run, = rows(review.BASE / arm / ("training.csv" if shots else "sources.csv"), 1)
+    assert run["arm"] == arm and run["checkpoint"] == sha(path)
+    assert float(run["threshold"]) == THRESHOLD
+    dest = OUT / str(shots) / arm
+    predfile = dest / "events.json"
+    record = dest / "result.json"
+    protocol = dict(
+        checkpoint=run["checkpoint"], encoder=type(data.enc).__name__, threshold=THRESHOLD,
+        shots=shots, views=4 if shots == 0 else 1, manifest=data.man["frozen"],
+        vote=sha(Path(divisi_smax.__file__)), driver=sha(Path(__file__)), bank=support,
+    )
     if not record.exists():
-     model=review.build(arm,SEED)
-     path=review.BASE/arm/"OLiMPiC"/"77142_480"/arm/"source"/"selected.pt"
-     if k:path=review.BASE/arm/"models"/"mixed5"/arm/"selected.pt"
-     ck=torch.load(path,map_location="cpu",weights_only=True)
-     model.load_state_dict(ck["model"],strict=True)
-     if arm=="cnn_header":inference.predict_strip=raw_header_predict
-     raw=rp.with_memory(model.eval(),data,ids,bank,k==0)[-1]
-     pred={i:[e for e in ev if e[0]>=.25] for i,ev in raw.items()}
-     counts=tally(tab,pred,data,[])
-     save(predfile,pred)
-     save(record,dict(checkpoint=sha(path),predictions=sha(predfile),pages=counts,threshold=.25,
-       shots=k,views=4 if k==0 else 1,manifest=data.man["frozen"]))
-    info=load(record);assert info["predictions"]==sha(predfile)
-    c=sum((v["matches"]+v["reference"]+v["predicted"] for v in info["pages"].values()),0)
-    matches=sum(v["matches"] for v in info["pages"].values());ref=sum(v["reference"] for v in info["pages"].values());pr=sum(v["predicted"] for v in info["pages"].values())
-    print(panel,k,arm,matches,pr,ref,round(200*matches/(pr+ref),3),flush=True)
-if __name__=="__main__":main()
+        bank = divisi_smax.retrieve_smax(data, support, ids)
+        model = review.build(arm, SEED)
+        ck = torch.load(path, map_location="cpu", weights_only=True)
+        # The common evaluation cut can differ from a source model's validation cut.
+        assert ck["threshold"] == float(run.get("validation_cut", run["threshold"]))
+        assert ck["step"] == (120 if shots else 1200)
+        model.load_state_dict(ck["model"], strict=True)
+        raw = rp.with_memory(model.eval(), data, ids, bank, shots == 0)[-1]
+        pred = {i: [e for e in events if e[0] >= THRESHOLD] for i, events in raw.items()}
+        counts = tally(tab, pred, data, [])
+        save(predfile, pred)
+        save(record, dict(**protocol, predictions=sha(predfile), pages=counts))
+    info = load(record)
+    assert all(info[k] == value for k, value in protocol.items())
+    assert info["predictions"] == sha(predfile)
+    pages = info["pages"].values()
+    matches = sum(v["matches"] for v in pages)
+    reference = sum(v["reference"] for v in pages)
+    predicted = sum(v["predicted"] for v in pages)
+    assert len(pages) == 10 and reference == 1798
+    print("main", shots, arm, matches, predicted, reference,
+          round(200 * matches / (predicted + reference), 3), flush=True)
 
 
+@torch.inference_mode()
+def main():
+    configure()
+    cv2.setNumThreads(1)
+    torch.set_num_threads(2)
+    for arm in ARMS:
+        encoder = review.ENCODERS[arm]
+        cfg = load(review.BASE / arm / "review_config.json")
+        assert cfg["input_features"] == encoder.__name__ and cfg["seed"] == SEED
+        # Data constructs the encoder once and caches its output for each staff.
+        with patch.object(review.transfer, "Headers", encoder):
+            data = rp.Data()
+        assert type(data.enc) is encoder
+        panel, tab, ids, pools = next(panels(data))
+        assert panel == "main" and len(ids) == 34
+        for shots in (0, 5):
+            evaluate(arm, shots, data, tab, ids, pools[shots])
+
+
+if __name__ == "__main__":
+    main()

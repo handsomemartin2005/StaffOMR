@@ -1,0 +1,6 @@
+{
+  "flat/test-00000-of-00001.parquet": "cdc534d307e0b8edb01db7f051e1a2c4cbae3d5f4af1d285e636c7a56490e376",
+  "nested/test-00000-of-00003.parquet": "12ee2cd9c3f462c8543361afde999fb35a02bc7a5147fe46ca43993e59d2c12a",
+  "nested/test-00001-of-00003.parquet": "e6cfb9e572908b0f6c8a28b1503c078629cf3fe5b8d6527d4199f2c280cb54c1",
+  "nested/test-00002-of-00003.parquet": "774ead14fb5bf54ee062a816547c56021a9c08474575c2f0ce045a6b6b9f3902"
+}

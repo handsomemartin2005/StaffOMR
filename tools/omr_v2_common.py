@@ -924,4 +924,3 @@ def count_by_class(symbols: list[dict[str, Any]]) -> dict[str, int]:
     for symbol in symbols:
         counts[symbol["class"]] = counts.get(symbol["class"], 0) + 1
     return dict(sorted(counts.items()))
-

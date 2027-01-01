@@ -7,7 +7,7 @@ import acl_ol_header_fusion as hf
 from acl_transfer import Data
 from acl_cohorts import D,ROOT,OL,load,save,sha
 from staff_full_header import KeyNet
-from report_divisi_ablations import add
+from divisi_metrics import add
 
 class PatchEncoder(nn.Module):
     def __init__(self):

@@ -6,7 +6,8 @@ from xml.etree import ElementTree as ET
 from staff_query_data import OUT,CORPUS,split
 
 DEST=OUT/"repair_v1"
-MS=Path("C:/Program Files/MuseScore 4/bin/MuseScore4.exe")
+import os
+MS = Path(os.environ.get("MUSESCORE_BIN", "C:/Program Files/MuseScore 4/bin/MuseScore4.exe"))
 
 
 def source_pdf(name):

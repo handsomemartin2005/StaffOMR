@@ -10,13 +10,17 @@ from xml.etree import ElementTree as ET
 from pathlib import Path
 import re,sys
 from rapidfuzz.distance.Levenshtein import distance
-from report_divisi_targets import O,R,M,SAVE,EXT,OL,KO,DO,load,sha,save,put,row,LABEL
+from acl_cohorts import ROOT as R, O, OL, KO, DO, load, sha, save
+
+M = load(O / "acl_transfer/manifest.json")
+EXT = O / "acl_groupA_01a2b129"
+SAVE = O / "divisi_final_audit"
 sys.path.insert(0,str(EXT))
 from metrics import kern_events,krn,xml_events,keys
 VOC=O/'acl_smt_tromr_01a2b129/official/tromr/workspace/tokenizers'
 rhythm,pitch,lift=[load(VOC/f'tokenizer_{k}.json')['model']['vocab'] for k in ['rhythm','pitch','lift']]
 dest=SAVE/'native'
-dest.mkdir(exist_ok=True)
+dest.mkdir(exist_ok=True, parents=True)
 
 def as_kern(measures,div):
     lines=['**kern\t**kern']
@@ -159,10 +163,5 @@ def run():
         assert s==(EXT/'labels'/(r['id']+'.simple')).read_text()
     results={d:score_domain(d) for d in [OL,DO,KO]}
     save(SAVE/'native_ser.json',results)
-    body=[]
-    for d,data in results.items():
-        for p,metrics in data.items():
-            name=LABEL[d]+(' (407)' if p=='full' else ' (10)')
-            body.append(row([name,*[metrics[a]['ser'] for a in ['SMT','SMT5','TrOMR','TrOMR5']]]))
-    put('app_native_ser.tex',r'\midrule',r'\bottomrule','\n'.join(body))
+
 if __name__=='__main__':run()

@@ -31,4 +31,3 @@ for step,ids in enumerate(load(D/'batches.json'),1):
  opt.step()
  if step<6 or step%10==0:print(step,total,flush=True)
  if step in (1200,1320):torch.save(net.state_dict(),D/('TrOMR'+('5' if step==1320 else '')+'.pt'))
-
